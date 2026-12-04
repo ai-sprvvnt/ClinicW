@@ -54,3 +54,9 @@ TODO.md
 # temp sql dumps
 tmp-*.sql
 prismamigrations*.sql
+.cache/
+
+# Recovery packaging
+!.env.example
+*.log
+.pm2/
