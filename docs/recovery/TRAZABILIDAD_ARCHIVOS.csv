@@ -1,0 +1,982 @@
+origen,destino,estado,motivo,sha256_destino
+.git/COMMIT_EDITMSG,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/config,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/description,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/FETCH_HEAD,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/HEAD,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/applypatch-msg.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/commit-msg.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/fsmonitor-watchman.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/post-update.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/pre-applypatch.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/pre-commit.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/pre-merge-commit.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/pre-push.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/pre-rebase.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/pre-receive.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/prepare-commit-msg.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/push-to-checkout.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/sendemail-validate.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/hooks/update.sample,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/index,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/info/exclude,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/logs/HEAD,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/logs/refs/heads/dev,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/logs/refs/heads/main,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/logs/refs/remotes/origin/dev,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/logs/refs/remotes/origin/HEAD,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/logs/refs/remotes/origin/main,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/00/3b9770b808dfde3163acbaf724c9e9e3c39597,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/00/8f972ae6a0285d86a5f8c35abe0d15748097d0,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/00/f164c18c6e359db0810448e38f2e275ec6b900,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/01/b8b6d4f716ff7c26065bc9e46aebd932729fc1,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/02/3e62eb5aac1501753f473ee8edc1b522a00fd7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/02/6b8c0bf414e98669aad8cbac7c1c1ff053d24f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/02/a0f37bce9f9d3f745d27600ebc06999917cfad,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/02/c32c9e73e6d712ff8baaea9674e5f124a2a4e4,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/02/e111d81dd774038ac483c11b5f5a8f8aceb024,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/03/b51cf8e3947e6b70ab583de2cfed9f0a263fec,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/05/6450c5c1dd2b3f699737961287f68b471d03bb,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/06/3c206e33c7bc5fd46c443a790c0e3694fe2de3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/06/a709d56e5a1d0d2531a4e63bde60d2a011ad93,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/06/f20401d2f69b6ca380c7c7863c1ca67b323a59,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/07/3c8eb3b9b136540adbeb46e35e3927ecda222f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/07/7b045df40a7bf62dc25d01f36f91e3e96feae4,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/07/e2a65bf8d0fdac2e543cb790dbe654706c42b7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/08/3b2c2ea7b3a556e368b669a196797d70e78f24,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/08/bd6d951d213c1e83a5004a2aac2d7a65fb6f3f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/08/f3fa8e6e5db425285a34b6554ea894395b236a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/09/cfa7c023501a18d550b570d69775cd4fdd9f76,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/09/d2de74f9c67fa69e94a1e0b9ceab3abc788d71,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/09/de285f800e0e0c90703ea63baf4755506cf434,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0a/35ba2d07690752cfbcbd5e404a98678f56c31c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0a/593a7c213cce649cdb8d65f890a13c3d820286,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0a/dc83a863b44016990ff8f155b04c19e6a54fc6,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0b/03ff487ca27061b5f1bed2b261b560f8e3b60d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0b/27bbaf11fefcd25eda08a065688630a0219ff6,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0b/4a48d87fabda1c6e9612172abb56a78e26c14f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0b/712dfce214085ccce1a7c637e75dbe9d122574,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0d/582410eba4f3dc76a9a5cc6a568f01243d4ece,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0e/58011325272dddb6767615861e7c224631d47b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0e/5dffe00ba6ef3b023c5962520543babb588ba5,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0e/7827b8777b6529cc39b86429c14234da739e01,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0e/9bd2eead93d2e632bac214adb546d1d92eae57,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0e/fe80fbd29b3f4aa9526ba92b313507da59862c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0f/022509484edae2f0302692e7beef92d7355b46,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0f/297a11cbb1fde06507762923d100e65e24be71,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0f/46bf7b11614d717412769bd0ea2fcee7ec6f4e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0f/ad0cba501f76afbec2aa58cf5419127493ccf6,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/0f/c4c0e0714c5f1a7032cc71e4846470a487a471,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/10/af669512b67a41b19ebd87e8997c3c28fe444b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/10/e0ceb9e64150ca22e5fe9c29b5c404a5c25fe8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/11/5bda3c6da282b9354f3b337a29cb17924b1a0e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/11/c077143c330f6b1277fab557544ff1790c997c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/11/dd9d80760977127318ac9d95d46985b79db030,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/12/50fb70d522927a9675ac5d7f20734608099a0e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/12/b3ce867cb94231dccfeee8496b2eb84cf6f51c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/12/d4c6652197bca1e6d4f1b24cf82afc807344ec,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/12/d81c4a853472948b6dd2e85eff99b5d12fe60b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/13/c53ca19f1d05542ecb6a3e1d012759363191a5,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/13/d5df9e9ceaef6ceb2a4ba4992f771b7b96a6a0,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/14/276f63bcda803e0d3a9e2650440d6b79314f07,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/14/e2cd54320bec07cd45171983f030898e1fa38b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/16/8a05123694846ac01ab19f12f8e5acd0c908c9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/17/186288eec0c9a23947b11a3192bde20a2a4944,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/17/1beb46d9c020c1be1ee9cb260b816d0bc2c1dd,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/17/6d954643d1f83cccf6aab30101d68918bbc7b7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/17/7fec52465b331c0d8e82bc75f6c56fba6e7861,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/17/8cb9b6fbf6b10064e6ccd0a0906d90c35ca8aa,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/17/a92b03b786cd2165bc5d4dd0b717059fe22cbb,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/18/85925979234fea5977713c5b0bb40b207dcce8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/18/e57426414ff2638d71ab105bcdd41a926b0c54,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/19/b7790bdb30715020206639a163283ae1494bb2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/1a/323b5e2653829b6f14a23ab897b118c50d6c59,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/1a/69fd2a450afc3bf47e08b22c149190df0ffdb4,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/1a/af31955613d325359f94a25b9201b0a8ec944d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/1b/4b79b802d8e7c7466d7d000e957f7842d30583,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/1b/b23d64e63a2f6723c01eee9c495762f454c238,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/1c/02d77673aaa41e6da8c4758c3ae0618d826483,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/1c/14282ae07240d6d644d5e699717a5b8e17ea57,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/1d/128aed639f2860be75e7bc7467ff341f6ac8a6,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/1d/3a74623f7a5c55d170df1f6daa38d65a4dfa21,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/1d/a08383c78d3875f40b9023a414a66bec39f44e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/1d/ccbf7a4d66ba67040dfac18f45bdeafa5580f4,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/1f/6bec35bb2e91c88f6f6928fbaa47734d0e87b4,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/20/96bec75e18db846ff29b84f76cb20fa2020ac3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/21/76acaf56d7997a210d72a15e422f7f620600e6,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/23/581f90c5f5e4cf8b08620dd32089f6892b59e2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/23/c15b74daa7f50bc2b5a986322496cdf51fca02,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/24/251a96b075b449d6aa0eee57be734c883dc694,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/24/c788c2c44cb058812cdbb97d071439a87af5f0,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/25/12488cb560b37377c0bf286ddb74506fd2155e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/25/22748245ac77129a187aed1c82cfe6a5db734d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/25/3d07a7e8b7bd5fc2ffa7d83747da2b3cb1943f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/25/79c35fbe51ce5d353d090a300b16206f9b0be7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/25/b3faccf2d2ac85f6219a2009e2b5a7df18ef55,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/25/e7b474464c9849cef836f5c863be0f38bdaac3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/26/2c7d3487ec4e37210542fcafd6191983e17795,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/26/eb109120e2ee43feddb68900f353a119976c41,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/27/5d59cceb12e2f130609cb59216650c009161b9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/27/8aafedee12ec464e7265a20aae0241dc4a7a87,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/27/aa178dc7f7f93ccde7a72a5a1729a8dfd6811a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/29/10599b99874fe1672ae2e464b3078bf28e9ed9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/29/a666cd93f7bb175e057c54d7bee1fa3346c6a5,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/29/ef8c4fc7947544ee4601e5cda6b0049bad5fe7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/2b/0fe1dfef3b17850bbac040665f514a8ffd0f15,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/2c/49fd99ce2b156b855f83cf47564c0eeab2f10b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/2d/d6c18d623bf910d65a13713f7d12dbce6bffcf,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/2e/630eff5d11103f0173a12d23d5e83dcb29d160,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/2e/813db44d6a46575625a9472f36adc865c67312,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/2e/f1601c87d70165222a002962e1218d1ecfe009,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/30/3b8c963cfc90ff2d023a456713ccc2eb66b8de,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/30/63f07d551458305ec1d271ad52f7a896f03b1c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/30/9e0589d5a3d133fd9898c3d8af9144595f32c7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/30/fc44d90f39c96ca622c9174684dd6bc8534e16,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/31/27ff3f0f7be070af2e86b5ef7dcceb639bc6e0,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/31/947fec21ef21d762018cc98a089eba20228809,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/31/ab93d8f4f619384e2b119da26b37ffc2779a03,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/31/babbbd1ffa689687cebfd920f6981c4dcb4ab8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/32/3ae5fa4b5924b770f66559377dbb4aca2dde2f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/32/dc873f363cb707ab3cd8d37e14e03771f095d2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/33/c57a52588e1c76888bce26fd2070ecc88f5e4d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/33/d6ac275ffa0df8db8244b14c61453d776c6c57,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/34/266a979bce2ef86f7ff1e1cd8a02a8c20ef7e7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/34/70a64261c3b5fae02bd922d79ca5823a5259b2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/35/455576660b1bf9e72a8e8be475acea78934852,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/36/496a28727a3643b4212a14225d4f6cbd50bda5,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/36/5e52b7e05d94fecf0051bf17eb23bc40d775ec,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/36/6ca44e72023bc8126c735aa03a6cb192182608,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/36/859ca25c1978b6216f89d12fb63e550e6804c7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/36/b000cbf23da31ba46d63b30b65211743f80371,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/36/f90c2f4f1ac179987f42b1930a4def0b595095,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/36/fd806ad64fe3225d38b9d0570d06daf2d5f1d8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/37/3828d601f0b3605bbfb1378e38fae1d8f3a17b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/37/6d9310b99c69fb445414a56ddd53da8fa72df7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/37/f10574733b0450f488a3307a7498c0154f5684,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/38/0c9a4788045076dcad876f336e1da85bb4619b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/38/4e054f400de87f289f36f5904fe7d34ae1b7fe,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/38/c31499da989fb4e77790feefeadc437eb1e7c4,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/38/c68f4f22c9399ebd24af921f5c40b9549c6cde,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/39/3748b46ade34c40b68cce421a3fab09ddc3f64,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/39/7efd90465882ea02274f908f3c41335b96cae4,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/3a/15dacd9f5e81c28d5029c15728b8bf5b7576b5,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/3a/248a524844ee4785effcbf671c2a5b6b086f4e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/3a/597d9e1a1a5c584d0d5f46e23d05ff584d6db7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/3a/bd7f503822f10ee7fa59ab176aef407ce2b48a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/3c/cef2396c22160a2a0c5e9585b5792874cdaa02,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/3c/d65cc72b030bce2f3da20bb94c4cf745091f55,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/3d/710276a36ca9244bce6ce54ef7485d66b490ff,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/3d/9c3acb8720c4c1c53491b79e276196eff60b8e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/3e/3d754ac0de6ff9750b7739849eafde95f1becb,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/3e/82fec5797c3dee7b68e0bf6296c99f833e10e4,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/3e/9c47a193553229a2dacc4229bf18040a369b29,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/3e/b089e906b3993a9dc10ac9f0eb4429275a58a0,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/3e/ed79f4b5a0b25ba8ac517fd2392f7363220d1f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/41/725ae3b3d5711991db7aaa04b7813abfe7a82a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/41/c20af81e2dc6f12f0de6790218077d2ecc2f0c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/41/fa7e0561a3fdb5f986c1213a35e563de740e96,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/42/4900e12da0bdd571b95b80ffd38ae08b6fde13,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/42/e76def764ceec5c9f866487db0c0cf4082b723,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/43/12a7c0239f6421705f9966f30a84167bd361a2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/43/2a7ae3d4e8517019d0ed1f836c1d5a8f93eb12,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/43/8618cd60737ab4bd88499119a4a58b210be58f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/45/82f30dda18e0997bbfe2a31d0a574f502f11bc,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/46/489da90877fda3cb747f95c77a11008bcac8c0,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/46/9ff45301eb152e9984632a45aadecff06b1a1a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/46/c5067fa504b9ab9230bebcbdf2033336e1a31d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/47/8faa2f5f9c3f6efd28b236ef4c6924befca9a1,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/48/3ca3733b61e0e836a613d77fdb5a7ae67c0a14,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/48/ebcb9d04db09188b762a1c50129ce84f20190f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/49/2731677c8f393d8c91fec90c42cfed12a82a5b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/49/331c7bf95a2badc800a75b042c604239f49ea7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4a/9dd41140a0e5ab6693afb4ae073129d0fa41e1,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4a/c59891e5848c22b2d402aa68c632eb75853359,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4b/4e78927e6c12afe5b74724f6615a6a8d22317d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4c/33a7c63e03698a57bc7ec0d0886ec2f35b45ef,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4c/734e71fbffd44938ab4594eccc719b106002cc,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4c/be94d7c36487e1ac06da2f52f1b724f1b12314,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4c/c994092e84cd88635a5c27e7466ce7192645b3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4d/35e663d14a4f26d84e7cd7de951b18a3b35372,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4d/4a68f0a84d088ae1d36191f46e48d4a6a64486,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4d/6a36aa4ee1f995c2820df461770fded1ea34c6,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4e/71c2c0f33e1c6bd5d9871ac92aba68afc96a6e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4e/8d145a57ad15abe3784965653b5d65e6427f3f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4e/f25fa91526455ea2ee4b088bf1d08a953e8efb,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4f/0047f4afc3e03f8023ee0e671e23e842c7636a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4f/02ae6a48799a297ae92a9bcfa1f8de4d879be1,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4f/9b5dea47877d4bb0942fb0ee0258c84b7df40a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4f/9f6abffb4476af6a106e59acc8b8e95bf7b53b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4f/ae0ccc21bdc6b768f1edffb0270974fb48887c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/4f/fc7ccff4d31d946e56e4cdd7082326b21804df,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/50/9bc58e737d8d161c9ec849486693c80aebaed2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/50/9be70b911d9766946c3d17a28777fbe4d60e81,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/50/fa4d156adb3bef3c59ff80b28cd2c322275fb0,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/51/e507ba9d08bcdbb1fb630498f1cbdf2bf50093,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/51/e556a0578e9c4b333b9ccbc31db856e0b10aff,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/52/1b94b07981916e3ee36e8cc28a70b4d9abc728,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/52/561197ad5621005151d59a90c487fd260178ff,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/52/ca850597e8f4a229a6b1adcc1da0ad18ddda09,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/52/d8750542539ef003983252473acb2caac29cfd,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/53/4182176bf87f9308355514adc884d2b69750a5,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/53/bfc582dca58b10c9902f42eca7d543ba7e1d07,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/54/1be3af2eadae3e9f501ee920d0b959f3b6ed87,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/54/7e0869a95a8921a8d6b58a0a41e11c29610fb0,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/55/4ca7d255b97dbb8a753b8836d66baeac35aa28,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/55/6eebc1f97e6e6aeead6524110b9ddf849947c1,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/55/ca6116a992b0a2d3300158bcfbbd8f6a23ead4,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/56/ffa9ba73ce02c12a29777548cacb7ca922b8c8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/58/0ed7d04377c7ff4235c24b4f5c08a905efdd07,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/58/8ca16a0d849e155c68a194411c16b09c1f5bf9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/59/b9df665a6c5f5a2796523755b7a352a0911f23,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/59/dd5963e205851ef3bcc2d30b3e63edeeb82c4c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/59/e903a324d1ad2178d96799051bdb6fb5ec4e0e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5a/8e040a1fd03961a94bec375309eb0d0a8697d9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5a/9e08f39c44226764ca175ce36bff83fd664694,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5a/b712b5f55adf8e337e611750d8881bb841908b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5a/fd2f67ba275382665fe69f99f7ebccbadb26d3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5b/0a42d37188d97b3773c8bc822c0fa2ec25950a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5b/0b8562eaaa1b5b7a0270620a328300fb02f8c2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5c/87ea4865610374cdc591d1619157b4d8909a87,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5c/9e3c01a4e36d83976a7faa289550fe129cea23,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5d/14dfb50ef62729401e1d0f52d015c8c72196a1,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5d/84a93f15db2c6845d8e9b2a169a1a94a9cb98a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5e/0ad9b97d0abed7b79964312c2cc0608b26a8f0,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5e/15b418ef7e576ff5a959ace8d2eae4f4085126,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5e/1af9c34e52ded0c6a8af4572759e147d7384c9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5e/3a2fca65baf4924ce239b5ae80e158a33a572a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5f/80fa5fe6ca0ff798d08fd0526b7cb5c0a8bdc9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/5f/b67c29e382b287d42e9e7ae2079834c0692f87,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/60/041dfa933fe462f949de67c89baf55057a8355,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/60/1625481e0f40758a63f24f8b583db7e3aad86f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/60/58e5114a0cf3f8a0cce6073b0b43953a727bee,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/60/82ba55ba7cd82c1717e52f696e3f83a06be469,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/60/92b3b876918b65cd10fe7cdd4137ad42b4c40f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/60/ac8e14a49e461d8ab2c258c84f6c07dfbeba0c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/61/7c00e0ea8dccfc2c69c2eacb962f485ec1e207,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/61/9269dcc19b15f48781949b85950a13213f1570,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/61/9c475092cb7f439fe306c3c5bd8d6fcee8b064,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/61/bb23761f4978e1a4f844b334bdc5a118bc3bfd,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/61/c162d3866984bb20e0c9a0e28ad3ce2cc76bd0,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/61/ee88842df8c96a160d57cfb5f0b3934d92caca,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/62/5764bb6a1e42ccb7ab5235bfa26edb910a29a2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/62/667a825cb391432b6a4b126a9cf1480431a6ea,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/62/9f65bb5dd0c2ae7b4d2a90f7f1a5ef06e3937b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/62/cdd18b578f5dd47a187239317dabc5a5c31a3b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/63/21abd221544ae429f14bfb4114ecf5ea68b1e9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/63/d7586c4f94360f9d06a6088871211cb361421f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/64/415926513b7805c9f0980f5858fced635a563a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/64/f611b3c2124ba39daa5719ac7ec74d9c741e7a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/65/114cf56885709357e80f77bd5a4aafad5183a1,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/65/300f2538660d7dbeb939e80c47761302cd4ce8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/65/6281349d81d086c61a6639d33d020ffd2675c5,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/66/6f2ea55e40cfb13010a4769d8965fbfb618a9a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/66/7be6de32a42d5a55205dcf33075c087131c00a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/66/ed3e71117d8d9b9891c10ad6ece87fc64d62f2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/68/551b9276b4164a8263aa58d385db30f81a4453,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/69/0008497361ee68af924f75f045ff728ae5b339,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/69/39453c945c9379a36149392c76b1cc9eab6bac,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/69/880c440689c6cfa71a907b8a12b9bf82dbfb8e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/69/a1ea0d43235731b6c023165ada7dd8e352e0b4,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/6a/1c3cd5f3f8df04410f7065e039e5e79e26ae71,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/6b/1c94c9aafcefbff37cf586bab65d47f60cf28b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/6c/146a8379a15c6fdda05d434070a8192d7e5032,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/6c/25c243941c4c7ca59ed9d842bccbd572111901,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/6d/0bee3efbab7a2c543deb530b988b4421a9aaf4,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/6d/f6e8bc2001e3f8bcc7bc65e1f9a6e3ac760fbf,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/6e/5df17b6f1233cd68a9952cd2c13e2b6927ea3f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/6e/acab28968849ede4b668bbc0e53b245724d8dd,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/6f/589df7cec017c67d19585849c66c950c82bbbf,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/6f/9124a7e5c73ef86cf12867df1fcd984ee66ea4,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/6f/ec4a30ad68c0b31df3bcb4680fc53be520a825,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/6f/f2cdf71c099ed23e623cdc7cc7189ea9747011,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/6f/f53738586f3a3d34219a668e572d8ed90bf467,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/70/0113020f9cb0109e7fae295ae876ae74f70e6c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/70/7d7787b00618673326213142ccc3c880a2f02f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/70/82ed874c8fdf1a1cd67e2354a3d4bc84130b8d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/71/705206f3be57315c02ddf5e6bc6cbf496a3067,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/71/a8535e01ec796b554b36c8c8f7657724f1e504,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/72/1709d03fa5938c7a959d29f29f1cf45de2dc99,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/72/1abb3f74fdcd17a7c1061b7f5bf04ed166077d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/72/e2d0bbe7d465fbd4bdaa27e17ac2eb142a5692,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/73/5ca9d629e4fa2face6a7735ddcee7917356b22,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/73/cf1cb9d086e779b1ddbdc95d52eb0efdd743fe,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/73/e2f238a525476baa7fa7b0da496f53a3457232,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/75/5af77d6dbf28242dd583f124ffb497334c0936,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/75/89e002da6b00a21a6ef48d2c5bc02291d4e52c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/75/bb147e2636193151b38a473b596a5ba7a03db2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/77/67d1c35db9267945c3834769a111f3a0a3eafb,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/77/75f983b9e6d5df1a2887ab1524e3f568938819,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/78/1d625ceb35a3f4e5e9e1fc49ded0b3912723cc,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/78/25b9939a8fe44cef4c872aa1cda324131741f1,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/7d/6f83bce96282bd9952b595c72b5af24e30d8ea,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/7e/1a2d34c21a449326ce4670f243b6a9de6b5f74,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/7e/5c338727e29587cf8b4741866ed42ac8bf1f5b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/7f/300cc0c15088f1af90cb62d898f4b052eba3f6,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/7f/3502f8b2820be1d6f0aa4c1ffaa351799c1ed3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/7f/4a6424efd8ca2d87c67e1d78e78b6c30428f52,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/80/0ddd1f985c2ed87420252ff78afc74cfbc245f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/80/a7ebdfac29f04f3ba2cdb4768749efe6473bf7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/80/bcb6a72d09f937cbdea896e45fde07fe5c193e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/81/565e8dd49d22b0dc56933e64ee3abaad0b13b8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/83/a8bc6bc4425636411d31f10c2825611e0d6e58,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/85/24837a7750f4483fc79a3cd9eee168b180ee6f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/85/cf1a2a30a483607297b3270b4d5e2b642cee63,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/85/e49d9223a04153cb11d37e91722c15c056ed02,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/86/2f39347171abb19466efb0f3a4da49ea3e62ab,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/87/6a1499c09dc083612f43c53c0ae71b9c30c5b1,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/87/80e75dc6db7276c78f41647f54b4169081e9dd,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/88/11f2c5635fb76162328f50791a4b8f08c664c8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/88/9232d350e9258ac59c5d6cfb80a4ab3e397731,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/88/fa9f758e3efc7a03d34d5f5dcc36ed67ecc626,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/89/3c49e05a1f2f80552d216efd39ea2a8a09c2a6,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/89/91e3f133801ab705582d6c6c697d7144f17c39,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/8a/4473483ee060474d1babb02ad9c25c5f13e6aa,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/8a/6153b683a2489959dc08edd9eae0f732dad4a6,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/8b/2097f71d8ee19740b2871ec669b323330408fb,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/8e/35b111bdb14c39d3230ca7d923f6dbead7c393,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/8e/aa55af40c39296fb6f759327e3956d3d7e5c1c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/8f/4562dd35acde3c8d73cc2f0b23e4dc605c3d82,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/90/185a20718ebf9bf0bdb19a70b46d1cd37226ac,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/90/777a71a0042a4fe2a5159f3af39e5cf3b33095,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/91/02eccb3d90c9fbbe71dc1b4af945807ac842bd,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/93/c32f605077615d67340620bc232101a5c832a1,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/94/062626b2d8de9f85098cdf7496c3a9a73c8649,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/94/297f9e4f12440b679a6c9e822a65cbe8a070a8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/94/ae245dac2fe93c451b3b5c92ac4b6656572b83,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/95/fabb8db0ff01e1a2f75b55b8f05bab7d766241,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/96/21e46d3413d55917e344b844a6605e8d9359ac,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/96/a48a95492d63303f0013c7e40037d6e5c63b9f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/97/16001337b46a0e50b7c46635b022c23d8c8e8e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/97/a917dce27d34f70a3418ebfd98737b3b419f2c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/98/0316a826194c70fedaab75a6a13eaf08104eeb,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/98/4433f27d5d6b0dfa2056e5dfb2f603e748815d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/98/46d1826316ca48d07888ad69ffd0b76df219e9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/98/65a93553496ec8270bdecf4ccd3ee875b727ec,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/98/8ed2e930737f567437c96f8bbfdcca14d1be7a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/99/5351299f5417caf1ed23a861319f0871529384,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/99/744abdbccea7349f0258f98323434c0113c078,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/99/7c037fb6a8c42a8e7c1a34e38beecd7c27667b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/99/e4f2009079447bfe87fb47e52dcb038d1aec08,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/9b/077902aceca35706a4844f89f234916de65e40,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/9b/6df5d5e46658b8ef150549df8212e2536424fa,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/9d/4d8b39fdb1f0a5b97de2437c4142b92bf19c63,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/9d/c9a3c348d3dd518deddafeb1fb9cf1940eb325,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/9e/26dfeeb6e641a33dae4961196235bdb965b21b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/9e/590b6919bb634ec805396761d3cca576e17d56,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/9f/a48946afd1eb56bd932377fd888e3986304676,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a0/ec48beee4e92c55292fcb104680af68d00d365,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a1/2391c19573a150fbe3789bc0f795c489431307,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a1/89c8ab59fe2d851ebfc012e1b6200a3b2f12da,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a1/b0cd8393eade3372ce3b71419c14f94614a635,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a1/f1abdde63c373d4deaba00ab02e1d9b223951c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a2/5ce870969b2b4ccd2c370f5067372e3c9c77f8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a2/6a72d3506ffb7a4199e35b7c27c982734ddf0d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a2/fa4a4f49ddc407cef46b3ad3a87b370c6a5448,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a3/0a4eda79c89e1959a4e231d225cf416889c4a8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a3/1b0e3fab9e1b0e20b41c041ec16195a7d298d2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a3/32c2050deebda45b4df0c8a4991a1e2d439363,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a3/7f17ba04055c1c174bd439d58aa3b5b2857cc9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a4/bef50ddaee35821a52f804c2fae3a91effd97f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a4/c01af9056442a63df6b4762e65f6c1092106b8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a5/1c82485bde967dfd5bfd31f8fc1fcdf8e36dcd,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a5/21bfdf02612e57a4ed2832c158911d586a9e57,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a5/2568fb2d7a13cde9e169355aa8054fa79f6a32,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a5/3929fd2ebc98bbf3e6e7c0366dc11c0a57cd1c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a5/5af7b17b5de7a862199a1ce104aa8bf7144b46,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a5/68a328ac81aca5ad18b0f79c21c965bf18468d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a5/9caa1e8cb0543c4be99445420effe0a984995c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a7/207a25dc117561b57e504a18759550d6147260,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a7/8c34391b661390363302190b4ad8142c4cd988,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a8/144b69904500d9c864f64c4bd4591a99b4b6ef,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a9/9dd2e40067f47ce4ba8dda4a54e19ac6c26063,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/a9/9e25ded6ac0708d632c4c1f04c23a850aa7312,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ab/2026cde4692a82fadb4e6b6d2afa633fead2e1,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ac/7cac24b1d310d3272972eaf38f06f3b20bb106,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ac/c0a5e12afe29f7ca6f33d89f8bf725be2add2f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ac/c73124c5615329fa33f5b5730d28e30cb1d580,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ad/0cf5e6e54365b8da397d840e2e33bf4349e943,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ad/52edd32b9d2d9a34a91b0f0c112b7c1a0bb018,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ad/6fc177e138676d29b2f2879313c8aaad059a77,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ae/045291f65b526d150c4932a3ead40f194252ec,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ae/51614d48f8dfba705e4f1bda8f72312ece053b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/af/87c6f0eb67ae1487ac69cf985ee1c520d1e3c2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b0/7fefe87abc7581afc194f25c75be57e3f37df8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b1/52dbcd7d0f3dde45cb315ec2cf30916f18939c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b1/f5c09e4c253d006551d68ac3bfb96b739d0b73,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b2/d8d86a84fa9615613ecc136485c8eae63578b3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b3/02316894409e29f80e3121fe0d426825ab252e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b3/10399f8ef54cd90ecb26df809d193c2df25c96,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b4/431475a68ea56e4981cd036131711ee0a54e9a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b4/769dbea31c8fa94874e88cd565d2a9bf683a6e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b5/bf8e318175a993b1e243747dd7ecde21f5a4e3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b6/4d07bc55cb05ac48c987dddadf93d25d1f6b1f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b6/79ee0ad57a210dfb55f62d00d66ab7311eaed5,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b7/32e598dd0f707d63137b5bacbbeb1c565f7032,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b7/4b7a963dc92ec9712e9abcc068d3a7ea161b63,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b7/4f1cc202ed20e39cf87eddaa794e0bad8de4bd,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b9/3963279cd4f62e0fd0257c0f4ba4e965271edb,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b9/98545323509d501e637bfe2b437a241be28bfb,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b9/ad9d8c32347a83bd10a0a05aaad82a57dfc90c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/b9/b06f1fb9fc08421bd522b9b7e9bb00b68caffd,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ba/071960ef8ce2dfae74b7cf87ad83e8c0ba5862,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ba/2a861db31b5dcaf570ee2c562125a78bc7118c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ba/438f7a8e4807daa756ecf91512f17cbd89b355,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/bc/2b9397cc31cc57d3e5b951e6b8bdb324f2dd6d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/bc/5be2dd4d5c40a0327792d742ea8db1e7cc729d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/bc/69cf2dbfc512347350c5cea6cb8e4a3d7f667d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/bd/0c391ddd1088e9067844c48835bf4abcd61783,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/be/83e3ba05fc2014981560cd60b42e0bc48cb24b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/bf/2aceb24cb0b912de75d1e4d5301a073c2768e7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/bf/888ec2570d9374678e90ca82201d0438a6f633,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/bf/fb357a7122523ec94045523758c4b825b448ef,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c0/0a952985b048439db5140e7d85c42df4596281,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c0/3ed490033e92a1301c7c139dd11cbf30eb17e8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c1/334095f876a408c10f2357faaced969ec090ab,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c3/1c2b3bc1a9f1677b32250668a6d47fe5a353ce,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c3/5f0b62fe82dda9ba47f3fb96ca6783a728384e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c3/6a350677e7745e249765204f46ef0734260cef,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c3/fe7cdae5c32f73d1075f028bae4eba8d645e00,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c6/5b85b0c51a0eb029625ed201abfa802aeb2db0,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c8/6381aea6bccef5b3aca4b223af426f1ef5843f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c8/854848477e3c40576d6cce87989a9df9e8a3d3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c8/dcda9a17dc389cd928baf02e3ab9d55fabc8c2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c9/71d11fa6a1f2cd6441691cdbf2494b769adf78,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c9/90e7ae322fefc38a88b39a14f6a2d22f48ba0e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c9/99a83cd2c78562061ced828fc1ec3914d9f23b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c9/a03307e1ec1d23a5af5f2ee211020f5b50bb06,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c9/cdb63994017a42734c85a31728ab96492e925f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/c9/ea5f36eb54663544902a4ba6067702a4ca5b8a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ca/fd030fbf1e9f31529fccb5e6f54ff9cd7a9394,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/cb/32e77c512e3fa0c716f93e39976ad298a610f3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/cb/cf956d41c831521e1a1b76383ef4efded08f08,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/cb/e5a36b695dda828fa2f17e46fe35970aa6fa78,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/cc/29e86879d9c0833b23cbe9307f8b42739bfd92,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/cc/730c77fac34039b337476709a8fda4652b3a49,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/cc/da294c127cb1bd169b1687b3f1d0da96177645,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/cd/3a390121c0870ab68196d5ef51b12452d1f3ad,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/cd/3f4d9719c9f1d1238bd3ffc290bed65264ba0b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ce/5d047f92fdfe7add1feee448a1be3d0121c2cf,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ce/d1e2445cca16b5045d273a073b8a65208ce270,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ce/d6bad276bcc7032499795ffd0d98aff7645349,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/cf/00f92c13b373254c9196fc7995a00d9b76a76e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/cf/dc4a9e02da42d8fdb29193e6e44c54718550fe,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d0/29a13c73f31f50381d80f382c2ef0bd0ac11ae,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d1/da860d1b1d481f3e46638d3bfed9334095ec65,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d2/0d836497d5ce9336b15baa382b3344b9b3319a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d2/fd856f45d25efca4f24c84668710c0c4647070,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d3/7002c3a07552fa6133320cbf631f710f281682,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d3/7e11878f48b0ad2a85ff30de24a707465dff6d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d3/b526256993993345c706189d6e4d00fd497077,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d5/368a19fec1cdc67d54c7010aba7ed0e865e718,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d6/1d7004cbfa328657fa5f66df0a7059b9004047,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d7/10b4962fea5ca5d29be6dd542f4de1d6a903d9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d7/5e47cab637b9003779f99b372178830c376561,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d7/862a495a6584fb2063aed9c97e1f50618d44cf,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d7/ebe13b34f1a50e255e0f1ed93462d71a038074,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d8/36296f2b610d02b89bb2476a1b0ab0a9b80dc0,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/d8/84e844e7317cc25e6bba308eac4619409ab898,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/da/41a2beb986a5bbf1f7fc2858817ceff3de6eee,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/da/dcaab7421ab7225cd89f151d45592a2b9ee7fe,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/db/17516c38d7123aff01aec0a1c2411258fdc80a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/db/47c2dfc3d741fe9d7c44b5269407a2c9722266,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/db/4c22e1367a0274597fec17966b6f0d4529e3b5,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/db/c37549ff58313dc602ccf4d50f51504dc4130e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/db/ca6474aa0c7aec99f32e7320425e62e93ef35e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/dd/04b53fd436d8cfdf8449140bdfc9772bcaeab3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/de/0e0c86002dfb62918b38dce4e0d679f6224b49,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/de/7755882fb1115d8bb3aeabb0f06e44533f1a2a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/de/96d74b53422e1d4845f120c542848f51af3a8b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/df/61a13881538701ff6a10d644d217bfa01b64e6,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e0/187f9f19f4b0a9927d789b0d8487f253ffb76e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e0/22e5467c15f69b0f590e4f473f1a77cd281d50,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e0/98143d38d941ea0d50ddcb27e517f367f272f3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e1/402ec5d6f898ec36f6331ce3c558c0b8694390,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e1/94bd378c73a47890dcaf1dd142092ce165ec8f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e2/7510002dd3e630a57415072dc006d823fcad13,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e2/edafaf0da9fcd6a0140d6fc7ca2da7061047da,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e3/7703f93a146c832e12507a28e937c66d8e6851,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e3/e9ad2c3486a785dc6ffe726da9489dc6f3edba,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e4/214d653b9cb08824a54969b14b77603bf99c7d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e4/93a3e31fcbd4301e9a2b9d44ccfbcca02fab9d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e4/f68a6bcfefeb6a364e88a2cef6f6558c7208e5,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e5/35be4e8f4d99e83bf83794403c18654a575fec,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e5/c1ed4afa42a21f8e30041727526aab6b6e4cd7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e5/e5c4705ab084270b7de6f45d5291ba01666948,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e6/9de29bb2d1d6434b8b29ae775ad8c2e48c5391,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e7/c3c97cc577fea0d15c0af93af4afd4e23ea330,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e8/6cbaa383f41291abca37aa2f44cc2eb8198dc6,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e8/883830761dbdc4790901d89cceb29151e9bf95,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e9/6531744f8cfb4c6d3fe32c131f1664613e2864,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e9/871e05cc333f4fb60c02fec696c699ced7b800,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e9/9e2b9f4cdc299172eac86c85bc2f2fea8623a3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e9/aad6a1a87d567b87a5cf021fb67f64e12b305f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e9/b3f146a9ae6d445b7da12aee3f36850eaa140b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/e9/bde1793628d1d76ab8e5700c2484547e8bbbf2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ea/bb50dc0f16252c29f51a3c129a6d201af9dc06,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ea/d199893db30ac6eeb1fbe34d00828a39dfc722,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ea/df090539d3a9c58060e6c3b586c8f6c1ed9e70,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ea/f6d1d93bcdda490fd663a5b998be2b628976b1,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/eb/7981b5365c13983df85faeb4769017a52492ff,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/eb/dbcb47835afd9e075f1b86503d86f1904a694e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/eb/f4be670e72d27e8c57451e4cdd2035ec90d88e,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ec/505d00d95ecdbbc1501d1bfa7020e51d6010a7,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ec/7bdc7739002f1e427959b171b894049c316332,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ec/b282279551766c082ce7fef6db78c6bf4941e4,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ec/bc8dab0b7a6b7cea1a860e0661a4649095c219,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ec/be523cc58c6b9876570c5db1c484b923ff814b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ed/43a65e0ae10324a261ba4c1c5afcf32ed007bc,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ed/b52a5f357c4ea54f5a8c8394379a310b8f59a8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ee/8920d05d4fc60afaddd4a6eb16e750dd74d33f,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ee/d2d290b1959811e95839e621ad89d09091147c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ef/1b9d7b8d197ec5f52aeb9bd5e63919b640bfef,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ef/915d6aa786f1f8c6afd6eddbae717bac2a873b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ef/91f4b1503f336d909367fe246e4fbc4a4389eb,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ef/e68a84e57268fa28bf83cd2ff9b165c8b01fea,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f0/00e3ef5176395b067dfc3f3e1256a80c450015,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f0/6fc8462c24658c6fd7e6bfbe4674e8fa939574,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f1/4d85b9c0728dfa70dbe7ed7060be1829b693e9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f2/24d5ed320ad2adf8fc3d4440914d4905745634,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f2/2a5d6f5d408e44c16c54917e26e6bb35a25b44,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f2/839bc33331c39937504486e6ac0d8faad3b3f8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f2/bda107919a3f6a758cbe9f30d58e7c0920d484,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f3/7625d0505b62f492a5c729986f96b3e4b01cae,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f3/8593bdcc2e700cd5a24d0b96640ca9ad474476,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f4/d8c37461e1748180f9d992e091b687b69823c3,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f5/1e727da32cef0840644320d498ee6ab07d8ff2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f5/9f6c54159382384723ce13c58df9b2f588fb06,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f6/2edea578d50058bef5e6bcc178b88d145564e9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f6/44ed6dfdc0bbdf532b52b1f92b94da4ad23f83,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f6/6ad8efdd5fd84da37a02e7dbb8e780b78dbc9c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f7/4098f8918b13daa330525012b0019a6cb07eda,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f7/a6da29fd720ca4ea8a53613c2f17201bd6ab4a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f8/da7ef145890976512bac4bfbf659c5134cf595,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f8/f71b2ddb314cea22f5f66c9ef35d6a822577c2,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f9/1583623ed1e62f4953a93361a3239d606646c9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f9/9f0a72f116fd7bdbc4b5bde318aea76f476086,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f9/c362bb640c885610615ee69feaf5a343001d6b,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f9/d14764360f4ccefe4ea9e6540538882c75ab04,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/f9/ff745a3354ddad799eeba7eb2e2005d2ceff57,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/fa/051d249363b96269faae77a308345efcc93e09,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/fa/7fb5b81ca83930abfd28d9f0b223f87bff5cd8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/fa/97d6ecb70e05b75481cddac9bd95b029f98f53,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/fb/7c46687c5f8e8cc49d999ba69e1e43696eccfe,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/fb/8f2e260fa66e1f5c2fe6e5b56ab712c8bb32a8,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/fb/a3e6c99a3d4072ef7b94ecc1f94357ea566c33,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/fb/e2a6ab4391e646a026740f7c29a2f3da98198d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/fb/ffa92c2bb7c748d6fc78f9f9dcac604dabb87d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/fd/5435cdd68efd36f5dd03df59016941208c31c9,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/fe/08ce576d0dfa8fb390a845905e34be9d3fb797,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/fe/2244ccd00306d91da5817f97ccadd23988b83d,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/fe/551b31c58f1d40313659b89d045c8db07a90fe,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/fe/f5d9921555377d80a4dfd5a22611a8ac53d972,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ff/21347f155f5908063173baf04fc680100e9c2a,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ff/2afe19060236db8c78eebee5876f47e2b1e7d1,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ff/4944187f9a2a7ba8f5b7a384d0b808ac88e95c,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ff/9253e475388ac5d69a31090d8208f724126b29,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/objects/ff/bec1326ce7ec72d0d94e01a3fff8542a879115,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/ORIG_HEAD,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/refs/heads/dev,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/refs/heads/main,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/refs/remotes/origin/dev,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/refs/remotes/origin/HEAD,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/refs/remotes/origin/main,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+.git/refs/tags/v0.1.0,,EXCLUIDO,Historial e índice conservados localmente; no duplicar secretos históricos,
+docs/1_especificacion_tecnica.md,docs/1_especificacion_tecnica.md,IDENTICO,,4ce0b128921277bd75c39a8bd824b2335f06a2c4de92ef42238c5ae7b2ae14ff
+docs/2_diccionario_de_datos.md,docs/2_diccionario_de_datos.md,IDENTICO,,dd828ba4c404fb8dadcdd0227726764c5a106d5e5d446b0a775c9846da52b1d1
+docs/3_diccionario_de_datos_tabla_campo_por_campo.md,docs/3_diccionario_de_datos_tabla_campo_por_campo.md,IDENTICO,,22e661af0d4f9b71a56596582ed620c9bec76412eb94164753c7d06b4fba64a8
+docs/architecture-map.md,docs/architecture-map.md,IDENTICO,,eb5df41b664c557cdf729d3562816d95a713090497475eaebf66c84505b47e2e
+docs/blueprint.md,docs/blueprint.md,IDENTICO,,512b691a52b6944cc823dc1e9d4cf9143db2fc4cd65cc2dacb424302db63c4ac
+docs/diagrams/c4-components.puml,docs/diagrams/c4-components.puml,IDENTICO,,aeef343ccc99e1db95b770a451c0cc25fd91e25968e41d35d289c3937395640f
+docs/diagrams/container.mmd,docs/diagrams/container.mmd,IDENTICO,,dc0536ac9ace8150e398fda52af32e05fe4bbdf07408200b106993d68c3a59e5
+docs/diagrams/deployment.puml,docs/diagrams/deployment.puml,IDENTICO,,0f20011fd6b0acd62cebb57a923580caca461382278a8cde8d48608b87a8570e
+docs/diagrams/erd.mmd,docs/diagrams/erd.mmd,IDENTICO,,a68c2cfcb922fd74d8c3d2123cad336f144b1553b0240238bbef33b98ff2d1d7
+docs/diagrams/frontend-dataflow.mmd,docs/diagrams/frontend-dataflow.mmd,IDENTICO,,612cf0cfac34a800ecbeace61b818d9920d737faff6f013098a2492fd3077ace
+docs/diagrams/sequence-booking.mmd,docs/diagrams/sequence-booking.mmd,IDENTICO,,681fd97fff976d47e8f61cc6e88550fd80a645a1c7ee75637b18b7e2f2d05385
+docs/diagrams/sequence-login.mmd,docs/diagrams/sequence-login.mmd,IDENTICO,,25b89ef2f11bdc0072b76e5b177fadba44b5c0e396f9bb5f4671f33d9bdf52cc
+docs/diagrams/system-context.mmd,docs/diagrams/system-context.mmd,IDENTICO,,dd9506bf9270de3e7d39830c661ec4f7cef4af31c865b827b2f3c89aef8c2d04
+docs/diagrams/ui-components.puml,docs/diagrams/ui-components.puml,IDENTICO,,0a5c40a96d8ad984c729783a1ff8abaf7449f745d7cb52d0cf10bcc4dc570562
+docs/INEGI_IMPORT.md,docs/INEGI_IMPORT.md,IDENTICO,,036134cf20ec9dff1f45fb6bd5fcc366334a6521d76a220d82ce0ee2b0091a22
+prisma/dev.db,,EXCLUIDO,SQLite histórico de prueba conservado en respaldo; no necesario para PostgreSQL limpio,
+prisma/migrations/20260327190000_init_postgresql/migration.sql,prisma/migrations/20260327190000_init_postgresql/migration.sql,IDENTICO,,4f36a66a6181bf4973b0a8589b500aefd60b233265fc66eadc2e20ed79535bd9
+prisma/migrations/20260328120000_add_staff_fields/migration.sql,prisma/migrations/20260328120000_add_staff_fields/migration.sql,IDENTICO,,6e3c74b8e77cc2bf02e58a91d06bfda10089175d27ae604a441d213db673789e
+prisma/migrations/20260328123000_add_can_manage_admins/migration.sql,prisma/migrations/20260328123000_add_can_manage_admins/migration.sql,IDENTICO,,4ae8b09c485ef36b4dd21d64ef3569b0a749e43af9e687589d939193898b5791
+prisma/migrations/20260330194920_timestamp/migration.sql,prisma/migrations/20260330194920_timestamp/migration.sql,IDENTICO,,5437bb3dcc6a564f63b64335d8660e026cf226e03a7a5152af3a2a32171271b7
+prisma/migrations/20260331120000_add_establishment/migration.sql,prisma/migrations/20260331120000_add_establishment/migration.sql,IDENTICO,,d932b79e3eb3296fa9f38a297c685aa41f0ef2aefa5920c13bbddb1be4da54a9
+prisma/migrations/20260331123000_ece_core/migration.sql,prisma/migrations/20260331123000_ece_core/migration.sql,IDENTICO,,69b04b53aa25b640b25fed00ec15b8f93fed74052e0d9c2e835119c5970ccef0
+prisma/migrations/20260331130000_establishment_location/migration.sql,prisma/migrations/20260331130000_establishment_location/migration.sql,IDENTICO,,487f4a8aae5eea9d3200118444372949db28e7e0d973a24a099a15f3ea494f52
+prisma/migrations/20260331133000_establishment_module_flags/migration.sql,prisma/migrations/20260331133000_establishment_module_flags/migration.sql,IDENTICO,,ab8849b4f6f72abf52628f79a96bb8e48e9be6ca2531c85337d77fe765bbc005
+prisma/migrations/20260331134500_ece_interconsult_referral/migration.sql,prisma/migrations/20260331134500_ece_interconsult_referral/migration.sql,IDENTICO,,887c6a5cb8b8a882c7c2cda4818a67407fab1cdb0dc2ce436f513cb78934a772
+prisma/migrations/migration_lock.toml,prisma/migrations/migration_lock.toml,IDENTICO,,693566b52c49db47a2b0901d12400aa3d710d13a49f4a2a154b80c0505ed737c
+prisma/migrations_sqlite_backup/20260325152549_init_schema/migration.sql,prisma/migrations_sqlite_backup/20260325152549_init_schema/migration.sql,IDENTICO,,569762d71d2940160917bb818863f2f9c40a5103ce89f60671eb700ffde0b5af
+prisma/migrations_sqlite_backup/20260325160146_s_admin/migration.sql,prisma/migrations_sqlite_backup/20260325160146_s_admin/migration.sql,IDENTICO,,d90d8d1bd862a776a2e66d9e63e56b082c67be53fbeefd667188bb0269ea8ad7
+prisma/migrations_sqlite_backup/20260325163830_cant_med/migration.sql,prisma/migrations_sqlite_backup/20260325163830_cant_med/migration.sql,IDENTICO,,d737b101c4f5f12652164fccd0567f4cd7e47c84adba9d9866659ccbd78acdb7
+prisma/migrations_sqlite_backup/20260326153227_add_clinic_branding/migration.sql,prisma/migrations_sqlite_backup/20260326153227_add_clinic_branding/migration.sql,IDENTICO,,a09aa16a336a2b7c9ac9d7d78ffb1ef398da6aaf0d48bc174f8e190b54be7c1e
+prisma/migrations_sqlite_backup/20260326155811_add_media_images/migration.sql,prisma/migrations_sqlite_backup/20260326155811_add_media_images/migration.sql,IDENTICO,,f5ca58e3924b15d04cfddf666e15cd6de1f8ecf21edea9c738aef50603953a48
+prisma/migrations_sqlite_backup/20260326162903_make_booking_doctor_nullable/migration.sql,prisma/migrations_sqlite_backup/20260326162903_make_booking_doctor_nullable/migration.sql,IDENTICO,,b708e7875be26e88439c09ecc567a2b00e293dfb14be6b8a5c3cce9066b2ce3a
+prisma/migrations_sqlite_backup/20260326195414_add_session_last_active_at/migration.sql,prisma/migrations_sqlite_backup/20260326195414_add_session_last_active_at/migration.sql,IDENTICO,,bcc6dd2dbde594ab368e58bdcae84f3588eb74e400b311cd93b32e2e3a8e64e8
+prisma/migrations_sqlite_backup/20260327013220_add_room_type/migration.sql,prisma/migrations_sqlite_backup/20260327013220_add_room_type/migration.sql,IDENTICO,,6f500955b86d5309ca05746d7529ec3481229b8380000da1fd30afafe514d486
+prisma/migrations_sqlite_backup/20260327015732_add_theme_palette/migration.sql,prisma/migrations_sqlite_backup/20260327015732_add_theme_palette/migration.sql,IDENTICO,,2863f93c3ece47c0dc3e6088e36b400114ae59d889f99eb4c7628c9986dd4c50
+prisma/schema.prisma,prisma/schema.prisma,IDENTICO,,f4c255a744b6f0fe44e026e31e441d715133f1661d2f1460897528200622a5ab
+public/catalog/icons8-doctor-100-2.png,public/catalog/icons8-doctor-100-2.png,IDENTICO,,18265d189ba34fe90e716f9c5ae72e362ec4f43f76d587edcd99b871a8575f62
+public/catalog/icons8-doctor-100-3.png,public/catalog/icons8-doctor-100-3.png,IDENTICO,,e8115a57e7705d4a0e241f9b65cf70bea80cce9750b354b5c578fcbfdcef5ab1
+public/catalog/icons8-doctor-100-4.png,public/catalog/icons8-doctor-100-4.png,IDENTICO,,663e36103408f9ca9b19604e0d9331c9d6ad762b72e6021a29a23f5850f83af7
+public/catalog/icons8-doctor-100-5.png,public/catalog/icons8-doctor-100-5.png,IDENTICO,,08d24661a9f33b17fc8e5b47877dabe7e23c854ced2fb1c3e6f85c058b064611
+public/catalog/icons8-doctor-100-6.png,public/catalog/icons8-doctor-100-6.png,IDENTICO,,49f3cecc1a23f0ecbfb1e8badf0cde7b20b026995a809b76b5abbe2d3a0cd5f1
+public/catalog/icons8-doctor-100-7.png,public/catalog/icons8-doctor-100-7.png,IDENTICO,,93e94cbf4c75957a007b727d0df2d3d69209939654f4a988f020b3947e04e59f
+public/catalog/icons8-doctor-100-8.png,public/catalog/icons8-doctor-100-8.png,IDENTICO,,b1eda5c4d8d79f67b115fa3b9ed764455c34cd5423c98daaad630b33a6a6e3c2
+public/catalog/icons8-doctor-100-9.png,public/catalog/icons8-doctor-100-9.png,IDENTICO,,b00b65a25bc5135434838ecc4f3b7662c2a14674755d8898a54b436a4d951ee9
+public/catalog/icons8-doctor-100.png,public/catalog/icons8-doctor-100.png,IDENTICO,,b80f727db87cb10ad950494f53bc3b3c8c32c1315873875d62b1c251e7330def
+public/catalog/icons8-medicina-100-2.png,public/catalog/icons8-medicina-100-2.png,IDENTICO,,6140d528e133f49fd6d039eae50897aa6cb58d120c87c20972a8b709f7aa9945
+public/catalog/icons8-medicina-100-3.png,public/catalog/icons8-medicina-100-3.png,IDENTICO,,1a48ddbc2a8a54958959af1ce32cb8d1c37d5b5a489b9d78c5ddde1450b16457
+public/catalog/icons8-medicina-100-4.png,public/catalog/icons8-medicina-100-4.png,IDENTICO,,c1726acb84f1fa8aaa08d39af4ffa08c08bd09de8b5aa267296e889575195977
+public/catalog/icons8-medicina-100.png,public/catalog/icons8-medicina-100.png,IDENTICO,,45567d9222834c10938693619f8c9e6a3f1a76bf1a15fff85dc98e22890056d8
+scripts/check-settings.js,scripts/check-settings.js,IDENTICO,,c831805c533a0b1036d755affedb46baae694ead99a53eb4307a999f1560b242
+scripts/clear-all-data.js,scripts/clear-all-data.js,IDENTICO,,8a5cb71aff8022255498835007c462f5f773f6d062d2df90ece93ee6cd9da7e4
+scripts/create-admin.js,scripts/create-admin.js,IDENTICO,,da86bfaa4c0496322a2ff0d56ba7b73eef270484c75efdab4cbc1a2c70888d56
+scripts/ece-import-inegi-resume.js,scripts/ece-import-inegi-resume.js,IDENTICO,,ded1dfb3674d3740b06880f88c9dbbea5b4d11ea6cf7106fece4a0f86d8371ad
+scripts/ece-import-inegi-retry.js,scripts/ece-import-inegi-retry.js,IDENTICO,,63d0fe032b45ff2ba4f13aae8dbbf526bf929c04ffdf152779df15235b31e81c
+scripts/ece-import-inegi.js,scripts/ece-import-inegi.js,IDENTICO,,c1237418c7fad97945156aac53a3582e1ed9331ff9f3b1e4340150d52c0841b1
+scripts/ece-init-establishment.js,scripts/ece-init-establishment.js,IDENTICO,,a83111b4539fea5734dfb1baae083eebdaf817950eaf0ddf4672bacfca424418
+scripts/ece-seed-catalogs.js,scripts/ece-seed-catalogs.js,IDENTICO,,f2d887338388d1881c00a1d2661385e628bd4d35b91f7d7af710ac55c593b3ae
+scripts/ece-seed-clean.js,scripts/ece-seed-clean.js,IDENTICO,,6a822e239cb2372cd0477f0595e8954b1c3a72d05e17cf07634624c05ef6f29f
+scripts/ece-seed-data.js,scripts/ece-seed-data.js,IDENTICO,,d4d6dc13fffdb78b603791d66ec26f4c97f6b2e310e0a1ce35f2973c99d11217
+scripts/promote-super.js,scripts/promote-super.js,IDENTICO,,1e9cecde3c3e2bb057bbca0a838b8cb391f1e8df2dd19d1319c77d91e678ec77
+scripts/seed-bookings.js,scripts/seed-bookings.js,IDENTICO,,32039c6e67df23ff28c811bebdd1c1a9fd51c1d3e4ec147733fc44d3a49f680a
+scripts/setup-local-server-task.ps1,scripts/setup-local-server-task.ps1,IDENTICO,,f1d3c59ff1f965f08aba163fbde3c25b30787b88dbb8bcf8981eed61d6756b80
+scripts/setup-local-server.ps1,scripts/setup-local-server.ps1,IDENTICO,,7d42c61dc5a049fbd180ccc98c7e89e93e25bf4599e36220fdbf079ea860307a
+scripts/smoke-api.ps1,scripts/smoke-api.ps1,IDENTICO,,2030c5c19762cc0fafe7b8c011e35589964d2199ff870eb87739c50a9d2b3775
+src/ai/dev.ts,src/ai/dev.ts,IDENTICO,,963f1e0557c8044c5fef9cb98bd5eca0f91cdc120598ccda5afaf9563937922d
+src/ai/flows/automated-conflict-resolution.ts,src/ai/flows/automated-conflict-resolution.ts,IDENTICO,,cc7ab07497343baadc9821d809d9327d25dc2781a1f43817cd5524768686ea5b
+src/ai/genkit.ts,src/ai/genkit.ts,IDENTICO,,677e628a71741ccc2ea875baa71662fa939f05c357f78bb567fc582a606c17bc
+src/app/admin/admin-client.tsx,src/app/admin/admin-client.tsx,IDENTICO,,97ee7d498a615d7fbaec89303246c5f2f6cfd95d8859835e0a0264cb23007743
+src/app/admin/branding/page.tsx,src/app/admin/branding/page.tsx,IDENTICO,,db0072ba4c1a0d642c4bcfc421b2f860783bf9ab265ae34ddd5b5d3b3c682f65
+src/app/admin/doctors/page.tsx,src/app/admin/doctors/page.tsx,IDENTICO,,03f0e285eabdf92e306ee596b248d3964839e9fbb7a4fe5529af07457e9354b5
+src/app/admin/establishment/page.tsx,src/app/admin/establishment/page.tsx,IDENTICO,,b4d7dac84ec64087109b06acd00575fff7b7bc78672fa48bf12e3c07c6eacf19
+src/app/admin/layout.tsx,src/app/admin/layout.tsx,IDENTICO,,e8e3e0c0571d1b00a0f26d8845e9d1bf3278d662f71094930eadd18e0d207938
+src/app/admin/page.tsx,src/app/admin/page.tsx,IDENTICO,,e729bb65f71d752ccf571fa6f7120de75680c2a3eb1f33787ae53a5430914fb0
+src/app/admin/rooms/page.tsx,src/app/admin/rooms/page.tsx,IDENTICO,,a7b4e3e57ed45842fe7bfe7a97363ad5a04665fd20a5c9208bc1f4fb5375395e
+src/app/agenda/agenda-client.tsx,src/app/agenda/agenda-client.tsx,IDENTICO,,3456029a179e9745fea8aebb155576c9edb5eabfaeb66fa1035f11d797ab7d4a
+src/app/agenda/page.tsx,src/app/agenda/page.tsx,IDENTICO,,14a76ee1e08613057ffffe30cdca42e1d53b284ba29d4b2520f48bfcc71406d5
+src/app/api/auth/login/route.ts,src/app/api/auth/login/route.ts,IDENTICO,,113a4f9fa54dab58ac0c88adfb5eb5800fade4e1ef602b34dd4f0bd57848b1c6
+src/app/api/auth/logout/route.ts,src/app/api/auth/logout/route.ts,IDENTICO,,7b4bd3b390442b0c6ab546fdb3d06b4fb06a66668d05cc57d1a854839a987a72
+src/app/api/auth/me/route.ts,src/app/api/auth/me/route.ts,IDENTICO,,68519885d19b4d26ce614b1b8561220e5cde7000d37e82db25c9795a206b95d1
+src/app/api/auth/unblock/route.ts,src/app/api/auth/unblock/route.ts,IDENTICO,,d4d0671f66b727431c288bada299ea0318cfb9354ed348ee0a0be4063fa99f94
+src/app/api/automated-conflict-resolution/route.ts,src/app/api/automated-conflict-resolution/route.ts,IDENTICO,,e403df8e958e40c15fbe8a46e24601ab58d30d03dde02980bf21af563fd855cc
+src/app/api/bookings/route.ts,src/app/api/bookings/route.ts,IDENTICO,,8e1a327d141f3da14c5759fee2dc6e949b3e6195feb6b7ef884b9b544943e56d
+src/app/api/bookings/status/route.ts,src/app/api/bookings/status/route.ts,IDENTICO,,6a783c24ccc2d0e8bcc53b7437301febbb27eddcd5797dbf0cced0d27f77ac5a
+src/app/api/doctors/me/route.ts,src/app/api/doctors/me/route.ts,IDENTICO,,9895648fad54f04aacd91de0f2b2a0c7945c7b3c32cacb32a54398a588c7e3a7
+src/app/api/doctors/route.ts,src/app/api/doctors/route.ts,IDENTICO,,26812d0f4982d9aa984fc97c95bb15643cdcf177e18f151bc307e3fc3949e966
+src/app/api/ece/catalogs/base/route.ts,src/app/api/ece/catalogs/base/route.ts,IDENTICO,,b85b89d34f390e691fcccee3f263f7ae79ae97c42e4ac950b69f26d89ea033e3
+src/app/api/ece/catalogs/localidades/route.ts,src/app/api/ece/catalogs/localidades/route.ts,IDENTICO,,e5344476bc87a0d1485bd4bc0fa72b555d69b2364828500d64d296091607e78e
+src/app/api/ece/catalogs/municipios/route.ts,src/app/api/ece/catalogs/municipios/route.ts,IDENTICO,,1df8b1ae61d6b9dbbee69ff255f6dfc867dd7ff54e6caabfcd356f6501db62c9
+src/app/api/ece/catalogs/tipo-establecimiento/route.ts,src/app/api/ece/catalogs/tipo-establecimiento/route.ts,IDENTICO,,70ef93899ada7dd86340c6e954aaab8b9137e6c4dd789dd53eeb0bc633afef62
+src/app/api/ece/documents/consent/route.ts,src/app/api/ece/documents/consent/route.ts,IDENTICO,,21b76d6c6efe631cbaa926172977ae9145f674c54615ecfe11f6ca4ebce4234a
+src/app/api/ece/documents/diagnostic/route.ts,src/app/api/ece/documents/diagnostic/route.ts,IDENTICO,,c487d82ed81262913d8bba584ac7db90ab3e36e90b157b574f1f7877e088be5f
+src/app/api/ece/documents/evolution/route.ts,src/app/api/ece/documents/evolution/route.ts,IDENTICO,,e84dd920eb4eb33e2204e46164205a4434496a30ad0975405311f8303901dbeb
+src/app/api/ece/documents/history/route.ts,src/app/api/ece/documents/history/route.ts,IDENTICO,,71e7946c47606a2de111548cb73736f66d01ea0265beafc11405208b3c4fc4c4
+src/app/api/ece/documents/interconsult/route.ts,src/app/api/ece/documents/interconsult/route.ts,IDENTICO,,3aef335a1799c1ef538a7fefcdd541f23e6c3559bb3bd7c2efb8458a82d05a2d
+src/app/api/ece/documents/latest/route.ts,src/app/api/ece/documents/latest/route.ts,IDENTICO,,429ad290fe58c9f8846b90669ef4c20d95da78d3a54102bc4e98ca189e6c938d
+src/app/api/ece/documents/nursing/route.ts,src/app/api/ece/documents/nursing/route.ts,IDENTICO,,e4418bd2db2979f86de0d3768cf2953fa12041cfda5f413d5803466f0c8a36ce
+src/app/api/ece/documents/referral/route.ts,src/app/api/ece/documents/referral/route.ts,IDENTICO,,65772c2a823a48d38014be0abc9dd9c8833168391b0ad966d0e58a6bdf7f420f
+src/app/api/ece/documents/[id]/audit/route.ts,src/app/api/ece/documents/[id]/audit/route.ts,IDENTICO,,512032cd7ec5c5368c9e9483fb0662c5b6b0755cb17ff0443abdadc2520ba164
+src/app/api/ece/documents/[id]/lock/route.ts,src/app/api/ece/documents/[id]/lock/route.ts,IDENTICO,,27512587f0dc8c373d297f640eb31cf3bc3892c4a7570a8c2c5fad31452ce455
+src/app/api/ece/documents/[id]/sign/route.ts,src/app/api/ece/documents/[id]/sign/route.ts,IDENTICO,,bc09540272dbca6e20ae65950580d79bac832e58ca072434ef12ebacbafe152a
+src/app/api/ece/documents/[id]/version/route.ts,src/app/api/ece/documents/[id]/version/route.ts,IDENTICO,,04de0667f3f56eda454eaecea9837f7dacb48e389af3432b4e407aafdb580c20
+src/app/api/ece/establishment/route.ts,src/app/api/ece/establishment/route.ts,IDENTICO,,c7f3bff8e477c6390cf754d6fbdef36f3710c8fefcfe6e88f83e77686f6e87c5
+src/app/api/ece/health/route.ts,src/app/api/ece/health/route.ts,IDENTICO,,17fb4441b79d855cdf2adae2b262a1d2b8f9c7a94cc0d1f8496cd199ed504131
+src/app/api/ece/patients/route.ts,src/app/api/ece/patients/route.ts,IDENTICO,,949c6233efd32ec53f790e65183d53fea9c1fa65c92ca30bcc51d4a46c83a3b6
+src/app/api/ece/patients/[id]/route.ts,src/app/api/ece/patients/[id]/route.ts,IDENTICO,,5fb32d41e7b5c53e0e168ba01ea85bcb31ac179b28b9aabfacd5994444287286
+src/app/api/ece/records/route.ts,src/app/api/ece/records/route.ts,IDENTICO,,68bc8aa7673539e11a6942db36416beb5777aede47734b7a9397d2fca2c1523b
+src/app/api/ece/records/[id]/documents/route.ts,src/app/api/ece/records/[id]/documents/route.ts,IDENTICO,,4e6790cad8a44c76f02b114f9f3f4a8ea98d74cad9b80c31c4001bd1726ced6e
+src/app/api/ece/records/[id]/route.ts,src/app/api/ece/records/[id]/route.ts,IDENTICO,,3d1f38de0088368e989807322c8801a1852b59614aefdb75610ebe274754a1ac
+src/app/api/export-csv/route.ts,src/app/api/export-csv/route.ts,IDENTICO,,9ea2fee758b2775b517b0bc1444b199074c192c5fb96051e7ccd8d98667bac8f
+src/app/api/media/images/route.ts,src/app/api/media/images/route.ts,IDENTICO,,f8603b8fda1cb54402122456090704c34160235a442064197b87ef38668bbeb8
+src/app/api/rooms/route.ts,src/app/api/rooms/route.ts,IDENTICO,,81bc999587a8b80d5546761e6736ccb63aa379197a63376ed072ef1b3c5f33f3
+src/app/api/settings/branding/route.ts,src/app/api/settings/branding/route.ts,IDENTICO,,c420e890b033bfbded2f78f2c9f1677a1ee6bc917fd2a0274aaf97bedbb336f2
+src/app/api/settings/route.ts,src/app/api/settings/route.ts,IDENTICO,,916df48ef629565d8448b76ed951165369cf4d5ac7829056e11508f318fce2cc
+src/app/doctor/page.tsx,src/app/doctor/page.tsx,IDENTICO,,ea5f6b12341f96c4e45c7fc79b4288ea3114fc6ab1ef600210a5e73a6a10fa34
+src/app/ece/consent/page.tsx,src/app/ece/consent/page.tsx,IDENTICO,,c9820bd7ce33a5fe9180b0885ad0290ccf966695c3e04e621f6b0ac2081dadc4
+src/app/ece/diagnostic/page.tsx,src/app/ece/diagnostic/page.tsx,IDENTICO,,c4d601a1e6e10ef21b6463a8e7fefdce1809f673704c66b3041a42ca04b075bc
+src/app/ece/evolution/page.tsx,src/app/ece/evolution/page.tsx,IDENTICO,,32a5c79faad3cb06f316562773a62cc32ff9982f300833b3f430d044ee6116eb
+src/app/ece/history/page.tsx,src/app/ece/history/page.tsx,IDENTICO,,e1cfe11016b69b20d2b9d0b8d3ff549c8b8f543cd0772fb7f0bb0dab0a8f2e7a
+src/app/ece/interconsult/page.tsx,src/app/ece/interconsult/page.tsx,IDENTICO,,63259bd0656ede775eed08ab5d40faf2c88abbb6ff62374a7fb51cc1b115637f
+src/app/ece/nursing/page.tsx,src/app/ece/nursing/page.tsx,IDENTICO,,9114bb82a744d29f118919756efaa78c8500693b6d16a8675a45ba61c2e27978
+src/app/ece/page.tsx,src/app/ece/page.tsx,IDENTICO,,68a74cc86070ded7d4514cb59c5209c7f312cc06ab5fbd56de480bdf9998594d
+src/app/ece/patients/consulta/page.tsx,src/app/ece/patients/consulta/page.tsx,IDENTICO,,05adf10ef5802e4b0135ab8197f1f28bf81f12ef1b1c6bb69caa10e30729d217
+src/app/ece/patients/page.tsx,src/app/ece/patients/page.tsx,IDENTICO,,006bfa8373c656cb5c1c6a0edd0f39e6b338ab913e36ae421aaa652013862b80
+src/app/ece/records/page.tsx,src/app/ece/records/page.tsx,IDENTICO,,6beca3547c1f198a8890de4b49a454b9cb3f85dc89928e9cdee5047a7017f6ba
+src/app/ece/referral/page.tsx,src/app/ece/referral/page.tsx,IDENTICO,,4700c183bdaf8d7239ac14073c213edbc5b48a5de6f7b62d973eec18762ebcd4
+src/app/favicon.ico,src/app/favicon.ico,IDENTICO,,5c56c5e3c4c59c06e0ba3fdb0f551bc1161564e716a614159e57d18077fcfae0
+src/app/globals.css,src/app/globals.css,IDENTICO,,317ac638deb0f9936a0313a34cf8c0e0d280d33d2569ff2c31f5c35583979249
+src/app/home-client.tsx,src/app/home-client.tsx,IDENTICO,,23695ca704146dc4affdedc46fa80c5eb5d126f853db2a88684581690f805a8d
+src/app/layout.tsx,src/app/layout.tsx,IDENTICO,,3894ed5abb83903d94b2dde48754d07d05def8429ab1db7b9d73e0a68eda9ba6
+src/app/not-found.tsx,src/app/not-found.tsx,IDENTICO,,d5aa9c829a4cfd790b741fdecd174b0425fd08d5b340f86bd9a9e84dc97a0991
+src/app/page.tsx,src/app/page.tsx,IDENTICO,,59a9a97b52cdf6010ee49a2fe2ab7d08509cc7a065e51e805e4730d8b03bdaa8
+src/components/admin-settings-provider.tsx,src/components/admin-settings-provider.tsx,IDENTICO,,dcced70f3f65eb32c4fdfa8e486d7babf7df2e1c1e7c23aff24c7b4aadd2b828
+src/components/agenda-modal.tsx,src/components/agenda-modal.tsx,IDENTICO,,10e7c05a6c5839539e56c16346ae206de827f55732bd59e6e7a0de721ff8319e
+src/components/booking-modal.tsx,src/components/booking-modal.tsx,IDENTICO,,013f1da6f93982e6b1eeac6791781931e0c595b41c5a9d15fb711234444e2baf
+src/components/bookings-provider.tsx,src/components/bookings-provider.tsx,IDENTICO,,3b3254a0cd007b418beb62f6e813d8c931db1ed73258d0df4b8215c9535f23e0
+src/components/doctors-provider.tsx,src/components/doctors-provider.tsx,IDENTICO,,f65cd6ba8c8ba216157db9577fc562d9d68dc7bb5ff10e2094e9f87bb7db6192
+src/components/ece-document-actions.tsx,src/components/ece-document-actions.tsx,IDENTICO,,5839e0df4a70765268f44d042fecd15327a2423f7bcae6cf711b2f151f632567
+src/components/ece-document-audit.tsx,src/components/ece-document-audit.tsx,IDENTICO,,f9fa648fac442eba91b63328acb29a8a169ae39a019988f506f16c02d4f72a79
+src/components/ece-record-documents.tsx,src/components/ece-record-documents.tsx,IDENTICO,,27137c5cbf6b18c2ec3fff47d754b3b5d93ce78ebc14ab590922066147232376
+src/components/ece-record-nav.tsx,src/components/ece-record-nav.tsx,IDENTICO,,92883bfaa05ed70f755669359660ec5808f28c94c437180d90d3eda85d932a95
+src/components/ece-status-provider.tsx,src/components/ece-status-provider.tsx,IDENTICO,,22515521b7c5fab4d5b5df513e69918bf04b00e1f3c29b753058c23230742671
+src/components/header.tsx,src/components/header.tsx,IDENTICO,,9a43fbdcc7cf131ae048045c9393d4fa63d7391e7ca6486052b701cd951a057e
+src/components/icons.tsx,src/components/icons.tsx,IDENTICO,,db50d65945980a1e71da57871b283f52ef30583a18e830c99be1814d0cc6a000
+src/components/media-images-provider.tsx,src/components/media-images-provider.tsx,IDENTICO,,ed9742266b3adbaffa363619a4800149960354414f1f6fca8a5dc14db21a7017
+src/components/room-card.tsx,src/components/room-card.tsx,IDENTICO,,4f8d21d4cc11651f698c6f911a7be15807f4fed4ddcefe667e08e7c65c6964df
+src/components/rooms-provider.tsx,src/components/rooms-provider.tsx,IDENTICO,,bb510e1871d11ea6fad1d2021e183f5ef743e9911a406223f81b1d3c5ec7356c
+src/components/session-provider.tsx,src/components/session-provider.tsx,IDENTICO,,0b67631685d18e1ee5d682ef4ac0837137cf91d0d8397377f916997e22cecf33
+src/components/session-timeout-warning.tsx,src/components/session-timeout-warning.tsx,IDENTICO,,9ccb6213341de3a091355e1bdfb9eb745dd3af133b88cc3a37daa46c8e6aff0f
+src/components/settings-provider.tsx,src/components/settings-provider.tsx,IDENTICO,,0d27a7198c59513efcaa628653b1a944ba34f4f38b8016aacb061408f2c7ac82
+src/components/status-badge.tsx,src/components/status-badge.tsx,IDENTICO,,cd07e4fbec92b1ec0639fc36a4d2867f043753462a2ccc2b800e50a1497fa9fc
+src/components/ui/accordion.tsx,src/components/ui/accordion.tsx,IDENTICO,,1cc98c2ab5106d8d476f1da4aa8dd535198a8113513b2c918938ea76d90bbbc9
+src/components/ui/alert-dialog.tsx,src/components/ui/alert-dialog.tsx,IDENTICO,,2ede53a17b342a8265b924563f08d352dc7358a91585b0332b3d4a055b692407
+src/components/ui/alert.tsx,src/components/ui/alert.tsx,IDENTICO,,ed78a053a9db783f48d5dfab7398b630f87c17ed2e237b6f30a3eb153675960c
+src/components/ui/avatar.tsx,src/components/ui/avatar.tsx,IDENTICO,,e78b35ed76c67d8ff50603fbe0dfa4fe600097bd860d89e65beea3e16683dad8
+src/components/ui/badge.tsx,src/components/ui/badge.tsx,IDENTICO,,db977d821af56ae3fb7952182d9c0a076a10c75c38bc2d2b000827e720423d32
+src/components/ui/button.tsx,src/components/ui/button.tsx,IDENTICO,,415ccc47cf69a2a87db699cc6da7f1fdcb799a1f40dab3a6220d91ac8da8abbe
+src/components/ui/calendar.tsx,src/components/ui/calendar.tsx,IDENTICO,,4bc411464e1ddcaeef2343d5b244ed2af30f9a65c2f5cff30b38b8052e495933
+src/components/ui/card.tsx,src/components/ui/card.tsx,IDENTICO,,69afcf9c8e58ca6c3acf43c5b1ec9186bb6c88952f0ff49345dd2666f93d5480
+src/components/ui/carousel.tsx,src/components/ui/carousel.tsx,IDENTICO,,69686986376cbc02a5f907b1ca8a7a759808c4e8df1200517c57ec749e8484cd
+src/components/ui/chart.tsx,src/components/ui/chart.tsx,IDENTICO,,77ac45c5dc42e4d55ae964bf2589cfa823d0f5be3961f5b8a97a82dde90b7a28
+src/components/ui/checkbox.tsx,src/components/ui/checkbox.tsx,IDENTICO,,870e9819040c04fe40dd869b1076f908c63661fae5c627d657d759e4532c2334
+src/components/ui/collapsible.tsx,src/components/ui/collapsible.tsx,IDENTICO,,f4cdd104de29928bfcd40b865c7d08eed9157a537fbb8b5e6d0921f02b63cc04
+src/components/ui/dialog.tsx,src/components/ui/dialog.tsx,IDENTICO,,60d5246653c714fc12a67743ee5951331ecd2548cdaef9a599922bcb14da26db
+src/components/ui/dropdown-menu.tsx,src/components/ui/dropdown-menu.tsx,IDENTICO,,ca0802c2e73d06aaca91242e6c2edb5451168c37770d2675bf98245d6f7f2517
+src/components/ui/form.tsx,src/components/ui/form.tsx,IDENTICO,,0d812c11a1afa799fb2bfa8f1e11052eacb64252c4b52be969a5f89aae1f52fb
+src/components/ui/input.tsx,src/components/ui/input.tsx,IDENTICO,,b326e2af874b14aa2ac18096ddbec512c6258f3fafc20ba6c8262818d48e6a5b
+src/components/ui/label.tsx,src/components/ui/label.tsx,IDENTICO,,2eac8fbb04002c42b0fbc4062d20d131e421796eaf65c37d2049e29e42ecbc5a
+src/components/ui/menubar.tsx,src/components/ui/menubar.tsx,IDENTICO,,cc9eca19634c19ba2ff5bf5978452ee7969f15ea6dd61554a4cde1b1a788a48d
+src/components/ui/popover.tsx,src/components/ui/popover.tsx,IDENTICO,,2cd24fbc2c91c225d496060f2f10d55f884e643f682bfb5c06aa51cbc305c10a
+src/components/ui/progress.tsx,src/components/ui/progress.tsx,IDENTICO,,8c036da4baed076de68d27719929dc98151a81b51456bfa6a2488d835303b1d7
+src/components/ui/radio-group.tsx,src/components/ui/radio-group.tsx,IDENTICO,,4e0515412cad83083f8b13e0f8f6bbdd4dd74d4156601f969a353a822de66a50
+src/components/ui/scroll-area.tsx,src/components/ui/scroll-area.tsx,IDENTICO,,edbaecbc4f5cb6e16ecb39d3678d81b26e1a968dfc273dbb77821de3c8626377
+src/components/ui/select.tsx,src/components/ui/select.tsx,IDENTICO,,1aba9cfb792bfa02b0fc8764dfd524d23e2191367863545963940034f61526ee
+src/components/ui/separator.tsx,src/components/ui/separator.tsx,IDENTICO,,995c54f1c5c688f712a675fe35d55bcada2b31dba561dcc71553a1ad601e59ec
+src/components/ui/sheet.tsx,src/components/ui/sheet.tsx,IDENTICO,,9051eb9d885a18c0521c63c945480effcfca29282d2a342cb3ce7f9d080c6d38
+src/components/ui/sidebar.tsx,src/components/ui/sidebar.tsx,IDENTICO,,ebd48b388f6a7312085e23af9481b7c225bbcfd01e1d0721423ed68692375a89
+src/components/ui/skeleton.tsx,src/components/ui/skeleton.tsx,IDENTICO,,a72a9d8fc1c1999b5411a33391c5e70048863c5865629077280e943ca85689a8
+src/components/ui/slider.tsx,src/components/ui/slider.tsx,IDENTICO,,48bd0ba32cc7f341ecca995374be73111da2f761694cfcf91dbf8d4d9e632c06
+src/components/ui/switch.tsx,src/components/ui/switch.tsx,IDENTICO,,2cb63bb07b23867e89b026d82bd7817448511d4c547ec1f251d80f9edb4f4dfc
+src/components/ui/table.tsx,src/components/ui/table.tsx,IDENTICO,,1da243956282c040db49d5718d2f0093a705fbbdfa3a25f51c1a31a069c45093
+src/components/ui/tabs.tsx,src/components/ui/tabs.tsx,IDENTICO,,0a16955983c96c27e2a315ac3c930f624ff28f41a2815aa17151aa3bc574ebba
+src/components/ui/textarea.tsx,src/components/ui/textarea.tsx,IDENTICO,,34c44c1e58c91af860baf000f416b5d921b645d868850ef7008acae0620eef0a
+src/components/ui/toast.tsx,src/components/ui/toast.tsx,IDENTICO,,45f9af4bf527ecf86501fedcf1559b8338f9ad923e7ec817ba590a006a4a610d
+src/components/ui/toaster.tsx,src/components/ui/toaster.tsx,IDENTICO,,05e5b3eb44dce90b44e42ca3b4bdc582c5f4bf1652e38237ff7276aa6bd66d8f
+src/components/ui/tooltip.tsx,src/components/ui/tooltip.tsx,IDENTICO,,e4c39a17833122e02fbe896914e466bf101ea7173dc3d8f18a0201414c74fffc
+src/hooks/use-booking-manager.ts,src/hooks/use-booking-manager.ts,IDENTICO,,c451eaffea22acfde51f1cdc00e15aece3b8de22a4a40a816d31ff9c8c0b09f4
+src/hooks/use-current-doctor.ts,src/hooks/use-current-doctor.ts,IDENTICO,,c94e136b9d8c13637c9d8507f4a624be7946970a64ec6efd491a481ea2d476b3
+src/hooks/use-doctors.ts,src/hooks/use-doctors.ts,IDENTICO,,0f582e1176790464ede9bbd736fc2dacb7c717c156f430413487a7ef2523608c
+src/hooks/use-is-admin.ts,src/hooks/use-is-admin.ts,IDENTICO,,a6c9da036a67a9f3b519ff21683bd231722036eba086b62a727ea4707b3e8e31
+src/hooks/use-is-doctor.ts,src/hooks/use-is-doctor.ts,IDENTICO,,faaaa50feadeb9007b258cd15146218033df91ccb77164b86dd372607df87717
+src/hooks/use-media-images.ts,src/hooks/use-media-images.ts,IDENTICO,,1d7444cf6c0c356f3eec07cb6cd74994d06c3444c5671a04d1da879f91f049e8
+src/hooks/use-mobile.tsx,src/hooks/use-mobile.tsx,IDENTICO,,ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b
+src/hooks/use-patient-summary.ts,src/hooks/use-patient-summary.ts,IDENTICO,,a9e5230ba1b1dcf09082a36aece6f26c30ffe2c2f0179f67b9ecb83d05b8a5a9
+src/hooks/use-record-summary.ts,src/hooks/use-record-summary.ts,IDENTICO,,067c9d8f56953daa93c4b0c41d9a7db45780e58b57c5c18b49349fab2a35be87
+src/hooks/use-rooms.ts,src/hooks/use-rooms.ts,IDENTICO,,c38a460bb214071670b61f9f6fa9dea4aabe97043817a6272d5bd23630a312d2
+src/hooks/use-session-user.ts,src/hooks/use-session-user.ts,IDENTICO,,f9611f863e7d426c00ee9a1a18e0e0aa248df3a189ee388311ab2b3a712bce50
+src/hooks/use-settings.ts,src/hooks/use-settings.ts,IDENTICO,,0c75adb5c2838cf077148c45c606c9170046aa4bf359fc92253cf94e039b1bbf
+src/hooks/use-toast.ts,src/hooks/use-toast.ts,IDENTICO,,03e892344ad170438ccfc156b4ee7ff0be4e535a2939e038f64556ce03b934ed
+src/lib/api-auth.ts,src/lib/api-auth.ts,IDENTICO,,ae3fbf36fcb9abc4a66496ffe1b013905d9f8bb75a260ef21428d114e3d3938c
+src/lib/auth.ts,src/lib/auth.ts,IDENTICO,,2638700038e26d2824b7604dd5dac38a791c7d2f8e0d9ed708e91b83713f4132
+src/lib/db.ts,src/lib/db.ts,IDENTICO,,88c1343b97c165d8446685db0131bbda9604fa8e7c0874da5b3ffae8d4b5a224
+src/lib/ece/audit.ts,src/lib/ece/audit.ts,IDENTICO,,876378b2d7a9380c56705ac968d83a99852fe945a78248c90647ec8751f6c16d
+src/lib/ece/documents.ts,src/lib/ece/documents.ts,IDENTICO,,6be638a92f27964bb0a643150432f4f7da778fd33f575c33016b9642c123ed45
+src/lib/ece/establishment.ts,src/lib/ece/establishment.ts,IDENTICO,,8aec3d69c6fb3adac9d2bc1c60be834d2650bbd9ace38a5a1bf99fc9a8053f59
+src/lib/ece/feature.ts,src/lib/ece/feature.ts,IDENTICO,,8a8fbfe8fed1e2b6d6f27e66d8c9b9e6baabffbdaa04dae55523ab341a5141a7
+src/lib/ece/guard.ts,src/lib/ece/guard.ts,IDENTICO,,b5f01253b4add2ac3dbe1954b4f205b9c453f5b2dcb63069ecc01df1be0fc58f
+src/lib/login-rate-limit.ts,src/lib/login-rate-limit.ts,IDENTICO,,e51f4e63e72aaf3b57c46ca153d7ba2b97b0020e250476dc8d9f162c9eba9559
+src/lib/theme-palettes.ts,src/lib/theme-palettes.ts,IDENTICO,,be1dfb6b2214b9d7c3a8bdb652fd9bd6a87c0fab936cca1848134979d6130e49
+src/lib/types.ts,src/lib/types.ts,IDENTICO,,d07826522d395c7a695e46293701a72d2462da1d99920ffcb139199559c3ab2b
+src/lib/utils.ts,src/lib/utils.ts,IDENTICO,,65772054257cec5ebe9f9525134819110d118b70dc32f8d8a817dbdb4e801727
+src/types/bcryptjs.d.ts,src/types/bcryptjs.d.ts,IDENTICO,,2459388432a96e4ee0bd26e47a721dffe7cace8600d8aa249619100056849c2e
+.env,,EXCLUIDO,"Configuración privada excluida, no leída",
+.eslintrc.json,.eslintrc.json,IDENTICO,,1589a15e55fbebc6519c95d91d8f0a090618f20dc78e479858b9c27552484961
+.gitignore,.gitignore,MODIFICADO,Permitir .env.example y excluir logs,3f7c423c8d8f79ff58320e28a30d8839c7ec7ac89ca53140a1bb3bd396b240e1
+.modified,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+.pm2-ecosystem.cjs,docs/recovery/historical-config/.pm2-ecosystem.cjs,REUBICADO,,2def56c516d8e1d4fa3ee5b0824243ef55e1dc4e19eba09a61b55f35254b9ce8
+components.json,components.json,IDENTICO,,1e487be8346e9354053e052f8b3e9bcf810d990c01887b652ef11b04b48332fa
+docker-compose.yml,docker-compose.yml,MODIFICADO,,7274e29f80592938685f4a850bdb530056193c7a7c754bc127c22c723c3e149a
+ecosystem.config.js,docs/recovery/historical-config/ecosystem.config.js,REUBICADO,,2def56c516d8e1d4fa3ee5b0824243ef55e1dc4e19eba09a61b55f35254b9ce8
+implementation_plan_detailed.md,implementation_plan_detailed.md,IDENTICO,,f6728a357b95fb92514ae53796ca9958640dec98881675e9eaefeb30c124606f
+INSTALL.md,INSTALL.md,IDENTICO,,0c6de52fafb193ec169f89d620f631e7530e86012ff3fa76bdf9654e59bcb78c
+LICENSE,LICENSE,IDENTICO,,4b8f91cac9c524f34f1579e2c1e1004ee15149ac2ec6d232d1f36e570d2befa6
+next.config.ts,next.config.ts,IDENTICO,,d8d3b0e40cb48f398abacec154f838405491574c37fbd39f4024361a0316ab62
+next-env.d.ts,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+package.json,package.json,IDENTICO,,06e9b1b30ed360d94a7226febf4753690ecab88d4101cd21ed254a710c14d53a
+package-lock.json,package-lock.json,IDENTICO,,5bac88695b458b1771a319e495444ad17e1c139112f2115e13fb15d60bc717a8
+postcss.config.mjs,postcss.config.mjs,IDENTICO,,ac31e2a95ef64fe27ceb4124e101675273107aae2e33bc490b01d919e7f03646
+prismamigrations20260330_timestamps_timestamptzmigration.sql,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+README.md,README.md,MODIFICADO,,ae9bbd1faa5d734525ac14f83b4ef0d35fd660e1346f6cade885224b97ae966f
+SERVER_TESTING_SETUP.md,SERVER_TESTING_SETUP.md,MODIFICADO,,b4fc0c3f788822c6d60bb7dea70ff7cfb48ffa033c9edbcd775423ebd1a561ea
+skills-lock.json,skills-lock.json,IDENTICO,,f4134feefdb2984c576f1c00b744485cc441634c026a717d3f4e5c22b02fb4c0
+SMOKE_API_TESTING.md,SMOKE_API_TESTING.md,IDENTICO,,dc0eba06426e99bd0c453bc0f738576efef106410593e12fd0855aeeb1fe2447
+studio.code-workspace,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tailwind.config.ts,tailwind.config.ts,IDENTICO,,26bc0cc5f6f74c732e5705deda9fc3f3d05c93216fc85dd2b44e5c3ade8b1530
+tmp-blindaje.sql,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tmp-compare.sql,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tmp-copy.sql,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tmp-copy2.sql,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tmp-dev-err.log,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tmp-dev-out.log,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tmp-drop-public.sql,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tmp-mark-migration.sql,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tmp-session-diff.sql,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tmp-smoke-err.log,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tmp-smoke-out.log,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tmp-test-err.log,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tmp-test-out.log,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+tmp-timestamptz.sql,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+TODO.md,TODO.md,IDENTICO,,7a7790ff33e641a7d36f9201e2905d85d15dd3d5df9f8d7788f1a964ae9884bd
+tsconfig.json,tsconfig.json,IDENTICO,,0ec4911d5359788410d10c94b4ab3b5ce47e1323ff3704b9416125b82efa0eaf
+tsconfig.tsbuildinfo,,EXCLUIDO,"Temporal, regenerable o configuración histórica; conservar en original",
+.agents/skills/fbs-to-agy-export/references/flutter.md,docs/recovery/historical-agents/skills/fbs-to-agy-export/references/flutter.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,1b9e4cb4c514a95f2f5abec687a140edd5e5a4925d7f3d743b6cbe97c8a63d2e
+.agents/skills/fbs-to-agy-export/references/nextjs.md,docs/recovery/historical-agents/skills/fbs-to-agy-export/references/nextjs.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,b670ee29a9a553e20811fbb066a35e9eeb78b3cb1ae18201fd92a1ee7112a59b
+.agents/skills/fbs-to-agy-export/references/other.md,docs/recovery/historical-agents/skills/fbs-to-agy-export/references/other.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,583aced7d43dc034f6ce6c7143f0abbc610d0791cbc3d539b5c53c3f1a30297b
+.agents/skills/fbs-to-agy-export/SKILL.md,docs/recovery/historical-agents/skills/fbs-to-agy-export/SKILL.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,6c1c9120d69c52dff44842ee3129c8081bb4152d752cc9cadcbf1b96153815c8
+.agents/skills/next-best-practices/async-patterns.md,docs/recovery/historical-agents/skills/next-best-practices/async-patterns.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,d6851966541b8f14d2e08d4710a0903491e8a0be55af848095f46b6f90d11aa7
+.agents/skills/next-best-practices/bundling.md,docs/recovery/historical-agents/skills/next-best-practices/bundling.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,9dce3efcf3886841634d9898428c6691f3ff5ebc2219e76fb161f2bd6f8974ef
+.agents/skills/next-best-practices/data-patterns.md,docs/recovery/historical-agents/skills/next-best-practices/data-patterns.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,4a3b4b022501820537b94dc0673be2ee0bc686061c2e08b2c25b8fdfe5ebe5a6
+.agents/skills/next-best-practices/debug-tricks.md,docs/recovery/historical-agents/skills/next-best-practices/debug-tricks.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,d6664077b905a9a2c1c7b60e66522df0257f8313e61fac0b9f327e1a169bb4cb
+.agents/skills/next-best-practices/directives.md,docs/recovery/historical-agents/skills/next-best-practices/directives.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,7060405d45db3f9e372428df64b85cbf330f691490b45936a15d2314c45fb48d
+.agents/skills/next-best-practices/error-handling.md,docs/recovery/historical-agents/skills/next-best-practices/error-handling.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,253cfa74b20ee8de82ec9547035b8bb8871135b55bfaa15d085d7f9d5053f494
+.agents/skills/next-best-practices/file-conventions.md,docs/recovery/historical-agents/skills/next-best-practices/file-conventions.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,ee92c8cd848c76ec9d17e6cf74e1c915f99842970b350a4ee301495089ea6ad1
+.agents/skills/next-best-practices/font.md,docs/recovery/historical-agents/skills/next-best-practices/font.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,5cfa0abf0d835c09b5d8f61f6910d44b16acb9f347af4a2040af828c010f5c9f
+.agents/skills/next-best-practices/functions.md,docs/recovery/historical-agents/skills/next-best-practices/functions.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,c0467adf74d4c59e2919bb79562a6a7a2b92a84d2040a49864d596af3e6e0926
+.agents/skills/next-best-practices/hydration-error.md,docs/recovery/historical-agents/skills/next-best-practices/hydration-error.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,2e326719f5d869b7d7efddbee47af083d2adddc7c55aa194711be09d86509915
+.agents/skills/next-best-practices/image.md,docs/recovery/historical-agents/skills/next-best-practices/image.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,21a8fe9bf1ea301fa4842e75e7f5c74759f32ab384251413fcecff746ae7a414
+.agents/skills/next-best-practices/metadata.md,docs/recovery/historical-agents/skills/next-best-practices/metadata.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,35d7ad6c4cd34047ed2fd63b49453a1b6eced92559fa5d016b718cacea25b6c9
+.agents/skills/next-best-practices/parallel-routes.md,docs/recovery/historical-agents/skills/next-best-practices/parallel-routes.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,f801424a163b380309696f17fe4ad94c34bcbd0e4cfa4ae7037620d24ce665a5
+.agents/skills/next-best-practices/route-handlers.md,docs/recovery/historical-agents/skills/next-best-practices/route-handlers.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,a8c7872c7e2e284ca9cd56f4669a266db273d96aab48d90ea8a63388a1a1b04c
+.agents/skills/next-best-practices/rsc-boundaries.md,docs/recovery/historical-agents/skills/next-best-practices/rsc-boundaries.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,a0cf4e2e21eac77a20cd2ed9d64d4ceb2e6a17b6a6e65f21838b1b4ba4a44dde
+.agents/skills/next-best-practices/runtime-selection.md,docs/recovery/historical-agents/skills/next-best-practices/runtime-selection.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,cd27c8e9275ebe804cec4d081fd5fae0fdd4b7e2d89cff79ab793c97760f275f
+.agents/skills/next-best-practices/scripts.md,docs/recovery/historical-agents/skills/next-best-practices/scripts.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,66c96a20163d96b600fb6744000feec6315b88f5c29d0d18d4655c75eef5a313
+.agents/skills/next-best-practices/self-hosting.md,docs/recovery/historical-agents/skills/next-best-practices/self-hosting.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,8d3910a486e58d3d7ac5527045f7215e0c5d764c5369fcc07330f9012874cf2e
+.agents/skills/next-best-practices/SKILL.md,docs/recovery/historical-agents/skills/next-best-practices/SKILL.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,b090e6c6766783066e15f15eeea45c743573d6ba653c98498c3195d78b3d267b
+.agents/skills/next-best-practices/suspense-boundaries.md,docs/recovery/historical-agents/skills/next-best-practices/suspense-boundaries.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,f3a50ceb846ae8044cf0514f7f26f0c2c493b4bd5b13d3b2de620888420be7a0
+.agents/skills/next-cache-components/SKILL.md,docs/recovery/historical-agents/skills/next-cache-components/SKILL.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,766c6f603dc9240d8a65519512caeacbc85ea7db23a0ba67c86b1cfb79e597d1
+.agents/skills/next-upgrade/SKILL.md,docs/recovery/historical-agents/skills/next-upgrade/SKILL.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,1fd634ed86a6274433950d12b3025e850d1a49862f777481003b981f808422ca
+.agents/skills/nodejs-backend-patterns/references/advanced-patterns.md,docs/recovery/historical-agents/skills/nodejs-backend-patterns/references/advanced-patterns.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,efccf6ff4d63ec2a10e71117b2df5125c24925c343c3cb823080b6ce4e969d5c
+.agents/skills/nodejs-backend-patterns/SKILL.md,docs/recovery/historical-agents/skills/nodejs-backend-patterns/SKILL.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,417576e78a446b97f55d21f4c1fa3ad5af5ac7776c8e28e27d2d94a100a98c4c
+.agents/skills/nodejs-best-practices/SKILL.md,docs/recovery/historical-agents/skills/nodejs-best-practices/SKILL.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,d0b1108e7ab352eef4757b5f7b4caf5297deedecf1576790533a401fdee67bfc
+.agents/skills/prisma-client-api/references/client-methods.md,docs/recovery/historical-agents/skills/prisma-client-api/references/client-methods.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,eb672a297cb408f8a866502a7fcfcd2bef21eccaef28b3de274bc1519e100b4a
+.agents/skills/prisma-client-api/references/constructor.md,docs/recovery/historical-agents/skills/prisma-client-api/references/constructor.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,20a4d623df6f910e58db76b1cb8321210582064cf7377ebfc541d27a1272f10b
+.agents/skills/prisma-client-api/references/filters.md,docs/recovery/historical-agents/skills/prisma-client-api/references/filters.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,78c2abd5dd47810bb849e6742776b50553a7dee796b368235d1a0b7e9cc442b9
+.agents/skills/prisma-client-api/references/model-queries.md,docs/recovery/historical-agents/skills/prisma-client-api/references/model-queries.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,c2186b4912f292108bd94c7bd4eef1d5ca0d7ee3542c575d717e7f85a02e43e1
+.agents/skills/prisma-client-api/references/query-options.md,docs/recovery/historical-agents/skills/prisma-client-api/references/query-options.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,28573915f8626eed65c3bc97293406f692ee8d3fceb9c95ae0793c561a08d254
+.agents/skills/prisma-client-api/references/raw-queries.md,docs/recovery/historical-agents/skills/prisma-client-api/references/raw-queries.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,0244eb0e0e6f4f736e571574397c3ffc5f0ce1b3d6ef74497dbbe7a6b8d10a55
+.agents/skills/prisma-client-api/references/relations.md,docs/recovery/historical-agents/skills/prisma-client-api/references/relations.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,efe4c5528b1a5ac6d77ba099edcd23d034b7f3f90c88ed6a0461ab24ef93f406
+.agents/skills/prisma-client-api/references/transactions.md,docs/recovery/historical-agents/skills/prisma-client-api/references/transactions.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,e636d2438ec81a0976f0756c0a68929f7fd152fc31a623b4993bd83f1a3757d3
+.agents/skills/prisma-client-api/SKILL.md,docs/recovery/historical-agents/skills/prisma-client-api/SKILL.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,16c4d9267557708be05f258973f6c60a92f92f05a93c1cac3c343afa3afe2500
+.agents/skills/shadcn/agents/openai.yml,docs/recovery/historical-agents/skills/shadcn/agents/openai.yml,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,92be2f46bf42718ad62fd987d1c0dff5baacc37895bf8ab5e7ba858442b5f997
+.agents/skills/shadcn/assets/shadcn-small.png,docs/recovery/historical-agents/skills/shadcn/assets/shadcn-small.png,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,0ecc62d682727f68fc4937eed19960c706714fa084d44f63028d611ae02bf3d7
+.agents/skills/shadcn/assets/shadcn.png,docs/recovery/historical-agents/skills/shadcn/assets/shadcn.png,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,7d60ad6fec4d89a0d44ba5a3c9283d2fea0047af5467f9227040e20d927d39b7
+.agents/skills/shadcn/cli.md,docs/recovery/historical-agents/skills/shadcn/cli.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,8b979ba249ec0920a3d75ba3ed8dfa12c4277856e28b08f65044a5fb1df6445f
+.agents/skills/shadcn/customization.md,docs/recovery/historical-agents/skills/shadcn/customization.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,327b0de976b667a7ae8a5b40dbe579594917d2d80f0b4d5f8018e0df1c8ffb2e
+.agents/skills/shadcn/evals/evals.json,docs/recovery/historical-agents/skills/shadcn/evals/evals.json,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,0d0f2727540fe1b8846c52ed47d8f51ff0b1066596d6a6d750214b812be5e22b
+.agents/skills/shadcn/mcp.md,docs/recovery/historical-agents/skills/shadcn/mcp.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,3b62cbb56fb2b8ccf5d06d798cabf931f177b508eddb40abac9285fbc8d7c34f
+.agents/skills/shadcn/rules/base-vs-radix.md,docs/recovery/historical-agents/skills/shadcn/rules/base-vs-radix.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,d0b66cd55a921602e7ca1f3b8c03a2f744b8d688f843155bbb2d9c7cef08eb0a
+.agents/skills/shadcn/rules/composition.md,docs/recovery/historical-agents/skills/shadcn/rules/composition.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,b8cd03b5343a7a42ff015252b689d573ecd492ff96738888f93c688f4f5bbc6c
+.agents/skills/shadcn/rules/forms.md,docs/recovery/historical-agents/skills/shadcn/rules/forms.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,a5422ccca0bcaa9ccb5e8a3745bacd08eadcf9a96f54e1b39f5ffe725f316feb
+.agents/skills/shadcn/rules/icons.md,docs/recovery/historical-agents/skills/shadcn/rules/icons.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,08a07baacbbef0926002b88ca1fc410bf70eb7938a3f3521e4d8f643f6621908
+.agents/skills/shadcn/rules/styling.md,docs/recovery/historical-agents/skills/shadcn/rules/styling.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,6e9c6ee8c29cb5930b16d295a45e2109ab8913f2300237448f04fd25deaf15b0
+.agents/skills/shadcn/SKILL.md,docs/recovery/historical-agents/skills/shadcn/SKILL.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,b46adbad775be22a03b6827f046d8682e52ef83ace529bca4e9c55fc5e990e6b
+.agents/skills/tailwind-css-patterns/references/accessibility.md,docs/recovery/historical-agents/skills/tailwind-css-patterns/references/accessibility.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,a5c9bd8c38364d88191ea733eba87fbfd6fa32b3198e70448c2736371553c557
+.agents/skills/tailwind-css-patterns/references/animations.md,docs/recovery/historical-agents/skills/tailwind-css-patterns/references/animations.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,3382a66a25aa78fcc118e20bb817c1129d36298b5c1a0cee43a238eb250597df
+.agents/skills/tailwind-css-patterns/references/component-patterns.md,docs/recovery/historical-agents/skills/tailwind-css-patterns/references/component-patterns.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,7c0d2b27400539509af5755cc8df2b493f20a36cda35e59a816d6eb0a2f2a761
+.agents/skills/tailwind-css-patterns/references/configuration.md,docs/recovery/historical-agents/skills/tailwind-css-patterns/references/configuration.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,22b9cfe71b80e8dc512c4c816f64dfa2a24fb709f0c0b2c52c100d27e7396638
+.agents/skills/tailwind-css-patterns/references/layout-patterns.md,docs/recovery/historical-agents/skills/tailwind-css-patterns/references/layout-patterns.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,cdff8e0294af7acea4124286dde2336c29ecac4ee7280961e6a1124e55f8e2f2
+.agents/skills/tailwind-css-patterns/references/performance.md,docs/recovery/historical-agents/skills/tailwind-css-patterns/references/performance.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,50bd215cdf0bcc2b8616a71c4b084ebb78c48bce255b72575cef9aee1383ba31
+.agents/skills/tailwind-css-patterns/references/reference.md,docs/recovery/historical-agents/skills/tailwind-css-patterns/references/reference.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,af4005131277247bcc8c107fe17b99e67a39d6dd68eecd124f6f8fc747803401
+.agents/skills/tailwind-css-patterns/references/responsive-design.md,docs/recovery/historical-agents/skills/tailwind-css-patterns/references/responsive-design.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,4cbc0bfb93d77bf808b3175d85e618a29f9c196f2ec8d04fa3495c754973fa2f
+.agents/skills/tailwind-css-patterns/SKILL.md,docs/recovery/historical-agents/skills/tailwind-css-patterns/SKILL.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,662039fa5751666aa64027b0b9145e2c55ad97ab5b9b732d58ccd4cd763d937a
+.agents/skills/typescript-advanced-types/SKILL.md,docs/recovery/historical-agents/skills/typescript-advanced-types/SKILL.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,34103d414363e6563e46d31d5ea5900b1b6f030e5bc16ae60e0f5bf3d990c533
+.agents/skills/vercel-composition-patterns/AGENTS.md,docs/recovery/historical-agents/skills/vercel-composition-patterns/AGENTS.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,ad5b5de8eef5c67b7fa370ea8f9ca79e9e17e3c1727e71af612b699fc90c9c90
+.agents/skills/vercel-composition-patterns/README.md,docs/recovery/historical-agents/skills/vercel-composition-patterns/README.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,d6dc98821fb02558c54faf6cd39e5af15837b808c25c0fb4f16e4ec66b9f595c
+.agents/skills/vercel-composition-patterns/rules/architecture-avoid-boolean-props.md,docs/recovery/historical-agents/skills/vercel-composition-patterns/rules/architecture-avoid-boolean-props.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,bf497b4166c70efca0328558ff3b30cf16bccd94bdc321adf5fa690d759739cb
+.agents/skills/vercel-composition-patterns/rules/architecture-compound-components.md,docs/recovery/historical-agents/skills/vercel-composition-patterns/rules/architecture-compound-components.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,dfad1d28de90868a8b8311a3974f5b89648a2a8208caa316ff63ead0b6194914
+.agents/skills/vercel-composition-patterns/rules/patterns-children-over-render-props.md,docs/recovery/historical-agents/skills/vercel-composition-patterns/rules/patterns-children-over-render-props.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,6e44da5931fcb09f2d631a462324035fb4d42d0a4ddbf4064ae1bddd2cbe387c
+.agents/skills/vercel-composition-patterns/rules/patterns-explicit-variants.md,docs/recovery/historical-agents/skills/vercel-composition-patterns/rules/patterns-explicit-variants.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,b741d51cefc5bad25ae725a3e8791b47198cdb576aa5f34e609e13b4e910d2d9
+.agents/skills/vercel-composition-patterns/rules/react19-no-forwardref.md,docs/recovery/historical-agents/skills/vercel-composition-patterns/rules/react19-no-forwardref.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,10ab8f9b640133f371c327ebbdde0169d94fdf9684c6798f135d5f0f5efd2b21
+.agents/skills/vercel-composition-patterns/rules/state-context-interface.md,docs/recovery/historical-agents/skills/vercel-composition-patterns/rules/state-context-interface.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,1d6923baa2726aa2fd8f3d75b7e820e895f89efc4c42d9f71cff229cbe21cb41
+.agents/skills/vercel-composition-patterns/rules/state-decouple-implementation.md,docs/recovery/historical-agents/skills/vercel-composition-patterns/rules/state-decouple-implementation.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,1b8757b07e62d869c4019f40cf75545516cc86386896b429090b2a54b13f301f
+.agents/skills/vercel-composition-patterns/rules/state-lift-state.md,docs/recovery/historical-agents/skills/vercel-composition-patterns/rules/state-lift-state.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,2c70589fc7c8e2104269d1fda424f005daa470d38e1efe3feef32e0dd01d2ead
+.agents/skills/vercel-composition-patterns/rules/_sections.md,docs/recovery/historical-agents/skills/vercel-composition-patterns/rules/_sections.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,738f4d5a8f96e939d5a2d38e59b53613074a173c2b9207ab813fd72f417f4f9f
+.agents/skills/vercel-composition-patterns/rules/_template.md,docs/recovery/historical-agents/skills/vercel-composition-patterns/rules/_template.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,d688f7c382511d1354bbaf05accdf0c93b5c2ce1d2ab60ab4cc217120fc29f8f
+.agents/skills/vercel-composition-patterns/SKILL.md,docs/recovery/historical-agents/skills/vercel-composition-patterns/SKILL.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,fb8f849b4d46c0c4d364ae6fb398a5cb693b54f9a4c31765a1ec0689c7cb93d5
+.agents/skills/vercel-react-best-practices/AGENTS.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/AGENTS.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,542cd0106c2048e8f271c203cffa4d5c101ce278ad38ee6bb63d63756e9f0097
+.agents/skills/vercel-react-best-practices/README.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/README.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,2e7e6cbe3952689bf9c00b9a7032f1bffb263cde2d01635f0aa49d3375c33ff5
+.agents/skills/vercel-react-best-practices/rules/advanced-event-handler-refs.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/advanced-event-handler-refs.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,029f0c929c665fb9263b8c72a44e50610caf94a6e22a8142821a84482eda825d
+.agents/skills/vercel-react-best-practices/rules/advanced-init-once.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/advanced-init-once.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,3d209bc4b17c2a503fdbb53b39261bc5ee824703a8b387daef3f53bad1f32ce4
+.agents/skills/vercel-react-best-practices/rules/advanced-use-latest.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/advanced-use-latest.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,84b3504ef0dc85f171c6aa0c5d15ac6d252ba72e38fc4e87872c0a3b1728345f
+.agents/skills/vercel-react-best-practices/rules/async-api-routes.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/async-api-routes.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,adf38ea4f34fa74b275b908e49aa20de20af9d9935b4a656314a49217b182663
+.agents/skills/vercel-react-best-practices/rules/async-cheap-condition-before-await.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/async-cheap-condition-before-await.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,8677605b94a5ed704873d8013bda2b690ff09fe8757fd472d9047cc848cf4019
+.agents/skills/vercel-react-best-practices/rules/async-defer-await.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/async-defer-await.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,eaa4f64d04eac1023fb61ed27712a81397989d86c126b987fa90baf4da02cc33
+.agents/skills/vercel-react-best-practices/rules/async-dependencies.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/async-dependencies.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,4901341bd7f7b7036eb8d98b243515ce294e6e4079370b3187c1514c3e597ec6
+.agents/skills/vercel-react-best-practices/rules/async-parallel.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/async-parallel.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,ff95abbb67b62a889d7ef71f1d06834238c47ecd3d49483f7823b4cd17d92680
+.agents/skills/vercel-react-best-practices/rules/async-suspense-boundaries.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/async-suspense-boundaries.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,8a6e88c6e5190e10d3e3ebca89a1bc4fefc4bdb0cbc9c6f406ce02452a5759df
+.agents/skills/vercel-react-best-practices/rules/bundle-barrel-imports.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/bundle-barrel-imports.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,ceae03eb1cfad7e82019aeb297f87dc895eca14221c66f724e0801393d4da21f
+.agents/skills/vercel-react-best-practices/rules/bundle-conditional.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/bundle-conditional.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,16992beeaf9bdd1e7ff20989b8672cfffc8b918deb0783c058560c7a233dd37c
+.agents/skills/vercel-react-best-practices/rules/bundle-defer-third-party.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/bundle-defer-third-party.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,64de0f01dfe58b4d3a3865baa623f743ef1b8c363106c7dfaf2b2867f69b96d4
+.agents/skills/vercel-react-best-practices/rules/bundle-dynamic-imports.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/bundle-dynamic-imports.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,0fb947cdfec5ce0e95a894c6b68220f88983eff73ce65b98e4f00c885ebd9b36
+.agents/skills/vercel-react-best-practices/rules/bundle-preload.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/bundle-preload.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,b673a49f4cf4bf385ddf6956ca704139ec2915802bade1925134f8cfabb2278c
+.agents/skills/vercel-react-best-practices/rules/client-event-listeners.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/client-event-listeners.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,e2229c8e121dfdd6bad8063ba6c41213ff612e19e077f17ba805b70d48151775
+.agents/skills/vercel-react-best-practices/rules/client-localstorage-schema.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/client-localstorage-schema.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,f9d177a557f4bd4bd1a81f30f841f75041821dd88f706a6b8c4eac86c7472e05
+.agents/skills/vercel-react-best-practices/rules/client-passive-event-listeners.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/client-passive-event-listeners.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,277118e32363381459bc7439fa942966da668d2c128d93968f9a289f0bb32861
+.agents/skills/vercel-react-best-practices/rules/client-swr-dedup.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/client-swr-dedup.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,866e6cc267f06df39129c44c68c5e6a2e62faa554bc8cdb6ada1f58afe4bcbbe
+.agents/skills/vercel-react-best-practices/rules/js-batch-dom-css.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-batch-dom-css.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,d7343005afc6a9c7e86368e22318f49b88492973e673f7b0ba2eb65697597143
+.agents/skills/vercel-react-best-practices/rules/js-cache-function-results.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-cache-function-results.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,bbef6423ad250227e8c73a5d9be6fd687707dd187ef50236fd5b6883a41d49b6
+.agents/skills/vercel-react-best-practices/rules/js-cache-property-access.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-cache-property-access.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,bbecc553a5b51caab2ddc90423a23d4c3245669439ff91e5204e48d62aaf1c5e
+.agents/skills/vercel-react-best-practices/rules/js-cache-storage.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-cache-storage.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,7710a2ceb421d9b6d3828d7f38ec8a093af4a372c2b3b4ea2299d5df2518f770
+.agents/skills/vercel-react-best-practices/rules/js-combine-iterations.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-combine-iterations.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,c43a02979586d39f341fa6da7fc61bdd6a6917fa0c4f9c926091fa540cdf8022
+.agents/skills/vercel-react-best-practices/rules/js-early-exit.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-early-exit.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,b6b967ab80d2a5fc19851d9db9464cf8e4d0e57dccb607a474b8f7818015951d
+.agents/skills/vercel-react-best-practices/rules/js-flatmap-filter.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-flatmap-filter.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,acfa11d07d7982ec565e4d8cfb410d477ffb73a7b41a532b938bcdb15c6ba51f
+.agents/skills/vercel-react-best-practices/rules/js-hoist-regexp.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-hoist-regexp.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,86f4772c5d732c1f5f0656412713c6dc919360f0f3ea32bb1a45937eaaa5866e
+.agents/skills/vercel-react-best-practices/rules/js-index-maps.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-index-maps.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,752dd0803a7394a70e8d437b7eb025d1e085566e30ad733e75b9d2e04cc6c4d9
+.agents/skills/vercel-react-best-practices/rules/js-length-check-first.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-length-check-first.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,9e57362d76e57ea6a2ff8cd137cf2a87b094aaff152eac61758305acb450a25c
+.agents/skills/vercel-react-best-practices/rules/js-min-max-loop.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-min-max-loop.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,f0054bcd1c3168ea8a6474df33c398bc0066eb1e813d59ae57fe36806ec900b6
+.agents/skills/vercel-react-best-practices/rules/js-request-idle-callback.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-request-idle-callback.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,cefb8938f833f4747546d8c4fbe2c8c9938a5bfe27e087636048adef3fd8d719
+.agents/skills/vercel-react-best-practices/rules/js-set-map-lookups.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-set-map-lookups.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,7143f8d7b71cdbc77a171fc801bdcf5e7a209e0f471ff17bb669acc986a6b064
+.agents/skills/vercel-react-best-practices/rules/js-tosorted-immutable.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/js-tosorted-immutable.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,2722514cac46990f3361fa35ee20d499a12da2539362e7871b670978664d158a
+.agents/skills/vercel-react-best-practices/rules/rendering-activity.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rendering-activity.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,e23dd494d955db99d376b5bf62a59ce7df9f14576d94094f2e53cfdc388453a0
+.agents/skills/vercel-react-best-practices/rules/rendering-animate-svg-wrapper.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rendering-animate-svg-wrapper.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,dca7f0251244489b3bbb6f5aaf7d70f280d91dc13de8ebd24403286f382ec0f4
+.agents/skills/vercel-react-best-practices/rules/rendering-conditional-render.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rendering-conditional-render.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,6db58f36c8b080c35e91f6504281f85ea2dbd133030610c860e60181d6d9556a
+.agents/skills/vercel-react-best-practices/rules/rendering-content-visibility.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rendering-content-visibility.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,45437e9594857ee1066ee061e946ed129731cf2e80f7e08f3cc621fa0554c567
+.agents/skills/vercel-react-best-practices/rules/rendering-hoist-jsx.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rendering-hoist-jsx.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,c5fa7274f067ce3760107196a9416df333a7b4187254ef66c547fad7c45cd8d3
+.agents/skills/vercel-react-best-practices/rules/rendering-hydration-no-flicker.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rendering-hydration-no-flicker.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,bfedc3a73f9687c7836acf915165fb845880453b6dfcf2fa6475dfec96b23027
+.agents/skills/vercel-react-best-practices/rules/rendering-hydration-suppress-warning.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rendering-hydration-suppress-warning.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,7ec1623c69e1a82b09b8b5a6028005e3eb8485741898447af1bcaed8ff8c0139
+.agents/skills/vercel-react-best-practices/rules/rendering-resource-hints.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rendering-resource-hints.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,03ffeb3c26ae514bd24ea8683621d67a4b8432926ef7ee8d3296f82ae5c1b6ab
+.agents/skills/vercel-react-best-practices/rules/rendering-script-defer-async.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rendering-script-defer-async.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,28ef87814467a4758645889dcbb0ccb9a9e2387c4cebbd8cd4dfa33435e3e5d8
+.agents/skills/vercel-react-best-practices/rules/rendering-svg-precision.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rendering-svg-precision.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,d57cdfaaaf660a28a9a5d6d10e97202a5eb13e1bc1675e024cb1ccbfa8bb2c32
+.agents/skills/vercel-react-best-practices/rules/rendering-usetransition-loading.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rendering-usetransition-loading.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,c2186f944b60630c67d42222f60ecb12b5a85395e7f31f193982f85983165720
+.agents/skills/vercel-react-best-practices/rules/rerender-defer-reads.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-defer-reads.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,bb98d9b7c7622641887df6407406a8c4f61510af9cc1bd275574ebee71bac8c8
+.agents/skills/vercel-react-best-practices/rules/rerender-dependencies.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-dependencies.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,4f0a1806694c2391c0b5b79bb4dee89fdf2c02ee322acf308509c17542240446
+.agents/skills/vercel-react-best-practices/rules/rerender-derived-state-no-effect.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-derived-state-no-effect.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,1d50f7b1b86d24f987c557415590f79b06250e3ec1ca552da981e31a31f9edb9
+.agents/skills/vercel-react-best-practices/rules/rerender-derived-state.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-derived-state.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,6a501211aa53036905df7531deaf25fdb8582697366fd071d4c2607828662dcb
+.agents/skills/vercel-react-best-practices/rules/rerender-functional-setstate.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-functional-setstate.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,e46096d4c2c8fc89ab717bd7e56b8a884b612a88013a99b0c63e7dfc45d8cf25
+.agents/skills/vercel-react-best-practices/rules/rerender-lazy-state-init.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-lazy-state-init.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,b8b9e6b6001a1e94979776e744eb38a98432858dd2369995731c9a095ecd1d2e
+.agents/skills/vercel-react-best-practices/rules/rerender-memo-with-default-value.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-memo-with-default-value.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,e69d637687b85967554df7d5fcfd83cc6fbb89237e9b80d10fbea7916244aa8b
+.agents/skills/vercel-react-best-practices/rules/rerender-memo.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-memo.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,8cc2d062f22ae762f7f5f93baf2bfc374c917079131896559721f9dfbd402a7c
+.agents/skills/vercel-react-best-practices/rules/rerender-move-effect-to-event.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-move-effect-to-event.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,00f5eaf8d4380c736c9177b67583f6b33f6b1f84addc252653cd6dea9551ad8d
+.agents/skills/vercel-react-best-practices/rules/rerender-no-inline-components.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-no-inline-components.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,381ec0a4224c20c57545b6c44a65ffcaf0ed520fad97f3d0f8abcb7389de602f
+.agents/skills/vercel-react-best-practices/rules/rerender-simple-expression-in-memo.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-simple-expression-in-memo.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,1e41299336d72ce42ffe0b4d397496e520eae13ea544b1412b83761555f4e631
+.agents/skills/vercel-react-best-practices/rules/rerender-split-combined-hooks.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-split-combined-hooks.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,93543c1987b8bb639302a4598f1444bc9ed02d200ea7ad0e47e890ff3fa8cf21
+.agents/skills/vercel-react-best-practices/rules/rerender-transitions.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-transitions.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,b51a82fb6b223d13c585dfddaeb753c79d7da0524da87b708f61fd6939600ab6
+.agents/skills/vercel-react-best-practices/rules/rerender-use-deferred-value.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-use-deferred-value.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,2c393cc085e9ae6285ee9e71f4db86ddd0120a41b84c6a1d659f46e8c7684db5
+.agents/skills/vercel-react-best-practices/rules/rerender-use-ref-transient-values.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/rerender-use-ref-transient-values.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,26ddded1d59cc04cddf7c1412ffb05315dd1f358510edcce3c3474d5acb63f32
+.agents/skills/vercel-react-best-practices/rules/server-after-nonblocking.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/server-after-nonblocking.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,86c8670ad8e6285753645c2cebd164c56baf6f0fa74f914c0ca496d0a0156bcc
+.agents/skills/vercel-react-best-practices/rules/server-auth-actions.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/server-auth-actions.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,a413aba63b73f7f82cf2482646c8c1598eaa75753c8f73f33055b8508de99fea
+.agents/skills/vercel-react-best-practices/rules/server-cache-lru.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/server-cache-lru.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,19d844eebd1fb7ef5f43f4d1e85baf1fc0160547400ab838ba4d40226eb891b9
+.agents/skills/vercel-react-best-practices/rules/server-cache-react.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/server-cache-react.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,7448470adc9f0066455f9cf45b658f5c3f1884a7990c89f880fbb272a4028b05
+.agents/skills/vercel-react-best-practices/rules/server-dedup-props.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/server-dedup-props.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,5c4d4c9930812d3ab98e28ad97ca2f5af778effbf9b50b6a7558c18abf2e98b5
+.agents/skills/vercel-react-best-practices/rules/server-hoist-static-io.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/server-hoist-static-io.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,92665f53454156ccc59f115455cf3cbf9c3cbd88dcb5b84b14037f200ab990c5
+.agents/skills/vercel-react-best-practices/rules/server-no-shared-module-state.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/server-no-shared-module-state.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,9c2b6ee5b418c35f8b0ce466d0d1352e25c85e6b7ebbe4495b81791f10f915dc
+.agents/skills/vercel-react-best-practices/rules/server-parallel-fetching.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/server-parallel-fetching.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,f8f275fea2378e7707a50f2df4af6a2f65fe1fa84edb3ffc4720af805ebabe42
+.agents/skills/vercel-react-best-practices/rules/server-parallel-nested-fetching.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/server-parallel-nested-fetching.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,1e59763bbec3d6d74b8457c3d82f1a319b483fe5497b665652d8cba69fdda002
+.agents/skills/vercel-react-best-practices/rules/server-serialization.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/server-serialization.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,567ce457f775d4e03e2a6ef7bf67213fee35c6c3b9d1bcfa783007d1df414d4b
+.agents/skills/vercel-react-best-practices/rules/_sections.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/_sections.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,f352f75b84d6c6ee644c3fade99eaf2186bdfdc1d9e5b598bae436f32b3bce4f
+.agents/skills/vercel-react-best-practices/rules/_template.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/rules/_template.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,21231af1b4c70cfe6f07625830d982934295c735f91fddd9741b3a8e3688d735
+.agents/skills/vercel-react-best-practices/SKILL.md,docs/recovery/historical-agents/skills/vercel-react-best-practices/SKILL.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,d04ab82f61df5711f3531d12053397ce26d9193e6b97b787175dbe70a927a0eb
+.agents/workflows/fbs-to-agy-export.md,docs/recovery/historical-agents/workflows/fbs-to-agy-export.md,REUBICADO,Referencia histórica; no cargar automáticamente como instrucciones,6876f839ad38f981c974c826208ed15672f44bab8b7c50dfab9219cf37379753

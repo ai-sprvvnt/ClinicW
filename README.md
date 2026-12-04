@@ -1,39 +1,34 @@
 # ClinicWise
 
-## Catálogo de imágenes (logo y avatars)
-Las imágenes disponibles en la biblioteca se leen desde `public/catalog/`.
+## Estado de recuperación
 
-Recomendaciones:
-- Formatos: `.png`, `.jpg`, `.jpeg`, `.webp`
-- Mantener nombres simples y sin espacios.
-- Si agregas o cambias imágenes, recarga la app para verlas en la biblioteca.
+Este árbol es un candidato local de baseline, no oficial y no autorizado para publicación. La historia Git conserva configuraciones y credenciales históricas; no reescribirla ni publicar referencias.
 
-## Licencia
-MIT. Ver `LICENSE`.
+## Entorno local aislado
 
-## Variables de entorno
-Crea un archivo `.env` en la raíz con lo siguiente (ajusta según tu entorno):
+Seguir `docs/recovery/CW-R1_RECUPERACION_LOCAL.md`. La infraestructura aprobada usa `docker/compose.cw-recovery.yaml`; no utilizar Compose histórico. Mantener Next.js y PostgreSQL enlazados exclusivamente a loopback y `ENABLE_ECE=false`.
 
-```
-# Prisma / DB
-DATABASE_URL="postgresql://postgres:postgres@localhost:5432/clinic?schema=public"
+El archivo `.env.example` documenta nombres de variables. Crear la configuración privada fuera de Git con credenciales nuevas; no copiar valores históricos. No iniciar migraciones sin confirmar que `MIGRATE_DATABASE_URL` apunta a la base nueva autorizada.
 
-# IA (opcional)
-GEMINI_API_KEY="tu-clave"
-```
+## Comandos de paquete
 
-## Desarrollo local
-Pasos recomendados:
-1. Instala dependencias: `npm install`
-2. Migra la base de datos: `npm run prisma:migrate`
-3. Inicia en desarrollo: `npm run dev`
+Los comandos vigentes están en `package.json`. `npm run dev` inicia Next.js en `127.0.0.1:9002`; `npm run typecheck`, `npm run lint`, `npm run build` y `npm run prisma:generate` son validaciones/generación locales. `npm run prisma:migrate:deploy:admin` utiliza la URL de migración; requiere autorización y verificación explícita del destino.
 
-## PostgreSQL local (Docker)
-1. Levanta PostgreSQL: `docker compose up -d`
-2. Aplica migraciones: `npm run prisma:migrate:deploy`
-3. (Opcional) Regenera cliente Prisma: `npm run prisma:generate`
+## Módulo ECE
 
-Para producción:
-1. Define variables de entorno en tu hosting.
-2. Ejecuta migraciones en el entorno de producción: `npm run prisma:migrate:deploy`
-3. Construye y corre: `npm run build` y `npm run start`.
+ECE se preserva como desarrollo recuperado, pero queda fuera de la primera fase operativa. Mantener `ENABLE_ECE=false`. Los scripts históricos de seeds/importación se retiraron del candidato; no ejecutarlos desde copias de archivo.
+
+## Prioridades
+
+- M01: gestión de espacios.
+- M02: gestión de colaboradores.
+- Agenda y reservas: integración operativa.
+- CW-M01-MJ01: plano interactivo, mejora futura aprobada.
+- CW-CFG-MJ03: identidad institucional configurable, requerimiento confirmado; las opciones técnicas siguen propuestas.
+- CW-SEC-01: modernización tecnológica y seguridad de dependencias antes de M01/M02; prioridad P0 propuesta.
+
+La documentación bajo `docs/recovery/historical-agents/` es solo referencia histórica, no instrucciones vigentes para Orca.
+
+## Imágenes y licencia
+
+Las imágenes del catálogo se leen desde `public/catalog/`. Licencia MIT; consultar `LICENSE`.
