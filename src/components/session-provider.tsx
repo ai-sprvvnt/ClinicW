@@ -6,14 +6,19 @@ import type { SessionUser } from '@/hooks/use-session-user';
 type SessionContextValue = {
   user: SessionUser | null;
   isLoading: boolean;
-  refresh: () => Promise<void>;
+  refresh: (options?: { silent?: boolean }) => Promise<void>;
 };
 
 const SessionContext = createContext<SessionContextValue | undefined>(undefined);
 
-export function SessionProvider({ children }: { children: React.ReactNode }) {
-  const [user, setUser] = useState<SessionUser | null>(null);
-  const [isLoading, setIsLoading] = useState(true);
+type SessionProviderProps = {
+  children: React.ReactNode;
+  initialUser?: SessionUser | null;
+};
+
+export function SessionProvider({ children, initialUser = null }: SessionProviderProps) {
+  const [user, setUser] = useState<SessionUser | null>(initialUser);
+  const [isLoading, setIsLoading] = useState(false);
   const mountedRef = useRef(true);
 
   useEffect(() => {
@@ -22,9 +27,9 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
     };
   }, []);
 
-  const refresh = useCallback(async () => {
+  const refresh = useCallback(async (options?: { silent?: boolean }) => {
     if (!mountedRef.current) return;
-    setIsLoading(true);
+    if (!options?.silent) setIsLoading(true);
     try {
       const res = await fetch('/api/auth/me', { credentials: 'include' });
       if (!mountedRef.current) return;
@@ -36,12 +41,12 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
       if (!mountedRef.current) return;
       setUser(data.user || null);
     } finally {
-      if (mountedRef.current) setIsLoading(false);
+      if (mountedRef.current && !options?.silent) setIsLoading(false);
     }
   }, []);
 
   useEffect(() => {
-    void refresh();
+    void refresh({ silent: true });
   }, [refresh]);
 
   const value = useMemo<SessionContextValue>(() => ({ user, isLoading, refresh }), [isLoading, refresh, user]);

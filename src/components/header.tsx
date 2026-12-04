@@ -6,6 +6,7 @@ import { useIsAdmin } from '@/hooks/use-is-admin';
 import { useIsDoctor } from '@/hooks/use-is-doctor';
 import { useSessionUser } from '@/hooks/use-session-user';
 import { useSettings } from '@/hooks/use-settings';
+import { useEceStatus } from '@/components/ece-status-provider';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
@@ -20,7 +21,7 @@ import {
   AlertDialogTitle,
   AlertDialogTrigger,
 } from '@/components/ui/alert-dialog';
-import { CalendarDays, LogOut, Settings, User as UserIcon, Stethoscope } from 'lucide-react';
+import { CalendarDays, FileText, LogOut, Settings, User as UserIcon, Stethoscope } from 'lucide-react';
 
 export const Header = () => {
   const { user } = useSessionUser();
@@ -28,6 +29,8 @@ export const Header = () => {
   const { isDoctor } = useIsDoctor();
   const { branding } = useSettings();
   const [logoutOpen, setLogoutOpen] = useState(false);
+  const { enabled: eceEnabled, ready: eceReady } = useEceStatus();
+  const showEce = eceEnabled && eceReady;
   const handleLogout = async () => {
     await fetch('/api/auth/logout', { method: 'POST', credentials: 'include' });
     window.location.href = '/';
@@ -56,6 +59,13 @@ export const Header = () => {
 
         <div className="flex items-center gap-2">
           {user ? (
+            <span className="hidden md:inline text-xs font-medium text-muted-foreground">
+              {user.role === 'DOCTOR' && user.displayName
+                ? `${user.displayName} · ${user.email}`
+                : user.email}
+            </span>
+          ) : null}
+          {user ? (
             <Link href="/agenda">
               <Button variant="ghost" size="sm" className="font-bold gap-2 text-muted-foreground hover:text-primary">
                 <CalendarDays className="h-4 w-4" />
@@ -71,12 +81,13 @@ export const Header = () => {
               </Button>
             </Link>
           )}
-          {user ? (
-            <span className="hidden md:inline text-xs font-medium text-muted-foreground">
-              {user.role === 'DOCTOR' && user.displayName
-                ? `${user.displayName} · ${user.email}`
-                : user.email}
-            </span>
+          {user && showEce ? (
+            <Link href="/ece/patients">
+              <Button variant="ghost" size="sm" className="font-bold gap-2 text-muted-foreground hover:text-primary">
+                <FileText className="h-4 w-4" />
+                <span className="hidden sm:inline">ECE</span>
+              </Button>
+            </Link>
           ) : null}
           {isAdmin || !user ? (
             <Link href="/admin">

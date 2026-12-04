@@ -8,6 +8,26 @@ generator client {
   provider = "prisma-client-js"
 }
 
+enum ClinicalDocumentStatus {
+  BORRADOR
+  FIRMADO
+  ANULADO
+  VERSIONADO
+}
+
+enum ClinicalDocumentType {
+  HISTORIA_CLINICA
+  NOTA_EVOLUCION
+  CONSENTIMIENTO_INFORMADO
+  HOJA_ENFERMERIA
+  AUX_DIAGNOSTICO
+  INTERCONSULTA
+  REFERENCIA_TRASLADO
+  NOTA_URGENCIAS
+  NOTA_INGRESO
+  NOTA_EGRESO
+}
+
 enum StaffType {
   Profesional
   PracticasProfesionales
@@ -27,6 +47,11 @@ model User {
 
   doctor       Doctor?
   sessions     Session[]
+
+  clinicalDocumentsAuthored ClinicalDocument[] @relation("ClinicalDocumentAuthor")
+  clinicalDocumentsSigned   ClinicalDocument[] @relation("ClinicalDocumentSigner")
+  auditEvents               AuditEvent[]
+  userRoles                 UserRole[]
 }
 
 model ClinicSettings {
@@ -38,6 +63,363 @@ model ClinicSettings {
   maxDoctors Int?
   createdAt DateTime @default(now()) @db.Timestamptz(3)
   updatedAt DateTime @updatedAt @db.Timestamptz(3)
+}
+
+model Establishment {
+  id                     String   @id @default(cuid())
+  clues                  String?
+  tipoEstablecimientoId  String?
+  nombreEstablecimiento  String
+  institucion            String?
+  razonSocial            String?
+  domicilio              String?
+  telefono               String?
+  estadoClave            String?
+  municipioClave         String?
+  localidadClave         String?
+  modHistoriaClinica     Boolean @default(true)
+  modNotaEvolucion       Boolean @default(true)
+  modConsentimiento      Boolean @default(true)
+  modHojaEnfermeria       Boolean @default(true)
+  modAuxDiagnostico      Boolean @default(true)
+  modInterconsulta       Boolean @default(false)
+  modReferenciaTraslado  Boolean @default(false)
+  activo                 Boolean  @default(true)
+  createdAt              DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt              DateTime @updatedAt @db.Timestamptz(3)
+
+  tipoEstablecimiento    CatTipoEstablecimiento? @relation(fields: [tipoEstablecimientoId], references: [clave])
+  estadoCatalogo         CatEntidadFederativa? @relation("EstablishmentState", fields: [estadoClave], references: [clave])
+  municipioCatalogo      CatMunicipio? @relation("EstablishmentMunicipio", fields: [estadoClave, municipioClave], references: [claveEntidad, claveMunicipio])
+  localidadCatalogo      CatLocalidad? @relation("EstablishmentLocalidad", fields: [estadoClave, municipioClave, localidadClave], references: [claveEntidad, claveMunicipio, claveLocalidad])
+  expedientes            MedicalRecord[]
+  userRoles              UserRole[]
+}
+
+model Patient {
+  id             String   @id @default(cuid())
+  curp           String   @unique
+  primerApellido String
+  segundoApellido String?
+  nombre         String
+  fechaNacimiento DateTime @db.Date
+  edonac         String
+  sexo           String
+  nacionalidad   String
+  folioInterno   String
+  edoResidencia  String
+  munResidencia  String
+  locResidencia  String
+  domicilio      String?
+  telefono       String?
+  correo         String?
+  activo         Boolean  @default(true)
+  createdAt      DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt      DateTime @updatedAt @db.Timestamptz(3)
+
+  sexoCatalogo       CatSexo?              @relation(fields: [sexo], references: [clave])
+  entidadNacimiento  CatEntidadFederativa? @relation("PatientBornState", fields: [edonac], references: [clave])
+  entidadResidencia  CatEntidadFederativa? @relation("PatientResidenceState", fields: [edoResidencia], references: [clave])
+  municipioResidencia CatMunicipio?        @relation(fields: [edoResidencia, munResidencia], references: [claveEntidad, claveMunicipio])
+  localidadResidencia CatLocalidad?        @relation(fields: [edoResidencia, munResidencia, locResidencia], references: [claveEntidad, claveMunicipio, claveLocalidad])
+  nacionalidadCatalogo CatNacionalidad?    @relation(fields: [nacionalidad], references: [clave])
+
+  expedientes    MedicalRecord[]
+  auditEvents    AuditEvent[]
+}
+
+model MedicalRecord {
+  id                    String   @id @default(cuid())
+  patientId             String
+  establishmentId       String
+  numeroExpediente      String
+  fechaApertura         DateTime @default(now()) @db.Timestamptz(3)
+  fechaUltimoActoMedico DateTime? @db.Timestamptz(3)
+  estado                String   @default("ACTIVO")
+  observaciones         String?
+  createdAt             DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt             DateTime @updatedAt @db.Timestamptz(3)
+
+  patient        Patient       @relation(fields: [patientId], references: [id])
+  establishment  Establishment @relation(fields: [establishmentId], references: [id])
+  documentos     ClinicalDocument[]
+  auditoria      AuditEvent[]
+
+  @@index([patientId, establishmentId])
+  @@index([estado])
+}
+
+model ClinicalDocument {
+  id                    String   @id @default(cuid())
+  medicalRecordId       String
+  tipoDocumento         ClinicalDocumentType
+  fechaHoraCreacion     DateTime @default(now()) @db.Timestamptz(3)
+  fechaHoraCierre       DateTime? @db.Timestamptz(3)
+  elaboradoPorUsuarioId String
+  firmadoPorUsuarioId   String?
+  nombreResponsable     String
+  cedulaResponsable     String?
+  nombrePacienteSnapshot String
+  edadSnapshot          Int
+  sexoSnapshot          String
+  numeroExpedienteSnapshot String
+  numeroCama            String?
+  estatusDocumento      ClinicalDocumentStatus @default(BORRADOR)
+  bloqueadoEdicion      Boolean  @default(false)
+  version               Int      @default(1)
+  documentoPadreId      String?
+  hashIntegridad        String?
+  createdAt             DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt             DateTime @updatedAt @db.Timestamptz(3)
+
+  medicalRecord     MedicalRecord     @relation(fields: [medicalRecordId], references: [id])
+  elaboradoPor      User              @relation("ClinicalDocumentAuthor", fields: [elaboradoPorUsuarioId], references: [id])
+  firmadoPor        User?             @relation("ClinicalDocumentSigner", fields: [firmadoPorUsuarioId], references: [id])
+  documentoPadre    ClinicalDocument? @relation("ClinicalDocumentVersion", fields: [documentoPadreId], references: [id])
+  versiones         ClinicalDocument[] @relation("ClinicalDocumentVersion")
+
+  historiaClinica   ClinicalHistory?
+  notaEvolucion     EvolutionNote?
+  consentimiento    InformedConsent?
+  hojaEnfermeria    NursingSheet?
+  auxiliarDiagnostico DiagnosticAux?
+  interconsulta     Interconsult?
+  referenciaTraslado ReferralTransfer?
+
+  auditoria         AuditEvent[]
+
+  @@index([medicalRecordId, tipoDocumento])
+  @@index([documentoPadreId])
+}
+
+model ClinicalHistory {
+  documentId                     String   @id
+  fichaIdentificacionJson        Json     @db.JsonB
+  grupoEtnico                    String?
+  antecedentesHeredoFamiliares   String
+  antecedentesPersonalesPatologicos String
+  antecedentesPersonalesNoPatologicos String
+  padecimientoActual             String
+  interrogatorioAparatosSistemas String
+  habitusExterior                String?
+  temperatura                    Decimal? @db.Decimal(4, 1)
+  tensionArterial                String?
+  frecuenciaCardiaca             Int?
+  frecuenciaRespiratoria         Int?
+  peso                           Decimal? @db.Decimal(5, 2)
+  talla                          Decimal? @db.Decimal(4, 2)
+  exploracionCabeza              String?
+  exploracionCuello              String?
+  exploracionTorax               String?
+  exploracionAbdomen             String?
+  exploracionMiembros            String?
+  exploracionGenitales           String?
+  resultadosPreviosActuales      String?
+  diagnosticos                   String
+  pronostico                     String
+  indicacionTerapeutica          String
+
+  documento ClinicalDocument @relation(fields: [documentId], references: [id])
+}
+
+model EvolutionNote {
+  documentId            String @id
+  evolucionCuadroClinico String
+  signosVitalesJson     Json?  @db.JsonB
+  resultadosRelevantes  String?
+  diagnosticos          String
+  pronostico            String
+  tratamientoIndicaciones String
+
+  documento ClinicalDocument @relation(fields: [documentId], references: [id])
+}
+
+model InformedConsent {
+  documentId              String @id
+  nombreInstitucion       String?
+  nombreEstablecimiento   String
+  tituloDocumento         String
+  lugarEmision            String
+  fechaEmision            DateTime @db.Timestamptz(3)
+  actoAutorizado          String
+  riesgosBeneficios       String
+  autorizacionContingencias String
+  otorganteNombre         String
+  otorganteTipo           String
+  otorganteFirmaRef       String?
+  medicoNombre            String
+  medicoFirmaRef          String?
+  testigo1Nombre          String?
+  testigo1FirmaRef        String?
+  testigo2Nombre          String?
+  testigo2FirmaRef        String?
+
+  documento ClinicalDocument @relation(fields: [documentId], references: [id])
+}
+
+model NursingSheet {
+  documentId                 String @id
+  habitusExterior            String?
+  graficaSignosVitalesJson   Json?  @db.JsonB
+  ministracionMedicamentosJson Json? @db.JsonB
+  procedimientosRealizados   String?
+  valoracionDolor            String?
+  nivelRiesgoCaidas          String?
+  observaciones              String?
+
+  documento ClinicalDocument @relation(fields: [documentId], references: [id])
+}
+
+model DiagnosticAux {
+  documentId             String @id
+  fechaHoraEstudio       DateTime @db.Timestamptz(3)
+  identificacionSolicitante String
+  estudioSolicitado      String
+  problemaClinicoEstudio String
+  resultadosEstudio      String
+  incidentesAccidentes   String?
+  identificacionRealizador String
+  nombreInformante       String
+
+  documento ClinicalDocument @relation(fields: [documentId], references: [id])
+}
+
+model Interconsult {
+  documentId            String @id
+  criterioDiagnostico   String
+  planEstudios          String?
+  sugerenciasDiagnosticas String?
+  tratamientoSugerido   String?
+  motivoConsulta        String
+
+  documento ClinicalDocument @relation(fields: [documentId], references: [id])
+}
+
+model ReferralTransfer {
+  documentId               String @id
+  establecimientoEnvia     String
+  establecimientoReceptor  String
+  motivoEnvio              String
+  impresionDiagnostica     String
+  terapeuticaEmpleada      String?
+
+  documento ClinicalDocument @relation(fields: [documentId], references: [id])
+}
+
+model AuditEvent {
+  id            String   @id @default(cuid())
+  userId        String
+  patientId     String?
+  medicalRecordId String?
+  documentId    String?
+  accion        String
+  detalle       Json?    @db.JsonB
+  ipOrigen      String?
+  userAgent     String?
+  fechaHora     DateTime @default(now()) @db.Timestamptz(3)
+
+  user          User            @relation(fields: [userId], references: [id])
+  patient       Patient?        @relation(fields: [patientId], references: [id])
+  medicalRecord MedicalRecord?  @relation(fields: [medicalRecordId], references: [id])
+  document      ClinicalDocument? @relation(fields: [documentId], references: [id])
+
+  @@index([userId])
+  @@index([patientId])
+  @@index([medicalRecordId])
+  @@index([documentId])
+}
+
+model Role {
+  id        String   @id @default(cuid())
+  clave     String   @unique
+  nombre    String
+  descripcion String?
+
+  usuarios  UserRole[]
+}
+
+model UserRole {
+  id               String   @id @default(cuid())
+  userId           String
+  roleId           String
+  establishmentId  String?
+  createdAt        DateTime @default(now()) @db.Timestamptz(3)
+
+  user             User           @relation(fields: [userId], references: [id])
+  role             Role           @relation(fields: [roleId], references: [id])
+  establishment    Establishment? @relation(fields: [establishmentId], references: [id])
+
+  @@index([userId])
+  @@index([roleId])
+}
+
+model CatTipoEstablecimiento {
+  clave  String @id
+  nombre String
+
+  establecimientos Establishment[]
+}
+
+model CatTipoDocumento {
+  clave  String @id
+  nombre String
+}
+
+model CatEstatusDocumento {
+  clave  String @id
+  nombre String
+}
+
+model CatSexo {
+  clave  String @id
+  nombre String
+
+  pacientes Patient[]
+}
+
+model CatEntidadFederativa {
+  clave  String @id
+  nombre String
+
+  nacimientos Patient[] @relation("PatientBornState")
+  residencias Patient[] @relation("PatientResidenceState")
+  municipios  CatMunicipio[]
+  localidades CatLocalidad[]
+  establecimientos Establishment[] @relation("EstablishmentState")
+}
+
+model CatMunicipio {
+  claveEntidad   String
+  claveMunicipio String
+  nombre         String
+
+  entidad        CatEntidadFederativa @relation(fields: [claveEntidad], references: [clave])
+  localidades    CatLocalidad[]
+  pacientes      Patient[]
+  establecimientos Establishment[] @relation("EstablishmentMunicipio")
+
+  @@id([claveEntidad, claveMunicipio])
+}
+
+model CatLocalidad {
+  claveEntidad   String
+  claveMunicipio String
+  claveLocalidad String
+  nombre         String
+
+  entidad        CatEntidadFederativa @relation(fields: [claveEntidad], references: [clave])
+  municipio      CatMunicipio @relation(fields: [claveEntidad, claveMunicipio], references: [claveEntidad, claveMunicipio])
+  pacientes      Patient[]
+  establecimientos Establishment[] @relation("EstablishmentLocalidad")
+
+  @@id([claveEntidad, claveMunicipio, claveLocalidad])
+}
+
+model CatNacionalidad {
+  clave  String @id
+  nombre String
+
+  pacientes Patient[]
 }
 
 
