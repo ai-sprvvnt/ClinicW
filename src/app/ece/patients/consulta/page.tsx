@@ -88,21 +88,20 @@ export default function PatientsConsultaPage() {
     return data.patients || [];
   }, [sexo, entidad, municipio, localidad, activo, createdFrom, createdTo, nacimientoFrom, nacimientoTo]);
 
-  const loadInitial = useCallback(async () => {
-    setIsLoading(true);
-    try {
-      const data = await fetchPatients('');
-      setPatients(data);
-    } catch (error: any) {
-      toast({ variant: 'destructive', title: 'Error', description: error?.message || 'No se pudo cargar.' });
-    } finally {
-      setIsLoading(false);
-    }
-  }, [fetchPatients, toast]);
-
   useEffect(() => {
-    void loadInitial();
-  }, [loadInitial]);
+    let cancelled = false;
+    fetchPatients('')
+      .then((data) => {
+        if (!cancelled) setPatients(data);
+      })
+      .catch((error: any) => {
+        if (!cancelled) toast({ variant: 'destructive', title: 'Error', description: error?.message || 'No se pudo cargar.' });
+      })
+      .finally(() => {
+        if (!cancelled) setIsLoading(false);
+      });
+    return () => { cancelled = true; };
+  }, [fetchPatients, toast]);
 
   useEffect(() => {
     const loadBase = async () => {

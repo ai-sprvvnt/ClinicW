@@ -48,10 +48,6 @@ export default function EceHistoryPage() {
   const [refreshToken, setRefreshToken] = useState(0);
   const { record } = useRecordSummary(form.medicalRecordId);
 
-  useEffect(() => {
-    setForm((prev) => ({ ...prev, medicalRecordId: recordId }));
-  }, [recordId]);
-
   const updateField = (key: keyof HistoryForm, value: string) => {
     setForm((prev) => ({ ...prev, [key]: value }));
     setErrors((prev) => ({ ...prev, [key]: '' }));

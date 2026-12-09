@@ -66,10 +66,6 @@ export default function EceConsentPage() {
   const [refreshToken, setRefreshToken] = useState(0);
   const { record } = useRecordSummary(form.medicalRecordId);
 
-  useEffect(() => {
-    setForm((prev) => ({ ...prev, medicalRecordId: recordId }));
-  }, [recordId]);
-
   const updateField = (key: keyof ConsentForm, value: string) => {
     setForm((prev) => ({ ...prev, [key]: value }));
     setErrors((prev) => ({ ...prev, [key]: '' }));

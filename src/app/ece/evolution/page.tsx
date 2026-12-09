@@ -42,10 +42,6 @@ export default function EceEvolutionPage() {
   const [refreshToken, setRefreshToken] = useState(0);
   const { record } = useRecordSummary(form.medicalRecordId);
 
-  useEffect(() => {
-    setForm((prev) => ({ ...prev, medicalRecordId: recordId }));
-  }, [recordId]);
-
   const updateField = (key: keyof EvolutionForm, value: string) => {
     setForm((prev) => ({ ...prev, [key]: value }));
     setErrors((prev) => ({ ...prev, [key]: '' }));

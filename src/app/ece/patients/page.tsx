@@ -82,7 +82,6 @@ export default function EcePatientsPage() {
   }, [form.nombre, form.primerApellido, form.segundoApellido]);
 
   const loadPatients = async () => {
-    setIsLoading(true);
     try {
       const res = await fetch('/api/ece/patients?limit=5', { credentials: 'include' });
       if (!res.ok) return;

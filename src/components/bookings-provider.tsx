@@ -19,8 +19,7 @@ export function BookingsProvider({ children }: { children: React.ReactNode }) {
   const [bookings, setBookings] = useState<Booking[]>([]);
   const [isLoading, setIsLoading] = useState(true);
 
-  const refresh = useCallback(async () => {
-    setIsLoading(true);
+  const load = useCallback(async () => {
     try {
       const res = await fetch('/api/bookings', { credentials: 'include' });
       if (!res.ok) {
@@ -40,9 +39,14 @@ export function BookingsProvider({ children }: { children: React.ReactNode }) {
     }
   }, []);
 
+  const refresh = useCallback(async () => {
+    setIsLoading(true);
+    await load();
+  }, [load]);
+
   useEffect(() => {
-    void refresh();
-  }, [refresh]);
+    void load();
+  }, [load]);
 
   const addBooking = useCallback(
     async (data: AddBookingData): Promise<AddBookingResult> => {

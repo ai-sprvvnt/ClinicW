@@ -55,7 +55,6 @@ const STATUS_OPTIONS = [
 
 export function EceRecordDocuments({ recordId, refreshToken = 0 }: Props) {
   const [docs, setDocs] = useState<DocumentRow[]>([]);
-  const [isLoading, setIsLoading] = useState(false);
   const [typeFilter, setTypeFilter] = useState('');
   const [statusFilter, setStatusFilter] = useState('');
   const [authorFilter, setAuthorFilter] = useState('');
@@ -67,10 +66,12 @@ export function EceRecordDocuments({ recordId, refreshToken = 0 }: Props) {
   const [page, setPage] = useState(0);
   const [hasMore, setHasMore] = useState(false);
   const [limit, setLimit] = useState(20);
+  const [completedRequest, setCompletedRequest] = useState('');
+  const requestKey = [recordId, page, limit, typeFilter, statusFilter, authorFilter, createdFrom, createdTo, signerFilter, signedFrom, signedTo, refreshToken].join('|');
+  const isLoading = Boolean(recordId) && completedRequest !== requestKey;
 
   const loadDocuments = useCallback(async () => {
     if (!recordId) return;
-    setIsLoading(true);
     try {
       const params = new URLSearchParams({
         page: String(page),
@@ -96,9 +97,9 @@ export function EceRecordDocuments({ recordId, refreshToken = 0 }: Props) {
       setDocs(data.documents || []);
       setHasMore(Boolean(data.hasMore));
     } finally {
-      setIsLoading(false);
+      setCompletedRequest(requestKey);
     }
-  }, [recordId, page, limit, typeFilter, statusFilter, authorFilter, createdFrom, createdTo, signerFilter, signedFrom, signedTo]);
+  }, [recordId, page, limit, typeFilter, statusFilter, authorFilter, createdFrom, createdTo, signerFilter, signedFrom, signedTo, requestKey]);
 
   const handleExport = () => {
     if (!docs.length) return;

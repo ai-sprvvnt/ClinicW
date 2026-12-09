@@ -23,11 +23,6 @@ export default function BrandingAdminPage() {
   const { images, isLoading: isMediaLoading } = useMediaImages();
   const { toast } = useToast();
 
-  const [clinicName, setClinicName] = useState('');
-  const [logoUrl, setLogoUrl] = useState('');
-  const [themePalette, setThemePalette] = useState<ThemePalette>('clinic');
-  const [isSavingBranding, setIsSavingBranding] = useState(false);
-
   const initialBranding = useMemo(
     () => ({
       clinicName: branding.clinicName || '',
@@ -36,12 +31,18 @@ export default function BrandingAdminPage() {
     }),
     [branding]
   );
+  const [clinicName, setClinicName] = useState(initialBranding.clinicName);
+  const [logoUrl, setLogoUrl] = useState(initialBranding.logoUrl);
+  const [themePalette, setThemePalette] = useState<ThemePalette>(initialBranding.themePalette);
+  const [previousBranding, setPreviousBranding] = useState(initialBranding);
+  const [isSavingBranding, setIsSavingBranding] = useState(false);
 
-  React.useEffect(() => {
+  if (previousBranding !== initialBranding) {
+    setPreviousBranding(initialBranding);
     setClinicName(initialBranding.clinicName);
     setLogoUrl(initialBranding.logoUrl);
     setThemePalette(initialBranding.themePalette);
-  }, [initialBranding.clinicName, initialBranding.logoUrl, initialBranding.themePalette]);
+  }
 
   const handleSaveBranding = async () => {
     setIsSavingBranding(true);

@@ -31,12 +31,13 @@ type Props = {
 export function EceDocumentActions({ recordId, documentType, refreshToken = 0 }: Props) {
   const { toast } = useToast();
   const [doc, setDoc] = useState<LatestDocument | null>(null);
-  const [isLoading, setIsLoading] = useState(false);
+  const [completedRequest, setCompletedRequest] = useState('');
+  const requestKey = `${recordId}:${documentType}:${refreshToken}`;
+  const isLoading = Boolean(recordId) && completedRequest !== requestKey;
   const [isActing, setIsActing] = useState(false);
 
   const loadLatest = useCallback(async () => {
     if (!recordId) return;
-    setIsLoading(true);
     try {
       const params = new URLSearchParams({ recordId, type: documentType });
       const res = await fetch(`/api/ece/documents/latest?${params.toString()}`, { credentials: 'include' });
@@ -47,9 +48,9 @@ export function EceDocumentActions({ recordId, documentType, refreshToken = 0 }:
       const data = await res.json();
       setDoc(data.document || null);
     } finally {
-      setIsLoading(false);
+      setCompletedRequest(requestKey);
     }
-  }, [documentType, recordId]);
+  }, [documentType, recordId, requestKey]);
 
   useEffect(() => {
     void loadLatest();

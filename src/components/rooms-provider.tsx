@@ -15,8 +15,7 @@ export function RoomsProvider({ children }: { children: React.ReactNode }) {
   const [rooms, setRooms] = useState<Room[]>([]);
   const [isLoading, setIsLoading] = useState(true);
 
-  const refresh = useCallback(async () => {
-    setIsLoading(true);
+  const load = useCallback(async () => {
     try {
       const res = await fetch('/api/rooms', { credentials: 'include' });
       if (!res.ok) {
@@ -30,9 +29,14 @@ export function RoomsProvider({ children }: { children: React.ReactNode }) {
     }
   }, []);
 
+  const refresh = useCallback(async () => {
+    setIsLoading(true);
+    await load();
+  }, [load]);
+
   useEffect(() => {
-    void refresh();
-  }, [refresh]);
+    void load();
+  }, [load]);
 
   const value = useMemo<RoomsContextValue>(() => ({ rooms, isLoading, refresh }), [rooms, isLoading, refresh]);
   return <RoomsContext.Provider value={value}>{children}</RoomsContext.Provider>;

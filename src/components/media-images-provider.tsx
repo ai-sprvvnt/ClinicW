@@ -20,8 +20,7 @@ export function MediaImagesProvider({ children }: { children: React.ReactNode })
   const [images, setImages] = useState<MediaImage[]>([]);
   const [isLoading, setIsLoading] = useState(true);
 
-  const refresh = useCallback(async () => {
-    setIsLoading(true);
+  const load = useCallback(async () => {
     try {
       const res = await fetch('/api/media/images', { credentials: 'include' });
       if (!res.ok) return;
@@ -32,9 +31,14 @@ export function MediaImagesProvider({ children }: { children: React.ReactNode })
     }
   }, []);
 
+  const refresh = useCallback(async () => {
+    setIsLoading(true);
+    await load();
+  }, [load]);
+
   useEffect(() => {
-    void refresh();
-  }, [refresh]);
+    void load();
+  }, [load]);
 
   const value = useMemo<MediaImagesContextValue>(() => ({ images, isLoading, refresh }), [images, isLoading, refresh]);
   return <MediaImagesContext.Provider value={value}>{children}</MediaImagesContext.Provider>;

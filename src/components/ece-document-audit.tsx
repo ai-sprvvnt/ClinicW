@@ -31,11 +31,12 @@ type Props = {
 export function EceDocumentAudit({ recordId, documentType, refreshToken = 0 }: Props) {
   const [documentId, setDocumentId] = useState<string>('');
   const [audit, setAudit] = useState<AuditRow[]>([]);
-  const [isLoading, setIsLoading] = useState(false);
+  const [completedRequest, setCompletedRequest] = useState('');
+  const requestKey = `${recordId}:${documentType}:${refreshToken}`;
+  const isLoading = Boolean(recordId) && completedRequest !== requestKey;
 
   const loadAudit = useCallback(async () => {
     if (!recordId) return;
-    setIsLoading(true);
     try {
       const params = new URLSearchParams({ recordId, type: documentType });
       const latestRes = await fetch(`/api/ece/documents/latest?${params.toString()}`, { credentials: 'include' });
@@ -60,9 +61,9 @@ export function EceDocumentAudit({ recordId, documentType, refreshToken = 0 }: P
       const data = await auditRes.json();
       setAudit(data.audit || []);
     } finally {
-      setIsLoading(false);
+      setCompletedRequest(requestKey);
     }
-  }, [documentType, recordId]);
+  }, [documentType, recordId, requestKey]);
 
   useEffect(() => {
     void loadAudit();

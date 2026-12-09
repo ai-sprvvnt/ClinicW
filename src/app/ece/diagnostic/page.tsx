@@ -48,10 +48,6 @@ export default function EceDiagnosticPage() {
   const [refreshToken, setRefreshToken] = useState(0);
   const { record } = useRecordSummary(form.medicalRecordId);
 
-  useEffect(() => {
-    setForm((prev) => ({ ...prev, medicalRecordId: recordId }));
-  }, [recordId]);
-
   const updateField = (key: keyof DiagnosticForm, value: string) => {
     setForm((prev) => ({ ...prev, [key]: value }));
     setErrors((prev) => ({ ...prev, [key]: '' }));

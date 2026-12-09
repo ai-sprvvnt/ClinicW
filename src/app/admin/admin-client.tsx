@@ -32,6 +32,12 @@ export default function AdminClient({ initialEceEnabled, initialEceReady }: Admi
   const [eceEnabled, setEceEnabled] = useState(initialEceEnabled);
   const [eceReady, setEceReady] = useState(initialEceReady);
 
+  useEffect(() => {
+    if (!isUserLoading && !isAdminLoading && !isAdmin) {
+      window.location.href = '/doctor';
+    }
+  }, [isAdmin, isAdminLoading, isUserLoading]);
+
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const handleLogin = async (e: React.FormEvent) => {
@@ -193,10 +199,7 @@ export default function AdminClient({ initialEceEnabled, initialEceReady }: Admi
     );
   }
 
-  if (!isAdmin) {
-    window.location.href = '/doctor';
-    return null;
-  }
+  if (!isAdmin) return null;
 
   return (
     <div className="flex min-h-screen flex-col">

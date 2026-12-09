@@ -21,7 +21,7 @@ export function SessionTimeoutWarning() {
   const [open, setOpen] = useState(false);
   const warnTimerRef = useRef<NodeJS.Timeout | null>(null);
   const logoutTimerRef = useRef<NodeJS.Timeout | null>(null);
-  const lastActivityRef = useRef<number>(Date.now());
+  const lastActivityRef = useRef<number>(0);
 
   const clearTimers = useCallback(() => {
     if (warnTimerRef.current) clearTimeout(warnTimerRef.current);
@@ -50,7 +50,8 @@ export function SessionTimeoutWarning() {
 
   useEffect(() => {
     if (!user) return;
-    recordActivity();
+    lastActivityRef.current = Date.now();
+    scheduleTimers();
 
     const events = ['mousemove', 'keydown', 'click', 'scroll', 'touchstart'];
     const handler = () => recordActivity();
@@ -59,7 +60,7 @@ export function SessionTimeoutWarning() {
       events.forEach((event) => window.removeEventListener(event, handler));
       clearTimers();
     };
-  }, [clearTimers, recordActivity, user]);
+  }, [clearTimers, recordActivity, scheduleTimers, user]);
 
   if (!user) return null;
 

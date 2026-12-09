@@ -23,8 +23,7 @@ export function AdminSettingsProvider({ children }: { children: React.ReactNode 
   });
   const [isLoading, setIsLoading] = useState(true);
 
-  const refresh = useCallback(async () => {
-    setIsLoading(true);
+  const load = useCallback(async () => {
     try {
       const res = await fetch('/api/settings', { credentials: 'include' });
       if (!res.ok) return;
@@ -58,9 +57,14 @@ export function AdminSettingsProvider({ children }: { children: React.ReactNode 
     });
   }, []);
 
+  const refresh = useCallback(async () => {
+    setIsLoading(true);
+    await load();
+  }, [load]);
+
   useEffect(() => {
-    void refresh();
-  }, [refresh]);
+    void load();
+  }, [load]);
 
   const value = useMemo<AdminSettingsContextValue>(
     () => ({ settings, isLoading, refresh, saveLimits }),

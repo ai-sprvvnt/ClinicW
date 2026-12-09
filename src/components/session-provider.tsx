@@ -27,9 +27,8 @@ export function SessionProvider({ children, initialUser = null }: SessionProvide
     };
   }, []);
 
-  const refresh = useCallback(async (options?: { silent?: boolean }) => {
+  const loadUser = useCallback(async (silent = false) => {
     if (!mountedRef.current) return;
-    if (!options?.silent) setIsLoading(true);
     try {
       const res = await fetch('/api/auth/me', { credentials: 'include' });
       if (!mountedRef.current) return;
@@ -41,13 +40,18 @@ export function SessionProvider({ children, initialUser = null }: SessionProvide
       if (!mountedRef.current) return;
       setUser(data.user || null);
     } finally {
-      if (mountedRef.current && !options?.silent) setIsLoading(false);
+      if (mountedRef.current && !silent) setIsLoading(false);
     }
   }, []);
 
+  const refresh = useCallback(async (options?: { silent?: boolean }) => {
+    if (!options?.silent) setIsLoading(true);
+    await loadUser(options?.silent);
+  }, [loadUser]);
+
   useEffect(() => {
-    void refresh({ silent: true });
-  }, [refresh]);
+    void loadUser(true);
+  }, [loadUser]);
 
   const value = useMemo<SessionContextValue>(() => ({ user, isLoading, refresh }), [isLoading, refresh, user]);
 

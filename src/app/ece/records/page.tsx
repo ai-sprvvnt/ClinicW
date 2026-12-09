@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
+import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { ArrowLeft, FileText, Loader2, Stethoscope, FileSignature, HeartPulse, Microscope, MessagesSquare, Shuffle } from 'lucide-react';
 import { Header } from '@/components/header';
@@ -20,11 +21,13 @@ type RecordRow = {
 
 export default function EceRecordsPage() {
   const { toast } = useToast();
-  const [patientId, setPatientId] = useState<string>('');
+  const searchParams = useSearchParams();
+  const patientId = searchParams.get('patientId') || '';
+  const [loadedPatientId, setLoadedPatientId] = useState('');
+  const isLoading = Boolean(patientId) && loadedPatientId !== patientId;
   const [records, setRecords] = useState<RecordRow[]>([]);
   const [numeroExpediente, setNumeroExpediente] = useState('');
   const [observaciones, setObservaciones] = useState('');
-  const [isLoading, setIsLoading] = useState(true);
   const [isSaving, setIsSaving] = useState(false);
   const [selectedRecordId, setSelectedRecordId] = useState<string>('');
   const [refreshToken, setRefreshToken] = useState(0);
@@ -40,24 +43,23 @@ export default function EceRecordsPage() {
     modReferenciaTraslado: boolean;
   } | null>(null);
 
-  const loadRecords = async (targetPatientId: string) => {
+  const loadRecords = useCallback(async (targetPatientId: string) => {
     if (!targetPatientId) return;
-    setIsLoading(true);
     try {
       const res = await fetch(`/api/ece/records?patientId=${targetPatientId}`, { credentials: 'include' });
       if (!res.ok) return;
       const data = await res.json();
       setRecords(data.records || []);
     } finally {
-      setIsLoading(false);
+      setLoadedPatientId(targetPatientId);
     }
-  };
+  }, []);
 
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const pid = params.get('patientId') || '';
-    setPatientId(pid);
-    if (pid) void loadRecords(pid);
+    if (patientId) void loadRecords(patientId);
+  }, [loadRecords, patientId]);
+
+  useEffect(() => {
 
     const loadModules = async () => {
       const res = await fetch('/api/ece/establishment', { credentials: 'include' });

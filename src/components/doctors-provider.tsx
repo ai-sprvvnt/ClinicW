@@ -15,8 +15,7 @@ export function DoctorsProvider({ children }: { children: React.ReactNode }) {
   const [doctors, setDoctors] = useState<Doctor[]>([]);
   const [isLoading, setIsLoading] = useState(true);
 
-  const refresh = useCallback(async () => {
-    setIsLoading(true);
+  const load = useCallback(async () => {
     try {
       const res = await fetch('/api/doctors', { credentials: 'include' });
       if (!res.ok) {
@@ -35,9 +34,14 @@ export function DoctorsProvider({ children }: { children: React.ReactNode }) {
     }
   }, []);
 
+  const refresh = useCallback(async () => {
+    setIsLoading(true);
+    await load();
+  }, [load]);
+
   useEffect(() => {
-    void refresh();
-  }, [refresh]);
+    void load();
+  }, [load]);
 
   const value = useMemo<DoctorsContextValue>(() => ({ doctors, isLoading, refresh }), [doctors, isLoading, refresh]);
   return <DoctorsContext.Provider value={value}>{children}</DoctorsContext.Provider>;
