@@ -20,12 +20,11 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Calendar } from '@/components/ui/calendar';
-import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { useToast } from "@/hooks/use-toast";
 import { useSessionUser } from '@/hooks/use-session-user';
 import type { Room, Doctor, Booking, AddBookingResult } from '@/lib/types';
-import { generateTimeSlots, formatMinutesToTime, cn } from '@/lib/utils';
-import { Calendar as CalendarIcon, Clock, Loader2, Lightbulb, UserCircle } from 'lucide-react';
+import { generateTimeSlots, cn } from '@/lib/utils';
+import { Calendar as CalendarIcon, Loader2, UserCircle } from 'lucide-react';
 import Link from 'next/link';
 
 const bookingFormSchema = z.object({
@@ -53,9 +52,6 @@ interface BookingModalProps {
 export function BookingModal({ isOpen, onClose, room, doctors, onAddBooking, lockedDoctorId }: BookingModalProps) {
   const { user, isLoading: isUserLoading } = useSessionUser();
   const { toast } = useToast();
-  const [view, setView] = useState<'form' | 'suggestions'>('form');
-  const [suggestions, setSuggestions] = useState<{ startMin: number, endMin: number }[]>([]);
-  const [conflictReason, setConflictReason] = useState<string | undefined>(undefined);
   const [isLoading, setIsLoading] = useState(false);
   const [calendarOpen, setCalendarOpen] = useState(false);
 
@@ -98,8 +94,6 @@ export function BookingModal({ isOpen, onClose, room, doctors, onAddBooking, loc
         startMin: firstAvailable, 
         endMin: secondAvailable 
       });
-      setView('form');
-      setSuggestions([]);
       setIsLoading(false);
     }
     // Only run when isOpen transitions to true to avoid loops with form internal state
@@ -126,10 +120,6 @@ export function BookingModal({ isOpen, onClose, room, doctors, onAddBooking, loc
         description: `El consultorio ${room.name} ha sido reservado.`,
       });
       onClose();
-    } else if (result.suggestions && result.suggestions.length > 0) {
-      setSuggestions(result.suggestions);
-      setConflictReason(result.reason);
-      setView('suggestions');
     } else {
       toast({
         variant: "destructive",
@@ -138,12 +128,6 @@ export function BookingModal({ isOpen, onClose, room, doctors, onAddBooking, loc
       });
     }
   }
-
-  const handleSelectSuggestion = (suggestion: { startMin: number; endMin: number }) => {
-    form.setValue('startMin', suggestion.startMin, { shouldValidate: true });
-    form.setValue('endMin', suggestion.endMin, { shouldValidate: true });
-    setView('form');
-  };
 
   if (isOpen && !isUserLoading && !user) {
     return (
@@ -171,11 +155,10 @@ export function BookingModal({ isOpen, onClose, room, doctors, onAddBooking, loc
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent className="sm:max-w-md">
         <DialogHeader>
-          <DialogTitle className="font-headline">{view === 'form' ? `Apartar ${room.name}`: 'Sugerencias de Horario'}</DialogTitle>
-           {view === 'form' && <DialogDescription>Complete los detalles para la nueva reserva.</DialogDescription>}
+          <DialogTitle className="font-headline">Apartar {room.name}</DialogTitle>
+           <DialogDescription>Complete los detalles para la nueva reserva.</DialogDescription>
         </DialogHeader>
 
-        {view === 'form' ? (
         <Form {...form}>
           <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
             <FormField
@@ -279,27 +262,6 @@ export function BookingModal({ isOpen, onClose, room, doctors, onAddBooking, loc
             </DialogFooter>
           </form>
         </Form>
-        ) : (
-          <div className="space-y-4">
-            <Alert>
-              <Lightbulb className="h-4 w-4" />
-              <AlertTitle>¡Conflicto de Horario Detectado!</AlertTitle>
-              <AlertDescription>{conflictReason || "El horario seleccionado se traslapa con otra reserva."}</AlertDescription>
-            </Alert>
-            <p className="text-sm font-medium text-foreground">Aquí hay algunas alternativas sugeridas por nuestra IA:</p>
-            <div className="space-y-2">
-              {suggestions.map((s, i) => (
-                <Button key={i} variant="outline" className="w-full justify-start" onClick={() => handleSelectSuggestion(s)}>
-                  <Clock className="mr-2 h-4 w-4" />
-                  {formatMinutesToTime(s.startMin)} - {formatMinutesToTime(s.endMin)}
-                </Button>
-              ))}
-            </div>
-            <DialogFooter>
-              <Button variant="ghost" onClick={() => setView('form')}>Volver al formulario</Button>
-            </DialogFooter>
-          </div>
-        )}
       </DialogContent>
     </Dialog>
   );

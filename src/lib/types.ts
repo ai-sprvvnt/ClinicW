@@ -58,7 +58,5 @@ export type AddBookingData = Omit<Booking, 'id' | 'status' | 'startAt' | 'endAt'
 
 export interface AddBookingResult {
     success: boolean;
-    suggestions?: { startMin: number; endMin: number }[];
-    reason?: string;
     message?: string;
 }

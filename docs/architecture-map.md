@@ -1,6 +1,7 @@
 # Mapeo y documentacion del codigo (ClinicWise)
 
-Fecha: 2026-03-31
+Fecha: 2026-12-08
+Estado: Candidato C2 posterior a D1; recomendaciones automatizadas retiradas del núcleo operativo.
 
 ## Alcance
 Este documento describe la arquitectura actual, rutas, APIs, modelo de datos y flujos principales. Incluye diagramas en Mermaid y PlantUML en `docs/diagrams/`.
@@ -10,14 +11,12 @@ Este documento describe la arquitectura actual, rutas, APIs, modelo de datos y f
 - Backend: API routes en Next.js, Prisma Client
 - DB: PostgreSQL
 - UI: Tailwind + Radix UI
-- IA: Genkit + Google GenAI (Gemini) para sugerencias de conflicto
 
 ## Estructura de carpetas (alto nivel)
 - `src/app`: rutas y layouts (App Router)
 - `src/components`: UI y providers de estado
 - `src/hooks`: hooks que consumen providers
 - `src/lib`: utilidades, auth, prisma, tipos
-- `src/ai`: flows de IA (Genkit)
 - `prisma/schema.prisma`: modelo de datos
 - `public/catalog`: catalogo de imagenes (avatars, logos)
 
@@ -79,9 +78,6 @@ Media
 CSV
 - `POST /api/export-csv`: genera descarga CSV desde datos enviados
 
-AI
-- `POST /api/automated-conflict-resolution`: sugiere horarios alternos
-
 ## Modelo de datos (Prisma)
 - `User` -> credenciales y rol
 - `Doctor` -> perfil medico (1:1 con User)
@@ -106,11 +102,6 @@ Reserva
 Expiracion de sesion
 - `SessionTimeoutWarning` monitorea actividad y hace logout automatico
 - Back-end valida caducidad e inactividad en `getSessionUser`
-
-## IA (Genkit)
-- Flow: `src/ai/flows/automated-conflict-resolution.ts`
-- Usa `googleai/gemini-2.5-flash`
-- Modo fallback sin `GEMINI_API_KEY`
 
 ## Diagramas
 - Contexto: `docs/diagrams/system-context.mmd`

@@ -6,7 +6,7 @@
 - Appointment Scheduling: Enable users to create, edit, and cancel appointments, with validation to prevent overlapping bookings within the same consulting room. Uses backend API logic to ensure data integrity.
 - Role-Based Access Control: Implement role-based access control (Admin, Doctor) using the application's authentication/session system to restrict access to features and data based on user roles.
 - Doctor-Specific Agenda: Allow doctors to view their personal agendas, showing only the appointments assigned to them. This helps doctors easily manage their schedules.
-- Automated conflict resolution: The AI tool will identify potential scheduling conflicts or overlaps based on existing booking data, providing suggestions for resolution or alternative time slots during the booking process.
+- Booking conflicts: existing deterministic checks reject overlapping reservations. Automated recommendations were retired from the initial operational core under approved decision D1.
 - Check-in/Check-out Functionality: Implement check-in and check-out functionality to update the appointment status and track room usage in real time. Admin can force changes in status.
 - Admin Dashboard: Provide an admin dashboard with CRUD operations for doctors and bookings, enabling comprehensive management of the clinic's scheduling system.
 

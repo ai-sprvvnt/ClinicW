@@ -1,24 +1,40 @@
-import { NextResponse } from "next/server"
-import { automatedConflictResolution } from "@/ai/flows/automated-conflict-resolution"
-import { requireUser } from "@/lib/api-auth"
+﻿// Permanent HTTP tombstone for the retired recommendation endpoint under CW-SEC-01C2-D1.1.
+const headers = {
+  'Cache-Control': 'no-store',
+  'Content-Type': 'application/json; charset=utf-8',
+};
 
-export async function POST(req: Request) {
-  const { response } = await requireUser()
-  if (response) return response
+function retired(head = false): Response {
+  return new Response(head ? null : JSON.stringify({ error: 'Not Found' }), {
+    status: 404,
+    headers,
+  });
+}
 
-  try {
-    const input = await req.json()
-    const result = await automatedConflictResolution(input)
-    return NextResponse.json(result)
-  } catch (error) {
-    console.error("automated-conflict-resolution error:", error)
-    return NextResponse.json(
-      {
-        hasConflict: true,
-        suggestedSlots: [],
-        reason: "Error interno al resolver conflicto.",
-      },
-      { status: 500 }
-    )
-  }
+export function GET(): Response {
+  return retired();
+}
+
+export function POST(): Response {
+  return retired();
+}
+
+export function PUT(): Response {
+  return retired();
+}
+
+export function PATCH(): Response {
+  return retired();
+}
+
+export function DELETE(): Response {
+  return retired();
+}
+
+export function HEAD(): Response {
+  return retired(true);
+}
+
+export function OPTIONS(): Response {
+  return retired();
 }

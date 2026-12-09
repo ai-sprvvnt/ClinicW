@@ -49,7 +49,6 @@ package "API" {
   [settings]
   [media/images]
   [export-csv]
-  [automated-conflict-resolution]
 }
 
 package "Flows" {
@@ -60,7 +59,6 @@ package "Flows" {
   [CSV Export Flow]
   [Rooms Admin Flow]
   [Branding Flow]
-  [AI Conflict Flow]
   [Limits Flow]
 }
 
@@ -155,8 +153,6 @@ adminBranding --> [MediaImagesProvider]
 [Branding Flow] --> [settings]
 [Branding Flow] --> [media/images]
 
-[AI Conflict Flow] --> [BookingModal]
-[AI Conflict Flow] --> [automated-conflict-resolution]
 
 [Limits Flow] --> [AdminSettingsProvider]
 [Limits Flow] --> [settings]
