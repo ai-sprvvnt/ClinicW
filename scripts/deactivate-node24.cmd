@@ -1,0 +1,9 @@
+@echo off
+if defined CW_NODE24_PREVIOUS_PATH set "PATH=%CW_NODE24_PREVIOUS_PATH%"
+set "CW_NODE24_PREVIOUS_PATH="
+set "CW_NODE24_RUNTIME_ROOT=%CW_NODE24_PREVIOUS_ROOT%"
+set "CW_NODE24_PREVIOUS_ROOT="
+set "CW_NODE24_NODE_VERSION="
+set "CW_NODE24_NPM_VERSION="
+set "CW_NODE24_CHILD_PATH="
+echo Portable Node selection cleared from this cmd session.
