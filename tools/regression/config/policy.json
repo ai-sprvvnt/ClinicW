@@ -1,0 +1,18 @@
+{
+  "schema": "clinicwise-regression-policy-v1",
+  "environment": "candidate",
+  "requiredMigrationCount": 9,
+  "requiredFixtureOptIn": "I_ACCEPT_SYNTHETIC_FIXTURES",
+  "requiredFeatures": {
+    "ENABLE_ECE": "false",
+    "GEMINI_API_KEY": ""
+  },
+  "requiredDatabaseNamespace": "clinicwise_sec01_g1c_",
+  "requiredApplicationRoleNamespace": "cw_g1c_app_",
+  "protectedPorts": [9002, 54332, 55623, 55624, 19104, 19105],
+  "requiredDatabaseHost": "127.0.0.1",
+  "requiredHttpHost": "127.0.0.1",
+  "resultDirectoryMustBeOutsideSourceAndApplication": true,
+  "requiresEmptyApplicationTables": true,
+  "prohibitsAutomaticMigrations": true
+}

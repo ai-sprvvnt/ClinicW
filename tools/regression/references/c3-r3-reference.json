@@ -1,0 +1,1321 @@
+{
+  "schema": "clinicwise-regression-reference-v1",
+  "sourceManifestSha256": "258c897eefe83eff9757ffdb7f64b452ce7f1ab8f03ca784a66f335c153ffcac",
+  "provenance": "Two certified C3-R3 candidate runs, reduced to 20 observed case rows each; fixture journal, cleanup IDs, application paths and process logs omitted.",
+  "zeroCounts": {
+    "users": 0,
+    "doctors": 0,
+    "rooms": 0,
+    "bookings": 0,
+    "sessions": 0,
+    "establishments": 0,
+    "patients": 0,
+    "medicalRecords": 0,
+    "clinicalDocuments": 0,
+    "auditEvents": 0,
+    "roles": 0,
+    "userRoles": 0,
+    "catTipoEstablecimiento": 0,
+    "catTipoDocumento": 0,
+    "catEstatusDocumento": 0,
+    "catSexo": 0,
+    "catEntidadFederativa": 0,
+    "catMunicipio": 0,
+    "catLocalidad": 0,
+    "catNacionalidad": 0
+  },
+  "runs": [
+    {
+      "label": "r1",
+      "sourcePath": "comparator/inputs/r3a/observed.json",
+      "sourceSha256": "d7f4b5ffa86d95098e5d0047b1d0ee345ab258b265d33c6cafe34d39e685855f",
+      "run": {
+        "runId": "c3r3-20261209-r1-8a44c728",
+        "environment": "candidate",
+        "intentionalChange": "D1_GENKIT_REMOVAL_D1_1",
+        "identity": {
+          "environment": "candidate",
+          "kind": "candidate",
+          "databaseHost": "127.0.0.1",
+          "databasePort": 55624,
+          "databaseName": "clinicwise_sec01_candidate",
+          "applicationRole": "clinicwise_candidate_app",
+          "migratorRole": "clinicwise_candidate_migrator",
+          "shadowDatabase": "clinicwise_sec01_candidate_shadow",
+          "eceEnabled": false,
+          "geminiKeyEmpty": true
+        },
+        "db": {
+          "database": "clinicwise_sec01_candidate",
+          "role": "clinicwise_candidate_app",
+          "port": 5432
+        },
+        "migrations": [
+          {
+            "name": "20260327190000_init_postgresql",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260328120000_add_staff_fields",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260328123000_add_can_manage_admins",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260330194920_timestamp",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260331120000_add_establishment",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260331123000_ece_core",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260331130000_establishment_location",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260331133000_establishment_module_flags",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260331134500_ece_interconsult_referral",
+            "finished": true,
+            "rolledBack": false
+          }
+        ],
+        "observed": [
+          {
+            "id": "T01-A",
+            "group": "Autenticación",
+            "classification": "PASS",
+            "expected": {
+              "valid": 200,
+              "invalid": 401,
+              "missing": 401
+            },
+            "actual": {
+              "valid": {
+                "status": 200,
+                "body": [
+                  "role",
+                  "success"
+                ]
+              },
+              "invalid": {
+                "status": 401,
+                "body": [
+                  "message",
+                  "success"
+                ]
+              },
+              "missing": {
+                "status": 401,
+                "body": [
+                  "message",
+                  "success"
+                ]
+              }
+            },
+            "note": ""
+          },
+          {
+            "id": "T01-B",
+            "group": "Autenticación",
+            "classification": "CARACTERIZACION",
+            "expected": {
+              "malformed": 400
+            },
+            "actual": {
+              "malformed": {
+                "status": 500,
+                "body": [
+                  "message",
+                  "success"
+                ]
+              }
+            },
+            "note": "El código captura el error; la respuesta puede ser 500."
+          },
+          {
+            "id": "T02-A",
+            "group": "Sesiones",
+            "classification": "PASS",
+            "expected": {
+              "unauth": 401,
+              "identity": 200,
+              "logout": 200,
+              "reuse": 401
+            },
+            "actual": {
+              "unauth": 401,
+              "identity": 200,
+              "logout": 200,
+              "reuse": 401,
+              "cookie": {
+                "present": true,
+                "httpOnly": true,
+                "secure": true,
+                "sameSiteLax": true,
+                "pathRoot": true,
+                "hasExpires": true,
+                "clearsCookie": false,
+                "logoutClearsCookie": true
+              }
+            },
+            "note": ""
+          },
+          {
+            "id": "T02-B",
+            "group": "Sesiones",
+            "classification": "PASS",
+            "expected": {
+              "expired": 401
+            },
+            "actual": {
+              "expired": 401
+            },
+            "note": ""
+          },
+          {
+            "id": "T03-A",
+            "group": "Autorización",
+            "classification": "PASS",
+            "expected": {
+              "anonymous": 401,
+              "doctorCreateRoom": 403,
+              "nonSuperSettings": 403
+            },
+            "actual": {
+              "anonymous": 401,
+              "doctorCreateRoom": 403,
+              "nonSuperSettings": 403
+            },
+            "note": ""
+          },
+          {
+            "id": "T04-A",
+            "group": "Espacios",
+            "classification": "CARACTERIZACION",
+            "expected": {
+              "empty": 400,
+              "duplicate": "DECISION REQUERIDA",
+              "delete": 200
+            },
+            "actual": {
+              "empty": 400,
+              "duplicate": 200,
+              "duplicateDelete": 200
+            },
+            "note": "La ruta permite duplicados; se elimina la fila sintetica de esta prueba."
+          },
+          {
+            "id": "T04-B",
+            "group": "Espacios",
+            "classification": "PASS",
+            "expected": {
+              "read": 200,
+              "update": 200
+            },
+            "actual": {
+              "read": 200,
+              "update": 200
+            },
+            "note": ""
+          },
+          {
+            "id": "T05-A",
+            "group": "Colaboradores",
+            "classification": "PASS",
+            "expected": {
+              "invalidType": 400,
+              "list": 200,
+              "update": 200,
+              "delete": 200
+            },
+            "actual": {
+              "invalidType": 400,
+              "list": 200,
+              "update": 200,
+              "delete": 200,
+              "syntheticStaffType": "Profesional"
+            },
+            "note": ""
+          },
+          {
+            "id": "T06-A",
+            "group": "Reservas",
+            "classification": "PASS",
+            "expected": {
+              "create": 200,
+              "overlap": 409,
+              "adjacent": 200
+            },
+            "actual": {
+              "create": 200,
+              "persisted": true,
+              "overlap": 409,
+              "adjacent": 200
+            },
+            "note": ""
+          },
+          {
+            "id": "T06-B",
+            "group": "Reservas",
+            "classification": "FALLO_PREEXISTENTE",
+            "expected": {
+              "invalidInterval": 400,
+              "unknownDoctor": 400
+            },
+            "actual": {
+              "invalidInterval": 200,
+              "unknownDoctor": 400
+            },
+            "note": "La ruta no valida startMin < endMin ni coherencia de instantes."
+          },
+          {
+            "id": "T03-B",
+            "group": "Autorización",
+            "classification": "PASS",
+            "expected": {
+              "foreignDoctorBooking": 403
+            },
+            "actual": {
+              "foreignDoctorBooking": 403,
+              "ownBooking": 200
+            },
+            "note": ""
+          },
+          {
+            "id": "T07-A",
+            "group": "Traslapes",
+            "classification": "PASS",
+            "expected": {
+              "overlaps": 409,
+              "doctorConflictOtherRoom": 409
+            },
+            "actual": {
+              "conflictResults": [
+                {
+                  "label": "full",
+                  "status": 409
+                },
+                {
+                  "label": "partial-left",
+                  "status": 409
+                },
+                {
+                  "label": "contained",
+                  "status": 409
+                },
+                {
+                  "label": "partial-right",
+                  "status": 409
+                }
+              ],
+              "doctorConflictOtherRoom": 409
+            },
+            "note": ""
+          },
+          {
+            "id": "T07-B",
+            "group": "Traslapes",
+            "classification": "FALLO_PREEXISTENTE",
+            "expected": {
+              "oneSuccessAndOneConflict": [
+                200,
+                409
+              ]
+            },
+            "actual": {
+              "fivePairs": [
+                [
+                  200,
+                  200
+                ],
+                [
+                  200,
+                  409
+                ],
+                [
+                  200,
+                  200
+                ],
+                [
+                  200,
+                  200
+                ],
+                [
+                  200,
+                  200
+                ]
+              ]
+            },
+            "note": "Cinco pares concurrentes no demuestran atomicidad; CW-H01 no se cierra si no se reproduce."
+          },
+          {
+            "id": "T08-A",
+            "group": "Estados",
+            "classification": "CARACTERIZACION",
+            "expected": {
+              "allowedTransitionPolicy": "DECISIÓN REQUERIDA",
+              "invalid": 400
+            },
+            "actual": {
+              "doctorTransition": 200,
+              "adminReverse": 200,
+              "invalid": 400
+            },
+            "note": "Se aceptan estados permitidos sin validar transición de estado."
+          },
+          {
+            "id": "T09-A",
+            "group": "Agenda",
+            "classification": "PASS",
+            "expected": {
+              "agenda": 200,
+              "bookings": 200
+            },
+            "actual": {
+              "agenda": 200,
+              "bookings": 200,
+              "bookingCount": 13
+            },
+            "note": ""
+          },
+          {
+            "id": "T10-A",
+            "group": "Exportacion CSV",
+            "classification": "PASS",
+            "expected": {
+              "status": 200,
+              "contentType": "text/csv",
+              "contentExact": true,
+              "unauth": 401
+            },
+            "actual": {
+              "status": 200,
+              "contentType": "text/csv; charset=utf-8",
+              "contentDisposition": "attachment; filename=\"cw-c0b-c3r3-20261209-r1-8a44c728.csv\"",
+              "contentExact": true,
+              "anonymous": 401,
+              "bodyBytes": 37
+            },
+            "note": ""
+          },
+          {
+            "id": "T11-A",
+            "group": "Aislamiento ECE",
+            "classification": "FALLO_PREEXISTENTE",
+            "expected": {
+              "eceDisabled": true,
+              "readNoSideEffects": "esperado por aislamiento"
+            },
+            "actual": {
+              "eceNavigation": 200,
+              "catalog": 200,
+              "catalogRowsBefore": 0,
+              "catalogRowsAfter": 6,
+              "seeded": 6
+            },
+            "note": "La ruta del catálogo puede sembrar seis filas aunque ECE esté desactivado (CW-H24)."
+          },
+          {
+            "id": "T12-A",
+            "group": "Persistencia",
+            "classification": "PASS",
+            "expected": {
+              "successfulMigrations": 9
+            },
+            "actual": {
+              "successfulMigrations": 9,
+              "failed": 0,
+              "patientNullability": [
+                {
+                  "column": "edoResidencia",
+                  "nullable": "NO"
+                },
+                {
+                  "column": "edonac",
+                  "nullable": "NO"
+                },
+                {
+                  "column": "locResidencia",
+                  "nullable": "NO"
+                },
+                {
+                  "column": "munResidencia",
+                  "nullable": "NO"
+                },
+                {
+                  "column": "nacionalidad",
+                  "nullable": "NO"
+                },
+                {
+                  "column": "sexo",
+                  "nullable": "NO"
+                }
+              ],
+              "syntheticBookingPersisted": true
+            },
+            "note": ""
+          },
+          {
+            "id": "T13-A",
+            "group": "Genkit retirado D1/D1.1",
+            "classification": "CAMBIO_INTENCIONAL_APROBADO_D1_D1.1",
+            "expected": {
+              "allMethods404": true,
+              "noRedirects": true,
+              "noStore": true,
+              "headBodyEmpty": true,
+              "genericBody": true,
+              "noSetCookie": true,
+              "noSideEffects": true
+            },
+            "actual": {
+              "methods": {
+                "GET": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  }
+                },
+                "POST": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  }
+                },
+                "PUT": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  }
+                },
+                "PATCH": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  }
+                },
+                "DELETE": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  }
+                },
+                "HEAD": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 0,
+                    "json": null
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 0,
+                    "json": null
+                  }
+                },
+                "OPTIONS": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  }
+                }
+              },
+              "allMethods404": true,
+              "noRedirects": true,
+              "noStore": true,
+              "headBodyEmpty": true,
+              "genericBody": true,
+              "noSetCookie": true,
+              "noSideEffects": true,
+              "geminiKeyEmpty": true,
+              "noMockResponse": true
+            },
+            "note": "Tombstone D1.1; validación por respuesta HTTP y comparación de tablas."
+          },
+          {
+            "id": "T14-A",
+            "group": "Interfaz visual",
+            "classification": "PENDIENTE_MANUAL",
+            "expected": {
+              "visualFlows": "manual checklist"
+            },
+            "actual": {
+              "automationAvailable": false
+            },
+            "note": ""
+          }
+        ]
+      },
+      "target": {
+        "database": "clinicwise_sec01_candidate",
+        "role": "clinicwise_candidate_app",
+        "publishedPort": 55624
+      }
+    },
+    {
+      "label": "r2",
+      "sourcePath": "comparator/inputs/r3b/observed.json",
+      "sourceSha256": "0e1f1d5e572a39f2d0eb9e376169340e83780c30adeb874f0186fa6b87a327c0",
+      "run": {
+        "runId": "c3r3-20261209-r2-c6b1f394",
+        "environment": "candidate",
+        "intentionalChange": "D1_GENKIT_REMOVAL_D1_1",
+        "identity": {
+          "environment": "candidate",
+          "kind": "candidate",
+          "databaseHost": "127.0.0.1",
+          "databasePort": 55624,
+          "databaseName": "clinicwise_sec01_candidate",
+          "applicationRole": "clinicwise_candidate_app",
+          "migratorRole": "clinicwise_candidate_migrator",
+          "shadowDatabase": "clinicwise_sec01_candidate_shadow",
+          "eceEnabled": false,
+          "geminiKeyEmpty": true
+        },
+        "db": {
+          "database": "clinicwise_sec01_candidate",
+          "role": "clinicwise_candidate_app",
+          "port": 5432
+        },
+        "migrations": [
+          {
+            "name": "20260327190000_init_postgresql",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260328120000_add_staff_fields",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260328123000_add_can_manage_admins",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260330194920_timestamp",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260331120000_add_establishment",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260331123000_ece_core",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260331130000_establishment_location",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260331133000_establishment_module_flags",
+            "finished": true,
+            "rolledBack": false
+          },
+          {
+            "name": "20260331134500_ece_interconsult_referral",
+            "finished": true,
+            "rolledBack": false
+          }
+        ],
+        "observed": [
+          {
+            "id": "T01-A",
+            "group": "Autenticación",
+            "classification": "PASS",
+            "expected": {
+              "valid": 200,
+              "invalid": 401,
+              "missing": 401
+            },
+            "actual": {
+              "valid": {
+                "status": 200,
+                "body": [
+                  "role",
+                  "success"
+                ]
+              },
+              "invalid": {
+                "status": 401,
+                "body": [
+                  "message",
+                  "success"
+                ]
+              },
+              "missing": {
+                "status": 401,
+                "body": [
+                  "message",
+                  "success"
+                ]
+              }
+            },
+            "note": ""
+          },
+          {
+            "id": "T01-B",
+            "group": "Autenticación",
+            "classification": "CARACTERIZACION",
+            "expected": {
+              "malformed": 400
+            },
+            "actual": {
+              "malformed": {
+                "status": 500,
+                "body": [
+                  "message",
+                  "success"
+                ]
+              }
+            },
+            "note": "El código captura el error; la respuesta puede ser 500."
+          },
+          {
+            "id": "T02-A",
+            "group": "Sesiones",
+            "classification": "PASS",
+            "expected": {
+              "unauth": 401,
+              "identity": 200,
+              "logout": 200,
+              "reuse": 401
+            },
+            "actual": {
+              "unauth": 401,
+              "identity": 200,
+              "logout": 200,
+              "reuse": 401,
+              "cookie": {
+                "present": true,
+                "httpOnly": true,
+                "secure": true,
+                "sameSiteLax": true,
+                "pathRoot": true,
+                "hasExpires": true,
+                "clearsCookie": false,
+                "logoutClearsCookie": true
+              }
+            },
+            "note": ""
+          },
+          {
+            "id": "T02-B",
+            "group": "Sesiones",
+            "classification": "PASS",
+            "expected": {
+              "expired": 401
+            },
+            "actual": {
+              "expired": 401
+            },
+            "note": ""
+          },
+          {
+            "id": "T03-A",
+            "group": "Autorización",
+            "classification": "PASS",
+            "expected": {
+              "anonymous": 401,
+              "doctorCreateRoom": 403,
+              "nonSuperSettings": 403
+            },
+            "actual": {
+              "anonymous": 401,
+              "doctorCreateRoom": 403,
+              "nonSuperSettings": 403
+            },
+            "note": ""
+          },
+          {
+            "id": "T04-A",
+            "group": "Espacios",
+            "classification": "CARACTERIZACION",
+            "expected": {
+              "empty": 400,
+              "duplicate": "DECISION REQUERIDA",
+              "delete": 200
+            },
+            "actual": {
+              "empty": 400,
+              "duplicate": 200,
+              "duplicateDelete": 200
+            },
+            "note": "La ruta permite duplicados; se elimina la fila sintetica de esta prueba."
+          },
+          {
+            "id": "T04-B",
+            "group": "Espacios",
+            "classification": "PASS",
+            "expected": {
+              "read": 200,
+              "update": 200
+            },
+            "actual": {
+              "read": 200,
+              "update": 200
+            },
+            "note": ""
+          },
+          {
+            "id": "T05-A",
+            "group": "Colaboradores",
+            "classification": "PASS",
+            "expected": {
+              "invalidType": 400,
+              "list": 200,
+              "update": 200,
+              "delete": 200
+            },
+            "actual": {
+              "invalidType": 400,
+              "list": 200,
+              "update": 200,
+              "delete": 200,
+              "syntheticStaffType": "Profesional"
+            },
+            "note": ""
+          },
+          {
+            "id": "T06-A",
+            "group": "Reservas",
+            "classification": "PASS",
+            "expected": {
+              "create": 200,
+              "overlap": 409,
+              "adjacent": 200
+            },
+            "actual": {
+              "create": 200,
+              "persisted": true,
+              "overlap": 409,
+              "adjacent": 200
+            },
+            "note": ""
+          },
+          {
+            "id": "T06-B",
+            "group": "Reservas",
+            "classification": "FALLO_PREEXISTENTE",
+            "expected": {
+              "invalidInterval": 400,
+              "unknownDoctor": 400
+            },
+            "actual": {
+              "invalidInterval": 200,
+              "unknownDoctor": 400
+            },
+            "note": "La ruta no valida startMin < endMin ni coherencia de instantes."
+          },
+          {
+            "id": "T03-B",
+            "group": "Autorización",
+            "classification": "PASS",
+            "expected": {
+              "foreignDoctorBooking": 403
+            },
+            "actual": {
+              "foreignDoctorBooking": 403,
+              "ownBooking": 200
+            },
+            "note": ""
+          },
+          {
+            "id": "T07-A",
+            "group": "Traslapes",
+            "classification": "PASS",
+            "expected": {
+              "overlaps": 409,
+              "doctorConflictOtherRoom": 409
+            },
+            "actual": {
+              "conflictResults": [
+                {
+                  "label": "full",
+                  "status": 409
+                },
+                {
+                  "label": "partial-left",
+                  "status": 409
+                },
+                {
+                  "label": "contained",
+                  "status": 409
+                },
+                {
+                  "label": "partial-right",
+                  "status": 409
+                }
+              ],
+              "doctorConflictOtherRoom": 409
+            },
+            "note": ""
+          },
+          {
+            "id": "T07-B",
+            "group": "Traslapes",
+            "classification": "FALLO_PREEXISTENTE",
+            "expected": {
+              "oneSuccessAndOneConflict": [
+                200,
+                409
+              ]
+            },
+            "actual": {
+              "fivePairs": [
+                [
+                  200,
+                  200
+                ],
+                [
+                  200,
+                  200
+                ],
+                [
+                  200,
+                  200
+                ],
+                [
+                  200,
+                  200
+                ],
+                [
+                  200,
+                  200
+                ]
+              ]
+            },
+            "note": "Cinco pares concurrentes no demuestran atomicidad; CW-H01 no se cierra si no se reproduce."
+          },
+          {
+            "id": "T08-A",
+            "group": "Estados",
+            "classification": "CARACTERIZACION",
+            "expected": {
+              "allowedTransitionPolicy": "DECISIÓN REQUERIDA",
+              "invalid": 400
+            },
+            "actual": {
+              "doctorTransition": 200,
+              "adminReverse": 200,
+              "invalid": 400
+            },
+            "note": "Se aceptan estados permitidos sin validar transición de estado."
+          },
+          {
+            "id": "T09-A",
+            "group": "Agenda",
+            "classification": "PASS",
+            "expected": {
+              "agenda": 200,
+              "bookings": 200
+            },
+            "actual": {
+              "agenda": 200,
+              "bookings": 200,
+              "bookingCount": 14
+            },
+            "note": ""
+          },
+          {
+            "id": "T10-A",
+            "group": "Exportacion CSV",
+            "classification": "PASS",
+            "expected": {
+              "status": 200,
+              "contentType": "text/csv",
+              "contentExact": true,
+              "unauth": 401
+            },
+            "actual": {
+              "status": 200,
+              "contentType": "text/csv; charset=utf-8",
+              "contentDisposition": "attachment; filename=\"cw-c0b-c3r3-20261209-r2-c6b1f394.csv\"",
+              "contentExact": true,
+              "anonymous": 401,
+              "bodyBytes": 37
+            },
+            "note": ""
+          },
+          {
+            "id": "T11-A",
+            "group": "Aislamiento ECE",
+            "classification": "FALLO_PREEXISTENTE",
+            "expected": {
+              "eceDisabled": true,
+              "readNoSideEffects": "esperado por aislamiento"
+            },
+            "actual": {
+              "eceNavigation": 200,
+              "catalog": 200,
+              "catalogRowsBefore": 0,
+              "catalogRowsAfter": 6,
+              "seeded": 6
+            },
+            "note": "La ruta del catálogo puede sembrar seis filas aunque ECE esté desactivado (CW-H24)."
+          },
+          {
+            "id": "T12-A",
+            "group": "Persistencia",
+            "classification": "PASS",
+            "expected": {
+              "successfulMigrations": 9
+            },
+            "actual": {
+              "successfulMigrations": 9,
+              "failed": 0,
+              "patientNullability": [
+                {
+                  "column": "edoResidencia",
+                  "nullable": "NO"
+                },
+                {
+                  "column": "edonac",
+                  "nullable": "NO"
+                },
+                {
+                  "column": "locResidencia",
+                  "nullable": "NO"
+                },
+                {
+                  "column": "munResidencia",
+                  "nullable": "NO"
+                },
+                {
+                  "column": "nacionalidad",
+                  "nullable": "NO"
+                },
+                {
+                  "column": "sexo",
+                  "nullable": "NO"
+                }
+              ],
+              "syntheticBookingPersisted": true
+            },
+            "note": ""
+          },
+          {
+            "id": "T13-A",
+            "group": "Genkit retirado D1/D1.1",
+            "classification": "CAMBIO_INTENCIONAL_APROBADO_D1_D1.1",
+            "expected": {
+              "allMethods404": true,
+              "noRedirects": true,
+              "noStore": true,
+              "headBodyEmpty": true,
+              "genericBody": true,
+              "noSetCookie": true,
+              "noSideEffects": true
+            },
+            "actual": {
+              "methods": {
+                "GET": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  }
+                },
+                "POST": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  }
+                },
+                "PUT": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  }
+                },
+                "PATCH": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  }
+                },
+                "DELETE": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  }
+                },
+                "HEAD": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 0,
+                    "json": null
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 0,
+                    "json": null
+                  }
+                },
+                "OPTIONS": {
+                  "anonymous": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  },
+                  "authenticated": {
+                    "status": 404,
+                    "location": null,
+                    "cacheControl": "no-store",
+                    "setCookie": null,
+                    "bodyBytes": 21,
+                    "json": {
+                      "error": "Not Found"
+                    }
+                  }
+                }
+              },
+              "allMethods404": true,
+              "noRedirects": true,
+              "noStore": true,
+              "headBodyEmpty": true,
+              "genericBody": true,
+              "noSetCookie": true,
+              "noSideEffects": true,
+              "geminiKeyEmpty": true,
+              "noMockResponse": true
+            },
+            "note": "Tombstone D1.1; validación por respuesta HTTP y comparación de tablas."
+          },
+          {
+            "id": "T14-A",
+            "group": "Interfaz visual",
+            "classification": "PENDIENTE_MANUAL",
+            "expected": {
+              "visualFlows": "manual checklist"
+            },
+            "actual": {
+              "automationAvailable": false
+            },
+            "note": ""
+          }
+        ]
+      },
+      "target": {
+        "database": "clinicwise_sec01_candidate",
+        "role": "clinicwise_candidate_app",
+        "publishedPort": 55624
+      }
+    }
+  ]
+}

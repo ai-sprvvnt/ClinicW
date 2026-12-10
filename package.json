@@ -17,6 +17,8 @@
     "quality:controls": "node tools/quality/compensatory-checks.mjs",
     "test:quality": "node --test tools/quality/controls.test.mjs",
     "check:quality": "npm run runtime:verify && npm run typecheck && npm run lint && npm run quality:controls && npm run test:quality && npm run test:runtime",
+    "test:regression": "node tools/regression/runner/run.mjs",
+    "test:comparator": "node --test tools/regression/comparator/compare.test.mjs tools/regression/config-preflight.test.mjs",
     "prisma:generate": "prisma generate",
     "prisma:migrate:dev": "node -e \"require('dotenv').config(); process.env.DATABASE_URL=process.env.MIGRATE_DATABASE_URL; const extra=process.argv.slice(2); const r=require('child_process').spawnSync('cmd.exe', ['/c','node_modules\\\\.bin\\\\prisma.cmd','migrate','dev', ...extra], { stdio: 'inherit', env: process.env }); if (r.error) { console.error(r.error); } process.exit(r.status ?? 1);\" --",
     "prisma:migrate:deploy:admin": "node -e \"require('dotenv').config(); process.env.DATABASE_URL=process.env.MIGRATE_DATABASE_URL; const r=require('child_process').spawnSync('cmd.exe', ['/c','node_modules\\\\.bin\\\\prisma.cmd','migrate','deploy'], { stdio: 'inherit', env: process.env }); if (r.error) { console.error(r.error); } process.exit(r.status ?? 1);\"",
